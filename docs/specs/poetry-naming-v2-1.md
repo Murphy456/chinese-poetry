@@ -1,6 +1,6 @@
 # 诗间 · 起名推荐改进 v2.1
 
-日期：2026-12-11。仓库：Murphy456/chinese-poetry-tools；默认分支master。状态：Q1–Q7及7项粒度已确认；现按用户“开始实施”指令推进，尚未合并发布，实际状态见任务索引与验收记录。
+规格日期：2026-12-11；发布验收：2026-12-12。仓库：Murphy456/chinese-poetry-tools；默认分支master。状态：已按用户“进行合并发布”指令合并PR #34，Pages部署与公网技术验收通过；见[发布记录](../verification/2026-12-12-naming-v2-1-release.md)。实际人工内容与语境读音审定继续保留待办。
 
 规格总任务：[#26](https://github.com/Murphy456/chinese-poetry-tools/issues/26)；实施任务：#27–#33，见[任务索引](../tasks/naming-v2-1.md)。
 

@@ -4,7 +4,7 @@
 
 - 起名v2规格总任务：#2；本版实施：#3–#12；后续评估：#13–#24。
 - 规格与文档索引：docs/specs/poetry-naming-v2.md、docs/tasks/naming-v2.md、docs/tasks/naming-backlog.md。
-- 推荐改进v2.1：规格#26，实施#27–#33；文档docs/specs/poetry-naming-v2-1.md、docs/tasks/naming-v2-1.md。只发布规划和issues，既有人工复核任务继续保留。
+- 推荐改进v2.1：规格#26，实施#27–#33；文档docs/specs/poetry-naming-v2-1.md、docs/tasks/naming-v2-1.md。PR #34已合并部署，7项技术交付与公网验收完成；见docs/verification/2026-12-12-naming-v2-1-release.md。既有人工复核任务继续保留。
 - 优先使用已连接的GitHub工具读取issue正文和评论、创建PR及同步状态；本地gh没有授权时不重复要求登录。
 - ready-for-agent表示需求已准备好，仍需满足正文中的Blocked by；backlog表示后续待评估，不能自动扩大v2。
 - PR以master为基线；代码提交关联对应issue。只有实际验收满足后才关闭任务，不因创建分支或通过一个测试就记完成。

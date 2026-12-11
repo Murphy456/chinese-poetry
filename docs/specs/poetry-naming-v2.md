@@ -4,7 +4,7 @@
 状态：功能已按用户“合并上线”指令发布；PR #25已合并到master，Pages部署与公网验收通过。仓库：Murphy456/chinese-poetry，默认分支master。
 本次发布228组候选，保留AI辅助编辑身份；实际人工内容与语境读音审定尚未完成，相关验收项和issues继续打开。规格中的人工审核要求不因部署成功而视为完成，详见[发布记录](../verification/2026-12-11-naming-v2-release.md)。
 
-后续推荐改进已确认，见[v2.1规格](poetry-naming-v2-1.md)；其分层、姓氏关联和换批规则在实施时替代本文件对应行为，当前尚未实施。本文件保留为v2发布基线。
+推荐改进v2.1已上线，见[v2.1规格](poetry-naming-v2-1.md)与[发布记录](../verification/2026-12-12-naming-v2-1-release.md)；其分层、姓氏关联和换批规则已替代本文件对应行为。本文件保留为v2发布基线。
 
 ## Problem Statement
 

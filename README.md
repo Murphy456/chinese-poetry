@@ -11,7 +11,7 @@
 - 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
 - 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
-- 下一版实现：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。已提交[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)，待合并验收。
+- 当前推荐版本：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)已合并上线，见[v2.1发布验收](docs/verification/2026-12-12-naming-v2-1-release.md)。
 
 ```sh
 npm ci
@@ -21,7 +21,7 @@ npm run dev
 
 发布前执行 `npm run check`。`npm run build` 生成 `dist/`，GitHub Actions 只发布该目录。网站没有后端或付费 API，所有筛选在浏览器完成。
 
-当前已上线起名v2，接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；提供228组不同双字候选和55个另经编辑批准的单字取用。2026-12-11已完成Pages部署与公网验收。候选、释意与分类保留AI辅助编辑标识，实际人工审定继续保留为任务。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
+当前已上线起名推荐v2.1，接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；提供228组不同双字候选和55个另经编辑批准的单字取用。PR #34合并后已完成Pages部署，2026-12-12补齐公网版本与实际交互验收。候选、释意与分类保留AI辅助编辑标识，实际人工审定继续保留为任务。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
 
 ---
 
