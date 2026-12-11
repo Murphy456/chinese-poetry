@@ -27,6 +27,9 @@ try{
   const requests=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>r.name));assert.equal(requests.filter(p=>p.includes('/data/')).length,1,'home only loads manifest');
   await page.screenshot({path:path.join(output,'home-1280.png'),fullPage:true});
   await page.goto(base+'naming/');await page.locator('.name-card').first().waitFor();
+  await page.getByRole('button',{name:'下一页 →'}).focus();await page.keyboard.press('Enter');
+  await page.waitForFunction(()=>document.querySelector('#name-summary').textContent.includes('第 2 /'));
+  assert.equal(await page.locator('#naming-pagination').evaluate(e=>e.contains(document.activeElement)),true,'pagination redraw retains keyboard focus');
   await page.getByPlaceholder('例如：陈').fill('陈');await openAdvanced();await page.locator('input[name=include]').fill('清');await page.getByRole('button',{name:'寻找名字'}).click();
   await page.waitForFunction(()=>document.querySelector('.name-card h3')?.textContent.startsWith('陈')&&document.querySelector('.name-card h3')?.textContent.includes('清'));
   await page.getByRole('button',{name:'复制',exact:true}).first().click();assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('陈清'));

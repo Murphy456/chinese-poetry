@@ -1591,6 +1591,838 @@
           "evidence": "保留争议，不按日光或美玉联想强行归类。"
         }
       }
+    },
+    "兰": {
+      "radical": "丷（繁体蘭为艸）",
+      "meaning": "兰草",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "兰：兰草；部首丷（繁体蘭为艸）。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "薇": {
+      "radical": "艸",
+      "meaning": "薇草",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "薇：薇草；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "蓁": {
+      "radical": "艸",
+      "meaning": "草木繁盛",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "蓁：草木繁盛；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "菁": {
+      "radical": "艸",
+      "meaning": "草木花华",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "菁：草木花华；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "苓": {
+      "radical": "艸",
+      "meaning": "草木名",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "苓：草木名；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "蘩": {
+      "radical": "艸",
+      "meaning": "白蒿",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "蘩：白蒿；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "芳": {
+      "radical": "艸",
+      "meaning": "芳草香气",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "芳：芳草香气；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "芷": {
+      "radical": "艸",
+      "meaning": "白芷",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "芷：白芷；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "茂": {
+      "radical": "艸",
+      "meaning": "草木茂盛",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "茂：草木茂盛；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "菲": {
+      "radical": "艸",
+      "meaning": "芳草茂盛",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "菲：芳草茂盛；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "荷": {
+      "radical": "艸",
+      "meaning": "荷花",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "荷：荷花；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "蕙": {
+      "radical": "艸",
+      "meaning": "蕙草",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "蕙：蕙草；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "芬": {
+      "radical": "艸",
+      "meaning": "草木芳香",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "芬：草木芳香；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "花": {
+      "radical": "艸",
+      "meaning": "花朵",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "花：花朵；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "英": {
+      "radical": "艸",
+      "meaning": "花的本义",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "英：花的本义；部首艸。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "杜": {
+      "radical": "木",
+      "meaning": "杜树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "杜：杜树；部首木。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "枝": {
+      "radical": "木",
+      "meaning": "树枝",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "枝：树枝；部首木。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "桑": {
+      "radical": "木",
+      "meaning": "桑树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "桑：桑树；部首木。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "梨": {
+      "radical": "木",
+      "meaning": "梨树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "梨：梨树；部首木。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "杨": {
+      "radical": "木",
+      "meaning": "杨树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "杨：杨树；部首木。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "竹": {
+      "radical": "竹",
+      "meaning": "竹子",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "竹：竹子；部首竹。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "篁": {
+      "radical": "竹",
+      "meaning": "竹林",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "篁：竹林；部首竹。本项目参照部首并按上述本义归木类（植物本义）；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "浅": {
+      "radical": "水",
+      "meaning": "水深度小",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "浅：水深度小；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "波": {
+      "radical": "水",
+      "meaning": "水波",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "波：水波；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "海": {
+      "radical": "水",
+      "meaning": "海洋",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "海：海洋；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "潮": {
+      "radical": "水",
+      "meaning": "潮水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "潮：潮水；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "深": {
+      "radical": "水",
+      "meaning": "水深",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "深：水深；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "潭": {
+      "radical": "水",
+      "meaning": "深水池",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "潭：深水池；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "流": {
+      "radical": "水",
+      "meaning": "水流",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "流：水流；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "游": {
+      "radical": "水",
+      "meaning": "在水中浮行",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "游：在水中浮行；部首水。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "冰": {
+      "radical": "冫",
+      "meaning": "冻结的水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "冰：冻结的水；部首冫。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "雨": {
+      "radical": "雨",
+      "meaning": "降水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "雨：降水；部首雨。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "雪": {
+      "radical": "雨",
+      "meaning": "降水凝结",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "雪：降水凝结；部首雨。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "露": {
+      "radical": "雨",
+      "meaning": "露水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "露：露水；部首雨。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "霏": {
+      "radical": "雨",
+      "meaning": "雨雪纷飞",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "霏：雨雪纷飞；部首雨。本项目参照部首并按上述本义归水类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "山": {
+      "radical": "山",
+      "meaning": "山岳土石",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "山：山岳土石；部首山。本项目参照部首并按上述本义归土类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "峻": {
+      "radical": "山",
+      "meaning": "山高",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "峻：山高；部首山。本项目参照部首并按上述本义归土类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "岫": {
+      "radical": "山",
+      "meaning": "山穴",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "岫：山穴；部首山。本项目参照部首并按上述本义归土类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "田": {
+      "radical": "田",
+      "meaning": "耕地",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "田：耕地；部首田。本项目参照部首并按上述本义归土类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "熙": {
+      "radical": "火",
+      "meaning": "光明",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "熙：光明；部首火。本项目参照部首并按上述本义归火类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "然": {
+      "radical": "火",
+      "meaning": "燃烧的本义",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "然：燃烧的本义；部首火。本项目参照部首并按上述本义归火类；不代表所有字义或流派均采用此分类。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "逐字编写部首线索和本义说明，不以程序识别部首直接批量认定；非人工审定。"
+        }
+      }
+    },
+    "云": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "淑": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "若": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "茵": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "秋": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "霁": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "霄": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "霭": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
+    },
+    "岚": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "存在不同字义或部首与命名联想不一致，本版保留分类分歧，不贡献筛选元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留语义与分类分歧，未强行确定五行。"
+        }
+      }
     }
   }
 }

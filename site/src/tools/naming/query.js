@@ -67,5 +67,13 @@ export function queryNames(candidates, input = {}, dictionary = {}) {
 
 // The old public filter boundary remains usable by existing callers.
 export function filterNames(candidates, input = {}, dictionary = {}) {
-  return queryNames(candidates, input, dictionary).results;
+  const adapted = candidates.map((n, index) => n.candidateId ? n : {
+    ...n,
+    candidateId: n.id || `legacy:${n.uid || 'unknown'}:${n.name}`,
+    editorOrder: index,
+    // Only v1 callers keep their already published single-letter behavior.
+    // New v2 data must provide explicitly reviewed singles in the build input.
+    singles: [...new Set(letters(n.name))].map(name => ({ name, legacy: true })),
+  });
+  return queryNames(adapted, input, dictionary).results;
 }

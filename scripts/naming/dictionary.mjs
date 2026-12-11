@@ -12,7 +12,7 @@ function reading(word) {
   return pinyin(word, options).map((s, i) => /\p{Script=Han}/u.test(s) ? null : s);
 }
 
-export function buildNamingDictionary(root, candidates) {
+export function buildNamingDictionary(root, candidates, corpusCharacters) {
   const editorialFile = path.join(root, 'site/src/data/naming/characters.json');
   const editorial = fs.existsSync(editorialFile) ? JSON.parse(fs.readFileSync(editorialFile)) : { characters: {} };
   for (const [char, entry] of Object.entries(editorial.characters)) {
@@ -32,5 +32,8 @@ export function buildNamingDictionary(root, candidates) {
     n.pronunciation = { syllables: selected?.syllables || reading(n.name), status: selected ? 'editor-selected' : 'dictionary-suggestion', source: 'pinyin-pro@3.29.5', note: selected?.note || '普通话词典建议；姓名和古诗语境可能有特读，请实际朗读确认。' };
     for (const single of n.singles) single.pronunciation = { syllables: [n.pronunciation.syllables[Array.from(n.name).indexOf(single.name)]], status: n.pronunciation.status, source: n.pronunciation.source, note: n.pronunciation.note };
   }
-  return { schemaVersion: 2, ruleVersion: 'radical-semantic-v1', sources: [{ id: 'pinyin-pro@3.29.5', license: 'MIT', url: 'https://github.com/zh-lx/pinyin-pro', revision: '0785234b4dc0fa3ea9f244e3d77703b2df6a9db4' }], characters, surnames, syllables: [...new Set(Object.values(characters).flatMap(c => c.readings).map(plainPinyin))], homophones: [{ syllables: ['wu', 'zhi'], association: '无知', note: '普通话去声调后的近音联想，请结合实际读法自行判断。' }, { syllables: ['wu', 'li'], association: '无礼', note: '普通话近音联想，不是对姓名的评判。' }, { syllables: ['wu', 'xin'], association: '无心', note: '普通话近音联想，请自行朗读确认。' }], review: { kind: 'ai-editorial', reviewer: 'Codex', date: '2026-12-11', note: '词典建议、编辑分类与真实人工审核分开记录。' } };
+  // Validate spelling against readings of the full corpus, not only the small
+  // surname table. This does not claim that the family pronunciation is known.
+  const syllables = [...new Set(polyphonic([...corpusCharacters].join(''), options).flat().filter(s => !/\p{Script=Han}/u.test(s)).map(plainPinyin))];
+  return { schemaVersion: 2, ruleVersion: 'radical-semantic-v1', sources: [{ id: 'pinyin-pro@3.29.5', license: 'MIT', url: 'https://github.com/zh-lx/pinyin-pro', revision: '0785234b4dc0fa3ea9f244e3d77703b2df6a9db4' }], characters, surnames, syllables, homophones: [{ syllables: ['wu', 'zhi'], association: '无知', note: '普通话去声调后的近音联想，请结合实际读法自行判断。' }, { syllables: ['wu', 'li'], association: '无礼', note: '普通话近音联想，不是对姓名的评判。' }, { syllables: ['wu', 'xin'], association: '无心', note: '普通话近音联想，请自行朗读确认。' }], review: { kind: 'ai-editorial', reviewer: 'Codex', date: '2026-12-11', note: '词典建议、编辑分类与真实人工审核分开记录。' } };
 }

@@ -82,10 +82,11 @@ for (const [char, rows] of postings) {
   fs.writeFileSync(path.join(out, `chars/${char.codePointAt(0).toString(16)}.bin`), buf);
 }
 const { candidates, stats: namingStats } = naming.finish();
-const dictionary = buildNamingDictionary(root, candidates);
+const dictionary = buildNamingDictionary(root, candidates, postings.keys());
 const candidateChars = [...new Set(candidates.flatMap(n => Array.from(n.name)))];
 namingStats.characters = Object.fromEntries(['reviewed', 'disputed', 'unknown'].map(status => [status, candidateChars.filter(c => dictionary.characters[c].element.status === status).length]));
 namingStats.uniqueSingles = new Set(candidates.flatMap(n => n.singles.map(s => s.name))).size;
+namingStats.editorialDigest = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'site/src/data/naming/candidates.json'))).update(fs.readFileSync(path.join(root, 'site/src/data/naming/characters.json'))).update(fs.readFileSync(path.join(root, 'package-lock.json'))).digest('hex');
 write('naming-dictionary.json', dictionary);
 write('names.json', candidates);
 const manifest = { version: 1, revision, sourceDigest: digest.digest('hex'), collections: COLLECTIONS.map(c => ({ ...c, ...totals[c.id] })), poems: poemCount, lines: lineCount, characters: postings.size, input: Object.values(totals).reduce((n,s) => n+s.input,0), sourceFiles: filesCount, skipped, duplicates, lineSize, poemSize, namingCandidates: candidates.length, naming: namingStats };

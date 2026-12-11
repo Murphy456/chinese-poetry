@@ -12,8 +12,11 @@ function locate(seed, poem, simplify) {
   if (poem.original[paragraph] !== original) throw new Error(`原文已变化：${seed.name}`);
   const simple = poem.paragraphs[paragraph];
   const text = chars(simple), used = new Set(), positions = [];
+  const nameChars = chars(seed.name);
+  const continuousStart = text.findIndex((_, i) => text.slice(i, i + nameChars.length).join('') === seed.name);
   let after = 0;
-  for (const char of chars(seed.name)) {
+  if (continuousStart >= 0) positions.push(...nameChars.map((_, i) => continuousStart + i));
+  else for (const char of nameChars) {
     let index = text.findIndex((c, i) => i >= after && c === char && !used.has(i));
     if (index < 0) index = text.findIndex((c, i) => c === char && !used.has(i));
     if (index < 0) throw new Error(`取字未命中：${seed.name}`);

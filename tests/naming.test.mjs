@@ -59,3 +59,41 @@ test('five-element constraints use reviewed given-name letters, with explicit an
   assert.equal(queryNames(names, { include: '清扬', elements: ['water'] }, dictionary).results.length, 1);
   assert.equal(queryNames(names, { include: '明月', elements: ['fire'] }, dictionary).results.length, 0);
 });
+
+test('a surname outside the short surname table can still be corrected explicitly', () => {
+  const dictionary = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-dictionary.json')));
+  const found = queryNames(names, { surname: '庄', surnamePinyin: 'zhuāng', include: '清泉' }, dictionary);
+  assert.deepEqual(found.errors, []);
+  assert.equal(found.results[0].pronunciation.text, 'zhuāng qīng quán');
+  const homophone = queryNames(names, { surname: '吴', length: '1', include: '知' }, dictionary).results[0];
+  assert.equal(homophone.pronunciation.homophones[0].association, '无知');
+});
+
+test('an actual continuous word is preferred over earlier repeated characters elsewhere in the paragraph', () => {
+  const candidate = names.find(n => n.name === '如琢');
+  assert.equal(candidate.extraction, '连续取字');
+  const [first, second] = candidate.sourceRef.simplePositions;
+  assert.equal(second, first + 1);
+  assert.equal(Array.from(candidate.quote).slice(first, second + 1).join(''), '如琢');
+});
+
+test('the existing filter interface can still read v1 published records and their single-letter choices', () => {
+  const legacy = names.slice(0, 3).map((n, i) => ({ id: `name-${i}`, name: n.name, theme: n.theme, quote: n.quote, uid: n.uid, collection: n.collection }));
+  assert.equal(filterNames(legacy).length, 3);
+  assert.equal(filterNames(legacy, { length: '1', include: '清' })[0].name, '清');
+});
+
+test('manual pinyin rejects multiple or misplaced tone marks and never invents a neutral tone', () => {
+  const dictionary = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-dictionary.json')));
+  assert.ok(queryNames(names, { surname: '单', surnamePinyin: 'shāń' }, dictionary).errors.length);
+  assert.ok(queryNames(names, { surname: '单', surnamePinyin: 'shǎn4' }, dictionary).errors.length);
+  assert.ok(queryNames(names, { surname: '单', surnamePinyin: 'xǐan' }, dictionary).errors.length);
+  const unspecified = queryNames(names, { surname: '单', surnamePinyin: 'shan', include: '清泉' }, dictionary).results[0];
+  assert.equal(unspecified.pronunciation.tones, '?–1–2');
+});
+
+test('the release catalog has 200–300 distinct double-character names across all five collections', () => {
+  assert.ok(names.length >= 200 && names.length <= 300, `actual catalog: ${names.length}`);
+  assert.equal(new Set(names.map(n => n.name)).size, names.length);
+  assert.deepEqual(new Set(names.map(n => n.collection)), new Set(['shijing', 'chuci', 'tang', 'song', 'ci']));
+});

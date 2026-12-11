@@ -21,3 +21,5 @@ form .element-options input[type=checkbox]{width:15px;height:15px;margin:0;paddi
 .name-detail{font-size:11px;color:#748166;border-top:1px solid #edf0e8;padding-top:12px;margin-top:12px;overflow-wrap:anywhere}.name-detail summary{cursor:pointer;color:var(--green)}.name-detail p{margin-top:10px}.name-detail a{text-decoration:underline;text-underline-offset:3px}
 .relax-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}.filter-panel{max-height:calc(100vh - 40px);overflow:auto}
 @media(max-width:600px){.filter-panel{max-height:none;overflow:visible}.filter-panel #surname-help{margin:0;grid-column:1/-1;order:0}.advanced-fields{grid-template-columns:1fr 1fr}.advanced-fields>.field-help,.advanced-fields>.elements-field,.advanced-fields>label:has([name=elementMode]),.advanced-fields>label:has([name=surnamePinyin]){grid-column:1/-1}.element-options{gap:10px}.element-options label{padding:7px 10px}.naming-workspace .filter-panel form>fieldset{grid-column:1/-1}}
+
+@media(max-width:600px){.naming-workspace .filter-panel form>label{grid-column:1/-1}}

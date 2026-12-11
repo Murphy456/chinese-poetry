@@ -1,7 +1,7 @@
 import './style.css';
 import { namingView, mountNaming } from './tools/naming/page.js';
 import { escapeHTML as esc } from './lib/html.js';
-import { COLLECTIONS, THEMES, HAN, validateCharacter, filterNames, sourceURL, favoriteKey } from './lib/core.js';
+import { COLLECTIONS, validateCharacter, sourceURL, favoriteKey } from './lib/core.js';
 import { base, manifest, names, namingDictionary, poemById, linesByIds, searchCharacter } from './lib/data.js';
 import { loadFavorites, saveFavorites } from './lib/storage.js';
 import { tools } from './data/tools.js';
