@@ -26,12 +26,12 @@ export function namingView({ intro, icon }) {
         <fieldset class="elements-field"><legend>手动选五行 <span class="optional">可不选</span></legend><div class="element-options">${Object.entries(ELEMENTS).map(([v, label]) => `<label><input type="checkbox" name="elements" value="${v}"><span>${label}</span></label>`).join('')}</div></fieldset>
         <label>五行匹配方式<select name="elementMode"><option value="any">名字至少命中所选任一种</option><option value="all">名字覆盖全部所选元素</option></select></label>
         <p class="field-help">仅计算名字，不含姓氏。按部首和字义作编辑分类；争议、未知不计作命中。这里只表达传统文化偏好。</p>
-        <label>姓氏读音纠正<input name="surnamePinyin" placeholder="例如：shàn / shan4" autocomplete="off" aria-describedby="surname-pinyin-help"></label>
+        <fieldset class="surname-options"><legend>结合姓氏看看</legend><label><input type="checkbox" name="avoidRepeated" checked> 优先减少姓与名重字</label><label><input type="checkbox" name="avoidHomophones" checked> 优先避开已识别谐音提醒</label><p class="field-help">只调整同等偏好的先后，不排除名字。声调只作提示；姓氏留空时这两项不参与。</p></fieldset><label>姓氏读音纠正<input name="surnamePinyin" placeholder="例如：shàn / shan4" autocomplete="off" aria-describedby="surname-pinyin-help"></label>
         <p id="surname-pinyin-help" class="field-help">复姓按字用空格分开，例如 ōu yáng。空着采用词典建议；可按家族读法纠正。</p>
       </div></details>
       <button class="button dark full" type="submit">寻找名字 ${icon('arrow')}</button><p class="form-error" id="naming-error" role="alert"></p><button class="reset" type="reset">重置条件</button>
     </form><div class="panel-note">${icon('book')}<p>出处由原始记录核验，释意与偏好标签为编辑判断。名字是否合适，还请结合姓氏念一念。</p></div>
-  </aside><section class="results-area" aria-label="名字候选"><div class="results-heading"><div><h2>这一份诗意，送给你。</h2><p id="name-summary" role="status">正在翻开诗集…</p></div><span class="small-pill">有诗可循</span></div><p id="name-conditions" class="conditions" aria-live="polite"></p><div id="naming-results" class="name-grid"></div><div id="naming-pagination" class="pagination"></div><p class="results-note" id="name-scope"></p></section></div></main>`;
+  </aside><section class="results-area" aria-label="名字候选"><div class="results-heading"><div><h2>这一份诗意，送给你。</h2><p id="name-summary" role="status">正在翻开诗集…</p></div><span class="small-pill">有诗可循</span></div><p id="name-conditions" class="conditions" aria-live="polite"></p><div id="naming-output"><section aria-label="推荐"><h3 class="pool-heading">推荐</h3><p id="recommended-summary" class="pool-summary" role="status"></p><div id="naming-results" class="name-grid"></div><div id="naming-pagination" class="pagination"></div></section><details id="naming-inspiration" class="inspiration-section" hidden><summary>其他灵感 <span id="inspiration-count"></span></summary><p class="field-help">这些名字仍满足全部明确条件，部分偏好尚未匹配，请查看卡片上的说明。</p><p id="inspiration-summary" class="pool-summary" role="status"></p><div id="inspiration-results" class="name-grid"></div><div id="inspiration-pagination" class="pagination"></div></details></div><p class="results-note" id="name-scope"></p></section></div></main>`;
 }
 
 function conditionSummary(q) {
@@ -55,74 +55,136 @@ function elementView(n, active) {
   return `${active ? `<div class="element-summary">${n.characterInfo.map(c => `<span>${esc(c.char)} · ${c.element.status === 'reviewed' ? ELEMENTS[c.element.value] : c.element.status === 'disputed' ? '有争议' : '未知'}</span>`).join('')}</div>` : ''}<details class="element-detail"><summary>看看汉字五行的分类依据</summary>${n.characterInfo.map(c => `<p><strong>${esc(c.char)}</strong>：${esc(c.element.reason)}${c.radical ? `（部首 ${esc(c.radical)}）` : ''}</p>`).join('')}<p class="field-help">本项目按部首和字义作编辑分类，不是统一权威归属；争议与未知不计作命中。</p></details>`;
 }
 
+const preferenceStatus = { matched: '匹配', compatible: '中性兼容参考', unmatched: '未匹配', unknown: '标签待确认' };
+function preferenceText(n) {
+  return n.preferences.length ? n.preferences.map(p => `${p.label}：${preferenceStatus[p.status]}`).join('；') : '未设置性别、风格或寓意偏好。';
+}
+
+function cardView(n, query, { registerResult, actions }) {
+  const context = `${n.author}《${n.title}》`, note = n.note;
+  const repeat = n.surnameReminder.repeated.length ? `姓与名重字：${n.surnameReminder.repeated.join('、')}（${query.avoidRepeated ? '已参与同档排序' : '当前只提示'}）` : '';
+  const pending = n.surnameReminder.homophone === 'pending' ? '读音待确认，暂不能完成有限谐音检查。' : '';
+  const text = `${n.fullName}\n${n.pronunciation.text}（字典声调 ${n.pronunciation.tones}${n.pronunciation.manual ? '；姓氏手动纠音' : ''}）\n${n.pronunciation.warnings.join(' ')}\n${n.pronunciation.homophones.map(h => '近音联想：' + h.association).join(' ')}\n${repeat} ${pending}\n「${n.quote}」\n${context}\n取字：${n.name}（${n.single ? '单字取用' : n.extraction}）\n编辑释意：${note}\n语境提醒：${n.contextNote}\n明确条件：全部满足\n偏好：${preferenceText(n)}\n五行编辑分类：${n.characterInfo.map(c => c.char + '：' + (c.element.status === 'reviewed' ? ELEMENTS[c.element.value] : c.element.status === 'disputed' ? '有争议' : '未知')).join('、')}`;
+  const key = registerResult(n, text);
+  return `<article class="name-card" data-candidate="${esc(n.logicalId)}"><div class="name-card-top"><span class="theme-tag">诗词取名</span><span class="collection-label">${COLLECTIONS.find(c => c.id === n.collection).label}</span></div><h3>${query.surname ? `<span class="surname">${esc(query.surname)}</span>` : ''}${esc(n.name)}</h3>${pronunciationView(n)}${elementView(n, query.elements.length)}<p class="match-note">明确条件已满足 · ${esc(preferenceText(n))}</p>${repeat ? `<p class="surname-note">${esc(repeat)}</p>` : ''}${pending ? `<p class="surname-note">${esc(pending)}</p>` : ''}<p class="name-quote">${quoteView(n)}</p><p class="extraction">取字：${Array.from(n.name).map(esc).join(' · ')} <span>${n.single ? '单字取用' : n.extraction}</span></p><p class="poem-credit">${esc(context)}</p><p class="name-note"><span>编辑释意</span>${esc(note)}</p><details class="label-detail"><summary>偏好标签的编辑依据</summary>${Object.entries(n.labelEvidence || {}).map(([field, entry]) => `<p>${{ genders: '性别倾向', styles: '风格', meanings: '寓意' }[field]}：${esc(entry.reason)}</p>`).join('')}<p class="field-help">AI辅助编辑，不是实际人工审定或性别人群统计。</p></details><details class="name-detail"><summary>看看取字与上下文</summary><p>${esc(n.contextNote)}</p><p class="field-help">原文：${esc(n.original)}</p><a href="${esc(sourceURL(n))}" target="_blank" rel="noopener">核对源文件</a></details>${actions(key, n.poemId)}</article>`;
+}
+
+const poolElements = {
+  recommended: { label: '推荐', cards: '#naming-results', nav: '#naming-pagination', summary: '#recommended-summary' },
+  inspiration: { label: '其他灵感', cards: '#inspiration-results', nav: '#inspiration-pagination', summary: '#inspiration-summary' },
+};
+const newSeed = () => crypto.getRandomValues(new Uint32Array(2)).join('-');
+
 export async function mountNaming({ loadNames, loadDictionary = async () => ({}), actions, registerResult, resetResults, onResultsRendered }) {
-  const form = $('#naming-form');
-  let data, dictionary, results = [], query = {}, ticket = 0, pageIndex = 0;
-  function paint(index = 0) {
-    pageIndex = index;
+  const form = $('#naming-form'), other = $('#naming-inspiration');
+  let data, dictionary, round, ticket = 0;
+  const seenFor = () => Object.fromEntries(Object.entries(round.pools).map(([key, pool]) => [key, [...pool.seen]]));
+  function showNext(key) {
+    const pool = round.pools[key];
+    if (pool.index + 1 < pool.history.length) { pool.index++; return; }
+    const found = queryNames(data, round.query, dictionary, { seed: round.seed, seen: seenFor() });
+    const batch = found.batches[key];
+    if (!batch.length) return;
+    pool.history.push(batch); pool.index++;
+    batch.forEach(n => pool.seen.add(n.logicalId));
+  }
+  function start(found, seed) {
+    round = { key: found.queryKey, seed, query: found.query, found, pools: Object.fromEntries(Object.keys(poolElements).map(key => [key, { seen: new Set(), history: [], index: -1 }])) };
+    other.open = !found.groups.recommended.length && Boolean(found.groups.inspiration.length);
+    showNext('recommended');
+    if (other.open) showNext('inspiration');
+  }
+  function controls(key, total) {
+    const pool = round.pools[key], label = poolElements[key].label;
+    const remaining = total - pool.seen.size, nextSaved = pool.index + 1 < pool.history.length;
+    if (!total) return '';
+    return `<button type="button" class="button light small-button" data-pool="${key}" data-batch="prev" aria-label="${label}上一批" ${pool.index <= 0 ? 'disabled' : ''}>← 上一批</button><span>第 ${pool.index + 1} 批</span><button type="button" class="button light small-button" data-pool="${key}" data-batch="next" aria-label="${label}${nextSaved ? '下一批' : '换一批'}" ${!remaining && !nextSaved ? 'disabled' : ''}>${nextSaved ? '下一批' : '换一批'} →</button>${!remaining ? `<p class="batch-exhausted">已看完${label}的 ${total} 个候选。<button type="button" class="reset" data-pool="${key}" data-batch="restart">重新浏览</button></p>` : ''}`;
+  }
+  function render() {
+    if (!round) return;
+    const { found, query } = round;
     resetResults();
-    $('#name-summary').textContent = `找到 ${results.length} 个候选${results.length ? ` · 第 ${index + 1} / ${Math.ceil(results.length / 8)} 页 · 正在看 ${index * 8 + 1}–${Math.min((index + 1) * 8, results.length)}` : ""}`;
-    $('#name-conditions').textContent = conditionSummary(query);
-    $('#naming-results').innerHTML = results.length ? results.slice(index * 8, index * 8 + 8).map(n => {
-      const context = `${n.author}《${n.title}》`;
-      const note = n.single ? n.note || `由「${n.parentName}」的原句选取单字。` : n.note;
-      const text = `${n.fullName}\n${n.pronunciation.text}（字典声调 ${n.pronunciation.tones}${n.pronunciation.manual ? '；姓氏手动纠音' : ''}）\n${n.pronunciation.warnings.join(' ')}\n${n.pronunciation.homophones.map(h => '近音联想：' + h.association).join(' ')}\n「${n.quote}」\n${context}\n取字：${n.name}（${n.single ? '单字取用' : n.extraction}）\n编辑释意：${note}\n语境提醒：${n.contextNote}\n偏好匹配：${n.matches.length ? n.matches.join('、') : '未特别匹配；仍符合全部明确条件'}\n五行编辑分类：${n.characterInfo.map(c => c.char + '：' + (c.element.status === 'reviewed' ? ELEMENTS[c.element.value] : c.element.status === 'disputed' ? '有争议' : '未知')).join('、')}`;
-      const key = registerResult(n, text);
-      return `<article class="name-card"><div class="name-card-top"><span class="theme-tag">诗词取名</span><span class="collection-label">${COLLECTIONS.find(c => c.id === n.collection).label}</span></div><h3>${query.surname ? `<span class="surname">${esc(query.surname)}</span>` : ''}${esc(n.name)}</h3>${pronunciationView(n)}${elementView(n, query.elements?.length)}${query.gender || query.style || query.meaning ? `<p class="match-note">${n.matches.length ? '偏好接近：' + n.matches.map(esc).join(' · ') : '符合明确条件，可作为另一种风格参考'}</p>` : ''}<p class="name-quote">${quoteView(n)}</p><p class="extraction">取字：${Array.from(n.name).map(esc).join(' · ')} <span>${n.single ? '单字取用' : n.extraction}</span></p><p class="poem-credit">${esc(context)}</p><p class="name-note"><span>编辑释意</span>${esc(note)}</p><details class="name-detail"><summary>看看取字与上下文</summary><p>${esc(n.contextNote)}</p><p class="field-help">原文：${esc(n.original)}</p><a href="${esc(sourceURL(n))}" target="_blank" rel="noopener">核对源文件</a></details>${actions(key, n.poemId)}</article>`;
-    }).join('') : `<div class="empty-state"><h3>暂时没有这样的组合</h3><p>所有明确条件都已保留。可由你决定放宽哪一项，不会自动拼出新名字。</p><div class="relax-actions">${[['include', '取消指定字'], ['exclude', '取消避讳字'], ['collection', '不限诗集'], ['elements', '暂不限制五行']].filter(([key]) => query[key]?.length).map(([key, label]) => `<button type="button" class="button light small-button" data-relax="${key}">${label}</button>`).join('')}</div></div>`;
-    const pages = Math.ceil(results.length / 8);
-    $('#naming-pagination').innerHTML = pages > 1 ? `<button class="button light small-button" data-page="${index - 1}" ${index === 0 ? 'disabled' : ''}>← 上一页</button><span>第 ${index + 1} / ${pages} 页</span><button class="button light small-button" data-page="${index + 1}" ${index + 1 === pages ? 'disabled' : ''}>下一页 →</button>` : '';
+    $('#name-summary').textContent = `符合明确条件 ${found.results.length} 个 · 推荐 ${found.groups.recommended.length} 个 · 其他灵感 ${found.groups.inspiration.length} 个`;
+    $('#name-conditions').textContent = conditionSummary(query) + (query.surname ? ` · 姓名重字优先${query.avoidRepeated ? '开启' : '关闭'} · 有限谐音优先${query.avoidHomophones ? '开启' : '关闭'}` : ' · 姓氏留空，姓名关联排序不参与');
+    other.hidden = !found.groups.inspiration.length;
+    $('#inspiration-count').textContent = `（${found.groups.inspiration.length} 个）`;
+    for (const [key, elements] of Object.entries(poolElements)) {
+      const pool = round.pools[key], batch = pool.history[pool.index] || [], total = found.groups[key].length;
+      $(elements.summary).textContent = total ? `${elements.label}共 ${total} 个 · 第 ${pool.index + 1} 批 · 本批 ${batch.length} 个 · 剩余未看 ${total - pool.seen.size} 个` : '';
+      $(elements.cards).innerHTML = batch.map(n => cardView(n, query, { registerResult, actions })).join('');
+      $(elements.nav).innerHTML = controls(key, total);
+    }
+    if (!found.results.length) {
+      $('#naming-results').innerHTML = `<div class="empty-state"><h3>暂时没有这样的组合</h3><p>所有明确条件都已保留。可由你决定放宽哪一项，不会自动拼出新名字。</p><div class="relax-actions">${[['include', '取消指定字'], ['exclude', '取消避讳字'], ['collection', '不限诗集'], ['elements', '暂不限制五行']].filter(([key]) => query[key]?.length).map(([key, label]) => `<button type="button" class="button light small-button" data-relax="${key}">${label}</button>`).join('')}</div></div>`;
+    } else if (!found.groups.recommended.length) {
+      $('#naming-results').innerHTML = '<div class="empty-state"><h3>暂无全部偏好匹配</h3><p>符合明确条件的名字仍在下方“其他灵感”，每个名字都标明未匹配项。</p></div>';
+    }
+    const entries = query.length === '1' ? [...new Map(data.flatMap(n => n.singles).map(n => [n.name, n])).values()] : data;
+    const unknown = Object.fromEntries(['genders', 'styles', 'meanings'].map(k => [k, entries.filter(n => n.labelEvidence?.[k]?.status !== 'reviewed').length]));
+    const chars = [...new Set(data.flatMap(n => Array.from(n.name)))], classified = chars.filter(c => dictionary.characters[c].element.status === 'reviewed').length, disputed = chars.filter(c => dictionary.characters[c].element.status === 'disputed').length;
+    $('#name-scope').textContent = `当前目录 ${data.length} 组双字、${new Set(data.flatMap(n => n.singles.map(s => s.name))).size} 个单字。${query.length}字候选标签待确认：性别倾向 ${unknown.genders}、风格 ${unknown.styles}、寓意 ${unknown.meanings}。用字 ${chars.length} 个：五行已分类 ${classified}，争议 ${disputed}，未知 ${chars.length - classified - disputed}。未设置偏好时只按明确条件推荐。释意与标签为AI辅助编辑，尚非实际人工审定。`;
     onResultsRendered();
   }
-  async function search() {
+  async function search({ force = false } = {}) {
     const request = ++ticket;
-    const input = Object.fromEntries(new FormData(form));
-    input.elements = new FormData(form).getAll('elements');
-    for (const key of ['surname', 'include', 'exclude', 'surnamePinyin']) input[key] = input[key].trim();
+    const values = new FormData(form), input = Object.fromEntries(values);
+    input.elements = values.getAll('elements');
+    for (const key of ['avoidRepeated', 'avoidHomophones']) input[key] = form.elements.namedItem(key).checked;
     try {
       const { Converter } = await import('opencc-js/t2cn');
       const simplify = Converter({ from: 't', to: 'cn' });
-      for (const key of ['surname', 'include', 'exclude']) input[key] = simplify(input[key]);
+      for (const key of ['surname', 'include', 'exclude']) input[key] = simplify(input[key].trim());
       if (request !== ticket || !data) return;
-      const found = queryNames(data, input, dictionary);
-      query = found.query; results = found.results;
+      const seed = newSeed(), found = queryNames(data, input, dictionary, { seed });
       $('#naming-error').textContent = found.errors.join(' ');
-      paint();
+      $('#naming-search-retry').hidden = true;
+      if (found.errors.length) {
+        if (round) { render(); $('#name-summary').textContent += ' · 本次条件未生效，仍显示上次结果'; }
+        return;
+      }
+      if (force || round?.key !== found.queryKey) start(found, seed);
+      render();
     } catch {
       if (request !== ticket) return;
-      $('#name-summary').textContent = '这次筛选还未完成';
-      $('#naming-results').innerHTML = '<div class="empty-state"><h3>筛选暂时未能完成</h3><p>请保留条件，重新尝试。</p><button class="button light" data-retry-search>重试筛选</button></div>';
-      $('#naming-pagination').innerHTML = '';
+      $('#naming-error').textContent = '这次筛选还未完成，条件和上次结果已保留。请重试。';
+      $('#naming-search-retry').hidden = false;
     }
   }
+  const retry = document.createElement('button');
+  retry.id = 'naming-search-retry'; retry.type = 'button'; retry.className = 'button light full'; retry.textContent = '重试筛选'; retry.hidden = true;
+  form.append(retry); retry.onclick = () => search();
   form.onsubmit = event => { event.preventDefault(); search(); };
-  form.onreset = () => setTimeout(search);
-  $('#naming-pagination').onclick = event => {
-    const button = event.target.closest('[data-page]');
-    if (!button) return;
-    const target = Number(button.dataset.page), direction = target > pageIndex ? 1 : -1;
-    paint(target);
-    const replacement = $('#naming-pagination').querySelector(`[data-page="${target + direction}"]:not(:disabled)`) || $('#naming-pagination').querySelector('button:not(:disabled)');
-    replacement?.focus();
+  form.onreset = () => setTimeout(() => search({ force: true }));
+  $('#naming-output').onclick = event => {
+    const button = event.target.closest('[data-batch], [data-relax]');
+    if (!button || !round) return;
+    if (button.dataset.relax) {
+      if (button.dataset.relax === 'elements') form.querySelectorAll('[name=elements]').forEach(el => { el.checked = false; });
+      else form.elements.namedItem(button.dataset.relax).value = '';
+      search(); return;
+    }
+    const key = button.dataset.pool, action = button.dataset.batch;
+    if (action === 'restart') {
+      start(queryNames(data, round.query, dictionary), newSeed());
+      if (key === 'inspiration') { other.open = true; if (round.pools.inspiration.index < 0) showNext('inspiration'); }
+    }
+    else if (action === 'prev') round.pools[key].index = Math.max(0, round.pools[key].index - 1);
+    else showNext(key);
+    render();
+    const nav = $(poolElements[key].nav);
+    (nav.querySelector(`[data-batch="${action}"]:not(:disabled)`) || nav.querySelector('button:not(:disabled)') || $(poolElements[key].summary)).focus();
   };
-  $('#naming-results').onclick = event => {
-    if (event.target.closest('[data-retry-search]')) search();
-    const button = event.target.closest('[data-relax]');
-    if (!button) return;
-    if (button.dataset.relax === 'elements') form.querySelectorAll('[name=elements]').forEach(el => { el.checked = false; });
-    else form.elements.namedItem(button.dataset.relax).value = '';
-    search();
+  other.ontoggle = () => {
+    if (other.open && round && round.pools.inspiration.index < 0) { showNext('inspiration'); render(); }
   };
   try {
+    form.querySelector('[type=submit]').disabled = true;
     [data, dictionary] = await Promise.all([loadNames(), loadDictionary()]);
-    const chars = [...new Set(data.flatMap(n => Array.from(n.name)))];
-    const covered = chars.filter(c => dictionary.characters[c].element.status === 'reviewed').length;
-    const disputed = chars.filter(c => dictionary.characters[c].element.status === 'disputed').length;
-    $('#name-scope').textContent = `候选用字 ${chars.length} 个：五行已分类 ${covered} 个，有争议 ${disputed} 个，未知 ${chars.length - covered - disputed} 个。未选五行时不受这些状态限制。当前 ${data.length} 组不同双字候选；单字仅显示另经编辑复核的取用。释意和标签为AI辅助编辑，尚非人工审定结论。`;
+    form.querySelector('[type=submit]').disabled = false;
     await search();
   } catch (error) {
     $('#name-summary').textContent = '诗集暂时没有打开';
     $('#naming-results').innerHTML = `<div class="empty-state"><p>${esc(error.message)}</p><button class="button light" id="retry-names">重新加载</button></div>`;
-    $('#retry-names').onclick = () => mountNaming({ loadNames, loadDictionary, actions, registerResult, resetResults, onResultsRendered });
+    $('#retry-names').onclick = () => { retry.remove(); mountNaming({ loadNames, loadDictionary, actions, registerResult, resetResults, onResultsRendered }); };
   }
 }

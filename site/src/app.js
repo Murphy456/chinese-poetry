@@ -50,7 +50,7 @@ function toggleFavorite(item) {
   favorites = next; updateFavoriteButtons(); toast(saved ? '已取消收藏' : '已收入这台设备的收藏');
 }
 function showFavorites() {
-  showDialog(`<h2>收藏的诗意 <span class="count-text">${favorites.length}</span></h2><p class="muted">保存在当前浏览器，换设备不会同步。</p><div class="saved-list">${favorites.length ? favorites.map(f=>`<article class="saved-item"><div><h3>${esc(f.label)}</h3><p>${esc(f.context)}</p>${f.pronunciation ? `<p>${esc(f.pronunciation.text)} · 保存时的读音快照</p>` : `<p>历史收藏：保留保存时的内容，未推断姓氏或读音。</p>`}</div><div class="card-actions"><a class="text-action" href="${esc(/^https:\/\/github\.com\/Murphy456\/chinese-poetry\/blob\//.test(f.source||'') ? f.source : 'https://github.com/Murphy456/chinese-poetry')}" target="_blank" rel="noopener">保存时的出处</a><button class="text-action" data-remove="${esc(f.key)}">移除</button></div></article>`).join('') : `<div class="empty-state">${icon('star')}<h3>还没有收藏</h3><p>看到喜欢的名字或诗句，点一下星星就能留在这里。</p></div>`}</div>${favorites.length?'<button class="button light" id="clear-favorites">清空收藏</button>':''}`);
+  showDialog(`<h2>收藏的诗意 <span class="count-text">${favorites.length}</span></h2><p class="muted">保存在当前浏览器，换设备不会同步。</p><div class="saved-list">${favorites.length ? favorites.map(f=>`<article class="saved-item"><div><h3>${esc(f.label)}</h3><p>${esc(f.context)}</p>${f.pronunciation ? `<p>${esc(f.pronunciation.text)} · 保存时的读音快照</p>` : `<p>历史收藏：保留保存时的内容，未推断姓氏或读音。</p>`}${f.explanation ? `<details><summary>保存时的解释</summary><p class="saved-explanation">${esc(f.explanation)}</p></details>` : ''}</div><div class="card-actions"><a class="text-action" href="${esc(/^https:\/\/github\.com\/Murphy456\/chinese-poetry(?:-tools)?\/blob\//.test(f.source||'') ? f.source : 'https://github.com/Murphy456/chinese-poetry')}" target="_blank" rel="noopener">保存时的出处</a><button class="text-action" data-remove="${esc(f.key)}">移除</button></div></article>`).join('') : `<div class="empty-state">${icon('star')}<h3>还没有收藏</h3><p>看到喜欢的名字或诗句，点一下星星就能留在这里。</p></div>`}</div>${favorites.length?'<button class="button light" id="clear-favorites">清空收藏</button>':''}`);
   $('#clear-favorites')?.addEventListener('click', e => { if (e.target.dataset.confirm !== 'yes') { e.target.dataset.confirm='yes'; e.target.textContent='再点一次，确认清空'; return; } if (saveFavorites([])) { favorites=[]; updateFavoriteButtons(); showFavorites(); } else toast('浏览器暂时无法保存变更。'); });
 }
 $('#open-favorites').onclick = showFavorites;
@@ -87,7 +87,7 @@ async function initNaming() {
   await mountNaming({ loadNames: names, loadDictionary: namingDictionary, actions, onResultsRendered: updateFavoriteButtons, resetResults() { savedData.clear(); copyData.clear(); },
     registerResult(n, text) {
       const key = favoriteKey('name', n, n.fullName);
-      savedData.set(key, { key, label: n.fullName, context: `${n.author}《${n.title}》`, poemId: n.poemId, source: sourceURL(n), candidateId: n.candidateId, uid: n.uid, fullName: n.fullName, pronunciation: n.pronunciation });
+      savedData.set(key, { key, label: n.fullName, context: `${n.author}《${n.title}》`, poemId: n.poemId, source: sourceURL(n), candidateId: n.candidateId, uid: n.uid, fullName: n.fullName, pronunciation: n.pronunciation, explanation: text });
       copyData.set(key, text); return key;
     },
   });

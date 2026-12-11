@@ -97,3 +97,77 @@ test('the release catalog has 200–300 distinct double-character names across a
   assert.equal(new Set(names.map(n => n.name)).size, names.length);
   assert.deepEqual(new Set(names.map(n => n.collection)), new Set(['shijing', 'chuci', 'tang', 'song', 'ci']));
 });
+
+test('single-name preferences use their own editorial labels and disclose the evidence', () => {
+  const fresh = queryNames(names, { length: '1', style: 'fresh' }).results;
+  assert.ok(fresh[0].matches.includes('清新自然'));
+  const feminine = queryNames(names, { length: '1', gender: 'feminine' }).results;
+  assert.ok(feminine[0].matches.includes('女孩风格'));
+  assert.ok(feminine.find(n => n.name === '姝').labelEvidence.genders.reason.includes('姝'));
+  assert.equal(new Set(fresh.map(n => n.name)).size, 55);
+});
+
+test('recommendations keep complete preferences separate and never pad a small set with partial matches', () => {
+  const chosen = names.filter(n => ['静姝', '婉如', '柔惠', '清泉', '长风'].includes(n.name));
+  const found = queryNames(chosen, { gender: 'feminine', style: 'elegant', meaning: 'peace' });
+  assert.deepEqual(new Set(found.groups.recommended.map(n => n.name)), new Set(['静姝', '婉如', '柔惠']));
+  assert.equal(found.batches.recommended.length, 3);
+  assert.deepEqual(new Set(found.groups.inspiration.map(n => n.name)), new Set(['清泉', '长风']));
+  assert.equal(found.groups.inspiration[0].name, '清泉', 'neutral compatibility precedes another tendency');
+  assert.deepEqual(new Set([...found.groups.recommended, ...found.groups.inspiration].map(n => n.name)), new Set(found.results.map(n => n.name)));
+  assert.equal(queryNames(chosen).groups.inspiration.length, 0);
+});
+
+test('surname reminders reorder only equal preferences and can each be disabled', () => {
+  const dictionary = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-dictionary.json')));
+  const chosen = names.filter(n => ['清扬', '清泉', '长风'].includes(n.name));
+  const enabled = queryNames(chosen, { surname: '清' }, dictionary);
+  assert.equal(enabled.results[0].name, '长风');
+  assert.equal(enabled.results.find(n => n.name === '清泉').surnameReminder.repeated[0], '清');
+  assert.equal(queryNames(chosen, { surname: '清', avoidRepeated: false }, dictionary).results[0].name, '清扬');
+  assert.deepEqual(new Set(enabled.results.map(n => n.name)), new Set(chosen.map(n => n.name)));
+  const preferred = queryNames(chosen, { surname: '清', style: 'elegant' }, dictionary);
+  assert.equal(preferred.groups.recommended[0].name, '清扬', 'surname rule never promotes a partial preference over a full match');
+  const risky = queryNames(names, { surname: '吴', length: '1' }, dictionary).results.find(n => n.name === '知');
+  assert.equal(risky.surnameReminder.homophone, 'identified');
+  const pending = queryNames(chosen, { surname: '𪚥' }, dictionary).results[0];
+  assert.equal(pending.surnameReminder.homophone, 'pending');
+  assert.equal(pending.rank.at(-1), -1, 'unknown readings never gain the no-reminder tier');
+});
+
+test('seeded batches reduce repeated letters within a tier and only draw unseen candidates', () => {
+  const chosen = names.filter(n => ['清扬', '清泉', '清浅', '清欢', '清和', '采薇', '景行', '嘉树', '长风', '悠然', '归鸿', '霁月'].includes(n.name));
+  const first = queryNames(chosen, {}, {}, { seed: 'first-round' }).batches.recommended;
+  assert.equal(first.length, 8);
+  assert.ok(first.filter(n => n.name.includes('清')).length <= 1, 'available different letters come before repeated 清');
+  assert.deepEqual(queryNames([...chosen].reverse(), {}, {}, { seed: 'first-round' }).batches.recommended.map(n => n.name), first.map(n => n.name));
+  const seen = first.map(n => n.logicalId);
+  const second = queryNames(chosen, {}, {}, { seed: 'first-round', seen: { recommended: seen } }).batches.recommended;
+  assert.equal(second.length, 4);
+  assert.ok(second.every(n => !seen.includes(n.logicalId)));
+  assert.equal(queryNames(chosen, {}, {}, { seed: 'first-round', seen: { recommended: [...seen, ...second.map(n => n.logicalId)] } }).batches.recommended.length, 0);
+  assert.notDeepEqual(queryNames(chosen, {}, {}, { seed: 'another-round' }).batches.recommended.map(n => n.name), first.map(n => n.name));
+});
+
+test('unknown preferences stay explicit and equivalent valid inputs share the round key', () => {
+  const dictionary = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-dictionary.json')));
+  const first = queryNames(names, { surname: ' 单 ', surnamePinyin: 'shan4', elements: ['wood', 'water', 'wood'] }, dictionary);
+  const equivalent = queryNames(names, { surname: '单', surnamePinyin: 'shàn', elements: ['water', 'wood'] }, dictionary);
+  assert.equal(first.queryKey, equivalent.queryKey);
+  const pending = queryNames(names, { length: '1', include: '行', meaning: 'aspiration' }, dictionary);
+  assert.equal(pending.groups.recommended.length, 0);
+  assert.equal(pending.groups.inspiration[0].preferences[0].status, 'unknown');
+  const all = queryNames(names, { elements: ['water'] }, dictionary);
+  const changed = queryNames(names, { elements: ['water'], gender: 'masculine', style: 'fresh', avoidRepeated: false, avoidHomophones: false }, dictionary, { seed: 'test' });
+  assert.deepEqual(new Set(changed.results.map(n => n.name)), new Set(all.results.map(n => n.name)));
+});
+
+test('published coverage describes the actual single and double preference combinations', () => {
+  const report = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-coverage.json')));
+  assert.equal(report.labels.single.total, 55);
+  assert.equal(report.labels.double.total, 228);
+  assert.equal(report.combinations.length, 150);
+  assert.ok(report.labels.single.dimensions.genders.tags.feminine > 0);
+  assert.ok(report.labels.single.dimensions.meanings.states.unknown > 0);
+  for (const row of report.combinations) assert.equal(row.recommended + row.inspiration, row.length === '1' ? 55 : 228);
+});
