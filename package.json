@@ -16,7 +16,8 @@
     "test:browser": "node tests/browser.mjs"
   },
   "dependencies": {
-    "opencc-js": "1.4.2"
+    "opencc-js": "1.4.2",
+    "pinyin-pro": "3.29.5"
   },
   "devDependencies": {
     "playwright": "^1.62.1",

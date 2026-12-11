@@ -12,6 +12,7 @@ async function get(path, binary = false) {
 }
 export const manifest = () => get('manifest.json');
 export const names = () => get('names.json');
+export const namingDictionary = () => get('naming-dictionary.json');
 export async function poemById(id) {
   const m = await manifest();
   const rows = await get(`poems/${Math.floor(id/m.poemSize)}.json`);

@@ -22,17 +22,7 @@ export function matchesMeta(meta, { collection = '', length = '', position = '' 
   if (position && !(meta & (1 << (Number(position) - 1)))) return false;
   return true;
 }
-export function filterNames(candidates, { surname = '', length = '2', theme = '', collection = '', include = '', exclude = '' } = {}) {
-  const expanded = length === '1' ? candidates.flatMap(n => [...new Set(Array.from(n.name))].map(name => ({ ...n, name, id: `${n.id}-${name}`, single: true }))) : candidates;
-  const seen = new Set();
-  return expanded.filter(n => {
-    if (seen.has(n.name)) return false;
-    if (theme && n.theme !== theme || collection && n.collection !== collection) return false;
-    if (include && !Array.from(include).every(c => n.name.includes(c))) return false;
-    if (exclude && Array.from(exclude).some(c => n.name.includes(c))) return false;
-    seen.add(n.name); return true;
-  }).map(n => ({ ...n, fullName: surname + n.name }));
-}
+export { filterNames } from '../tools/naming/query.js';
 export function splitClauses(text) {
   return text.split(/[，。！？；：,.!?;:\n]/u).map(s => s.trim().replace(/^[「『“”」』\s]+|[「『“”」』\s]+$/gu, '')).filter(s => HAN.test(s) && Array.from(s).length >= 2);
 }
