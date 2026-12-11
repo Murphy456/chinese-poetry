@@ -20,7 +20,7 @@ const base=`http://127.0.0.1:${server.address().port}/chinese-poetry/`;
 let browser, activePage;
 try{
   browser=await chromium.launch({headless:true});
-  const context=await browser.newContext({viewport:{width:1280,height:900}});
+  const context=await browser.newContext({viewport:{width:1280,height:900},permissions:['clipboard-read','clipboard-write']});
   const page=await context.newPage(); activePage=page;const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base);await page.locator('#home-stats strong').first().waitFor();
   const requests=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>r.name));assert.equal(requests.filter(p=>p.includes('/data/')).length,1,'home only loads manifest');
@@ -28,12 +28,14 @@ try{
   await page.goto(base+'naming/');await page.locator('.name-card').first().waitFor();
   await page.getByPlaceholder('例如：陈').fill('陈');await page.locator('input[name=include]').fill('清');await page.getByRole('button',{name:'寻找名字'}).click();
   await page.waitForFunction(()=>document.querySelector('.name-card h3')?.textContent.startsWith('陈')&&document.querySelector('.name-card h3')?.textContent.includes('清'));
+  await page.getByRole('button',{name:'复制',exact:true}).first().click();assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes('陈清'));
   await page.getByRole('button',{name:'收藏',exact:true}).first().click();assert.equal(await page.locator('.favorite-count').innerText(),'1');
   await page.reload();await page.locator('.name-card').first().waitFor();assert.equal(await page.locator('.favorite-count').innerText(),'1');
   assert.ok((await page.locator('.extraction').first().innerText()).includes('取字'));
   await page.getByRole('button',{name:/查看原作/}).first().click();await page.locator('.poem-text').waitFor();
   await page.getByText('对照仓库原文',{exact:true}).click();assert.ok((await page.locator('.original p').allTextContents()).length>0);await page.keyboard.press('Escape');
   assert.equal(await page.locator('dialog').isVisible(),false);
+  await page.locator('#open-favorites').click();await page.getByRole('button',{name:'移除',exact:true}).first().click();await page.keyboard.press('Escape');assert.equal(await page.locator('#open-favorites').evaluate(e=>e===document.activeElement),true,'favorite refresh restores focus to its opener');
   await page.locator('input[name=include]').fill('清');await page.locator('input[name=exclude]').fill('清');await page.getByRole('button',{name:'寻找名字'}).click();await page.getByText('暂时没有这样的组合').waitFor();
   await page.getByRole('button',{name:'重置条件'}).click();await page.locator('.name-card').first().waitFor();
   await page.goto(base+'feihua/');await page.locator('.line-card').first().waitFor();assert.equal(await page.locator('.line-card').count(),20);

@@ -58,7 +58,7 @@ for (const collection of COLLECTIONS) {
       poemBuffer.push(poem); stats.poems++;
       if (poemBuffer.length === poemSize) flushPoems();
       const clauses = [...new Set(simple.flatMap(splitClauses))];
-      const priority = favoriteAuthors.has(poem.author) || ['shijing','chuci'].includes(collection.id);
+      const priority = favoriteAuthors.has(poem.author);
       for (const clause of clauses) { addLine([clause, id, priority ? 1 : 0], collection.source); stats.lines++; }
       for (const [i, seed] of seeds.entries()) {
         if (!foundSeeds.has(i) && seed[2] === collection.id) {
