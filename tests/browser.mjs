@@ -17,11 +17,11 @@ const server=createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base=`http://127.0.0.1:${server.address().port}/chinese-poetry/`;
-let browser;
+let browser, activePage;
 try{
   browser=await chromium.launch({headless:true});
   const context=await browser.newContext({viewport:{width:1280,height:900}});
-  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const page=await context.newPage(); activePage=page;const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base);await page.locator('#home-stats strong').first().waitFor();
   const requests=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>r.name));assert.equal(requests.filter(p=>p.includes('/data/')).length,1,'home only loads manifest');
   await page.screenshot({path:path.join(output,'home-1280.png'),fullPage:true});
@@ -30,6 +30,7 @@ try{
   await page.waitForFunction(()=>document.querySelector('.name-card h3')?.textContent.startsWith('陈')&&document.querySelector('.name-card h3')?.textContent.includes('清'));
   await page.getByRole('button',{name:'收藏',exact:true}).first().click();assert.equal(await page.locator('.favorite-count').innerText(),'1');
   await page.reload();await page.locator('.name-card').first().waitFor();assert.equal(await page.locator('.favorite-count').innerText(),'1');
+  assert.ok((await page.locator('.extraction').first().innerText()).includes('取字'));
   await page.getByRole('button',{name:/查看原作/}).first().click();await page.locator('.poem-text').waitFor();
   await page.getByText('对照仓库原文',{exact:true}).click();assert.ok((await page.locator('.original p').allTextContents()).length>0);await page.keyboard.press('Escape');
   assert.equal(await page.locator('dialog').isVisible(),false);
@@ -55,4 +56,4 @@ try{
     }
   }
   assert.deepEqual(errors,[]);console.log('Passed: subpath routes, source detail, naming filters, favorites, full search filters, pagination, traditional query, network retry, and 360/768/1280 layouts.');
-}finally{await browser?.close();await new Promise(resolve=>server.close(resolve));}
+}catch(error){if(activePage){await activePage.screenshot({path:path.join(output,'failure.png'),fullPage:true}).catch(()=>{});fs.writeFileSync(path.join(output,'failure.txt'),String(error)+'\n'+await activePage.locator('body').innerText().catch(()=>''));}throw error;}finally{await browser?.close();await new Promise(resolve=>server.close(resolve));}

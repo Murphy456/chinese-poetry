@@ -54,7 +54,7 @@ for (const collection of COLLECTIONS) {
       if (seenPoems.has(key)) { duplicates++; continue; }
       seenPoems.add(key);
       const id = poemCount++;
-      const poem = { id, uid: item.id || crypto.createHash('sha256').update(`${file}:${record}`).digest('hex').slice(0,20), title: toSimple(title), author: toSimple(author), collection: collection.id, era: collection.era, originalTitle: title, originalAuthor: author, original: text, paragraphs: simple, prologue: item.prologue || '', path: file, record, revision, metadata: Object.fromEntries(Object.entries(item).filter(([key]) => !['id','title','author','paragraphs','content','rhythmic'].includes(key))) };
+      const poem = { id, uid: `${collection.id}-${item.id || crypto.createHash('sha256').update(key).digest('hex').slice(0,24)}`, title: toSimple(title), author: toSimple(author), collection: collection.id, era: collection.era, originalTitle: title, originalAuthor: author, original: text, paragraphs: simple, prologue: item.prologue || '', path: file, record, revision, metadata: Object.fromEntries(Object.entries(item).filter(([key]) => !['id','title','author','paragraphs','content','rhythmic'].includes(key))) };
       poemBuffer.push(poem); stats.poems++;
       if (poemBuffer.length === poemSize) flushPoems();
       const clauses = [...new Set(simple.flatMap(splitClauses))];
@@ -63,7 +63,7 @@ for (const collection of COLLECTIONS) {
       for (const [i, seed] of seeds.entries()) {
         if (!foundSeeds.has(i) && seed[2] === collection.id) {
           const index = simple.findIndex(p => p.includes(seed[1]) && Array.from(seed[0]).every(c => p.includes(c)));
-          if (index >= 0) foundSeeds.set(i, { id: `name-${i}`, name: seed[0], theme: seed[3], note: seed[4], collection: collection.id, poemId: id, title: poem.title, author: poem.author, quote: simple[index], original: text[index], path: file, record, revision, extraction: Array.from(seed[0]).every((c,j) => j === 0 || simple[index].indexOf(c) > simple[index].indexOf(seed[0][j-1])) ? '顺序取字' : '原句取字' });
+          if (index >= 0) foundSeeds.set(i, { id: `name-${i}`, name: seed[0], theme: seed[3], note: seed[4], collection: collection.id, poemId: id, uid: poem.uid, title: poem.title, author: poem.author, quote: simple[index], original: text[index], path: file, record, revision, extraction: simple[index].includes(seed[0]) ? '连续取字' : Array.from(seed[0]).every((c,j) => j === 0 || simple[index].indexOf(c) > simple[index].indexOf(seed[0][j-1])) ? '间隔取字' : '原句选字' });
         }
       }
     }

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { filterNames, packMeta, matchesMeta, validateCharacter, splitClauses, parsePosting, COLLECTIONS } from '../site/src/lib/core.js';
+import { filterNames, packMeta, matchesMeta, validateCharacter, splitClauses, parsePosting, favoriteKey, COLLECTIONS } from '../site/src/lib/core.js';
 import * as OpenCC from 'opencc-js/t2cn';
 const simplify = OpenCC.Converter({from:'t',to:'cn'});
 const root=path.resolve(import.meta.dirname,'..');
@@ -37,7 +37,7 @@ test('every naming candidate is verified against the exact unmodified source rec
     assert.ok(poem.paragraphs.includes(name.quote),name.name);
     assert.equal(simplify(name.original),name.quote);
     assert.ok(Array.from(name.name).every(c=>name.quote.includes(c)));
-    assert.equal(poem.author,name.author);assert.equal(poem.collection,name.collection);
+    assert.equal(poem.uid,name.uid);assert.equal(poem.author,name.author);assert.equal(poem.collection,name.collection);
   }
 });
 test('data totals account for every input and include non-numeric Song ci suffix',()=>{
@@ -66,3 +66,9 @@ test('full moon index equals an independent scan of every generated line',()=>{
   assert.equal(actual.size,ids.length,'one index entry per line, repeated character does not duplicate it');assert.deepEqual(actual,expected);
 });
 test('invalid binary index is rejected',()=>assert.throws(()=>parsePosting(new ArrayBuffer(5))));
+
+test('favorite identity survives rebuild ordering changes and distinguishes different poems',()=>{
+  const before={id:12,uid:'stable-poem'},after={id:99,uid:'stable-poem'},other={id:12,uid:'other-poem'};
+  assert.equal(favoriteKey('line',before,'清泉石上流'),favoriteKey('line',after,'清泉石上流'));
+  assert.notEqual(favoriteKey('line',before,'清泉石上流'),favoriteKey('line',other,'清泉石上流'));
+});

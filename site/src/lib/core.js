@@ -48,3 +48,7 @@ export function parsePosting(buffer) {
 export function sourceURL(poem) {
   return `https://github.com/Murphy456/chinese-poetry/blob/${poem.revision || 'master'}/${poem.path.split('/').map(encodeURIComponent).join('/')}`;
 }
+
+export function favoriteKey(kind, poem, text) {
+  return `${kind}:${poem.uid}:${text}`;
+}
