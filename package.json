@@ -1,0 +1,25 @@
+{
+  "name": "shijian-poetry-toolbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite site --config vite.config.js --host 0.0.0.0",
+    "data:build": "node --max-old-space-size=4096 scripts/build-data.mjs",
+    "build": "npm run data:build && vite build site --config vite.config.js --base=./ --outDir ../dist --emptyOutDir",
+    "preview": "vite preview site --host 0.0.0.0 --outDir ../dist",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run build && npm test",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1",
+    "vite": "8.4.2"
+  }
+}

@@ -2,3 +2,11 @@
 .pyenv
 __pycache__
 .pytest_cache
+# Poetry toolbox build outputs
+node_modules/
+dist/
+site/public/data/
+playwright-report/
+test-results/
+site/public/LICENSE.txt
+site/public/licenses/
