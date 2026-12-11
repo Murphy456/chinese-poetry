@@ -5,11 +5,11 @@
 在原始 chinese-poetry 数据库上建设的纯静态网站：诗词起名、飞花令查句、收藏与原作对照。默认分支保持 `master`，上游数据目录不移动、不改写。
 
 - 网站源代码：[site/](site/)
-- 需求与验收：[已上线v1](docs/specs/poetry-toolbox-v1.md) · [起名v2 spec（实现见PR）](docs/specs/poetry-naming-v2.md)
+- 需求与验收：[v1基础规格](docs/specs/poetry-toolbox-v1.md) · [已上线起名v2 spec](docs/specs/poetry-naming-v2.md)
 - 工作清单：[起名v2任务与依赖](docs/tasks/naming-v2.md) · [后续任务](docs/tasks/naming-backlog.md) · [v1验收](docs/tasks/v1.md)
 - 仓库规划：[起名v2分层与迁移](docs/design/naming-v2-repository.md)
 - 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
-- 开发与发布：[贡献指南](CONTRIBUTING.md) · [实现PR #25](https://github.com/Murphy456/chinese-poetry/pull/25)
+- 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
 
 ```sh
@@ -20,7 +20,7 @@ npm run dev
 
 发布前执行 `npm run check`。`npm run build` 生成 `dist/`，GitHub Actions 只发布该目录。网站没有后端或付费 API，所有筛选在浏览器完成。
 
-当前接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；本实现分支起名接入228组不同双字候选，单字仅发布明确批准的取用。候选、释意与分类是AI辅助编辑，未冒称实际人工审定；上线状态以Pages部署和公网验收为准。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
+当前已上线起名v2，接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；提供228组不同双字候选和55个另经编辑批准的单字取用。2026-12-11已完成Pages部署与公网验收。候选、释意与分类保留AI辅助编辑标识，实际人工审定继续保留为任务。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
 
 ---
 
