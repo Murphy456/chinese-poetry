@@ -11,6 +11,7 @@
 - 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
 - 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
+- 下一版规划：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。需求已确认，尚未实施。
 
 ```sh
 npm ci

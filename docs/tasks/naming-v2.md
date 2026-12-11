@@ -4,6 +4,8 @@
 
 [规格总任务 #2](https://github.com/Murphy456/chinese-poetry/issues/2) · [v2 spec](../specs/poetry-naming-v2.md) · [仓库规划](../design/naming-v2-repository.md) · [后续任务](naming-backlog.md)
 
+后续推荐改进已独立规划：[v2.1规格与7项任务](naming-v2-1.md)。本表继续记录v2已完成技术项与实际人工待办，不因新规划清空历史。
+
 | Issue | 可验收交付 | 优先级 | 前置任务 | 当前状态 |
 | --- | --- | --- | --- | --- |
 | [N01 · #3](https://github.com/Murphy456/chinese-poetry/issues/3) | 升级起名数据合同与仓库分层，保持查询和旧收藏可用 | P0 | 无 | 已上线，技术验收完成 |
