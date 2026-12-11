@@ -42,6 +42,8 @@ chars 下每个 Unicode 码点一个 `.bin` 文件，文件名为十六进制码
 
 ## GitHub Pages 首次启用
 
+当前仓库已启用 Pages，选择 GitHub Actions，并完成首次上线。正常修改 master 的代码或语料会自动发布；下列步骤供新 fork 参考。
+
 仓库是 fork，可能默认未开启 Actions、Issues、Pages；这三项需要仓库设置能力，代码提交本身不会开启。
 
 1. 如 Actions 页面提示工作流停用，选择启用工作流。

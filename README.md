@@ -1,5 +1,7 @@
 # 诗间 · 诗词工具合集
 
+**[在线使用](https://murphy456.github.io/chinese-poetry/)** · [诗词起名](https://murphy456.github.io/chinese-poetry/naming/) · [飞花令](https://murphy456.github.io/chinese-poetry/feihua/)
+
 在原始 chinese-poetry 数据库上建设的纯静态网站：诗词起名、飞花令查句、收藏与原作对照。默认分支保持 `master`，上游数据目录不移动、不改写。
 
 - 网站源代码：[site/](site/)
