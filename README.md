@@ -1,3 +1,27 @@
+# 诗间 · 诗词工具合集
+
+在原始 chinese-poetry 数据库上建设的纯静态网站：诗词起名、飞花令查句、收藏与原作对照。默认分支保持 `master`，上游数据目录不移动、不改写。
+
+- 网站源代码：[site/](site/)
+- 需求与验收：[首版 spec](docs/specs/poetry-toolbox-v1.md)
+- 工作清单：[任务与验收](docs/tasks/v1.md)
+- 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
+- 开发与发布：[贡献指南](CONTRIBUTING.md)
+
+```sh
+npm ci
+npm run data:build
+npm run dev
+```
+
+发布前执行 `npm run check`。`npm run build` 生成 `dist/`，GitHub Actions 只发布该目录。网站没有后端或付费 API，所有筛选在浏览器完成。
+
+当前接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；起名使用 43 组逐条核验的双字候选及同源单字候选。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
+
+---
+
+## 上游数据库说明
+
 <p align="center">
   <a href="https://github.com/chinese-poetry/chinese-poetry">
       <img src="https://avatars3.githubusercontent.com/u/30764933?s=200&v=4" alt="chinese-poetry">
