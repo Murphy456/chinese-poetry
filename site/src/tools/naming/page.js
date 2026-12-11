@@ -79,6 +79,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
   const form = $('#naming-form'), other = $('#naming-inspiration');
   let data, dictionary, round, ticket = 0;
   const seenFor = () => Object.fromEntries(Object.entries(round.pools).map(([key, pool]) => [key, [...pool.seen]]));
+  const resultSummary = () => `符合明确条件 ${round.found.results.length} 个 · 推荐 ${round.found.groups.recommended.length} 个 · 其他灵感 ${round.found.groups.inspiration.length} 个`;
   function showNext(key) {
     const pool = round.pools[key];
     if (pool.index + 1 < pool.history.length) { pool.index++; return; }
@@ -104,7 +105,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
     if (!round) return;
     const { found, query } = round;
     resetResults();
-    $('#name-summary').textContent = `符合明确条件 ${found.results.length} 个 · 推荐 ${found.groups.recommended.length} 个 · 其他灵感 ${found.groups.inspiration.length} 个`;
+    $('#name-summary').textContent = resultSummary();
     $('#name-conditions').textContent = conditionSummary(query) + (query.surname ? ` · 姓名重字优先${query.avoidRepeated ? '开启' : '关闭'} · 有限谐音优先${query.avoidHomophones ? '开启' : '关闭'}` : ' · 姓氏留空，姓名关联排序不参与');
     other.hidden = !found.groups.inspiration.length;
     $('#inspiration-count').textContent = `（${found.groups.inspiration.length} 个）`;
@@ -127,6 +128,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
   }
   async function search({ force = false } = {}) {
     const request = ++ticket;
+    form.setAttribute('aria-busy', 'true');
     const values = new FormData(form), input = Object.fromEntries(values);
     input.elements = values.getAll('elements');
     for (const key of ['avoidRepeated', 'avoidHomophones']) input[key] = form.querySelector(`[name="${key}"]`).checked;
@@ -142,12 +144,15 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
         if (round) { render(); $('#name-summary').textContent += ' · 本次条件未生效，仍显示上次结果'; }
         return;
       }
-      if (force || round?.key !== found.queryKey) start(found, seed);
+      if (!force && round?.key === found.queryKey) { $('#name-summary').textContent = resultSummary(); return; }
+      start(found, seed);
       render();
     } catch {
       if (request !== ticket) return;
       $('#naming-error').textContent = '这次筛选还未完成，条件和上次结果已保留。请重试。';
       $('#naming-search-retry').hidden = false;
+    } finally {
+      if (request === ticket) form.setAttribute('aria-busy', 'false');
     }
   }
   const retry = document.createElement('button');
