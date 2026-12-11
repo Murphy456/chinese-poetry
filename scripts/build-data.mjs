@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import * as OpenCC from 'opencc-js';
 import { createNamingBuild } from './naming/build.mjs';
 import { buildNamingDictionary } from './naming/dictionary.mjs';
+import { namingCoverage } from './naming/coverage.mjs';
 import { COLLECTIONS, splitClauses, packMeta } from '../site/src/lib/core.js';
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.join(root, 'site/public/data');
@@ -83,6 +84,10 @@ for (const [char, rows] of postings) {
 }
 const { candidates, stats: namingStats } = naming.finish();
 const dictionary = buildNamingDictionary(root, candidates, postings.keys());
+const coverage = namingCoverage(candidates, dictionary);
+write('naming-coverage.json', coverage);
+namingStats.labelVersion = coverage.version;
+namingStats.labels = coverage.labels;
 const candidateChars = [...new Set(candidates.flatMap(n => Array.from(n.name)))];
 namingStats.characters = Object.fromEntries(['reviewed', 'disputed', 'unknown'].map(status => [status, candidateChars.filter(c => dictionary.characters[c].element.status === status).length]));
 namingStats.uniqueSingles = new Set(candidates.flatMap(n => n.singles.map(s => s.name))).size;

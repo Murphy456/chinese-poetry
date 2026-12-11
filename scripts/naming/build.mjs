@@ -5,6 +5,16 @@ import { GENDERS, STYLES, MEANINGS } from '../../site/src/tools/naming/catalog.j
 const punctuation = /[，。！？；：,.!?;:\n]/u;
 const chars = value => Array.from(value);
 
+function validateLabels(entry) {
+  if (entry.labelReview?.kind !== 'ai-editorial' && entry.labelReview?.kind !== 'human-editorial') throw new Error(`缺少真实标签审核：${entry.name}`);
+  if (!entry.labelReview.reviewer || !entry.labelReview.date || !entry.labelReview.evidence) throw new Error(`标签审核证据不完整：${entry.name}`);
+  for (const [key, allowed] of [['genders', GENDERS], ['styles', STYLES], ['meanings', MEANINGS]]) {
+    const evidence = entry.labelEvidence?.[key], tags = entry[key];
+    if (!Array.isArray(tags) || tags.some(tag => !tag || !Object.hasOwn(allowed, tag)) || new Set(tags).size !== tags.length) throw new Error(`候选标签无效：${entry.name}`);
+    if (!evidence?.reason || !['reviewed', 'unknown', 'disputed'].includes(evidence.status) || (evidence.status === 'reviewed') !== Boolean(tags.length)) throw new Error(`标签状态与证据不一致：${entry.name}`);
+  }
+}
+
 // Coordinates refer to the untouched source paragraph, including punctuation.
 // Prefix conversion gives an explicit mapping; ambiguous length changes fail closed.
 function locate(seed, poem, simplify) {
@@ -38,7 +48,15 @@ export function createNamingBuild(root, revision, simplify) {
   const input = JSON.parse(fs.readFileSync(path.join(root, 'site/src/data/naming/candidates.json')));
   if (input.schemaVersion !== 2) throw new Error('不支持的起名编辑合同');
   const wanted = new Map(), ids = new Set(), names = new Set(), found = new Map();
+  const singleProfiles = new Map();
   for (const seed of input.candidates) {
+    validateLabels(seed);
+    for (const single of seed.singles || []) {
+      validateLabels(single);
+      const profile = JSON.stringify([single.genders, single.styles, single.meanings, single.labelEvidence]);
+      if (singleProfiles.has(single.name) && singleProfiles.get(single.name) !== profile) throw new Error(`同字标签冲突：${single.name}`);
+      singleProfiles.set(single.name, profile);
+    }
     if (!seed.id || ids.has(seed.id) || names.has(seed.name)) throw new Error(`重复的起名身份：${seed.name}`);
     if (!/^\p{Script=Han}{2}$/u.test(seed.name) || !seed.note || !seed.contextNote) throw new Error(`候选信息不完整：${seed.name}`);
     if (seed.review?.status !== 'reviewed' || !seed.review.kind || !seed.review.reviewer || !seed.review.date || !seed.review.evidence) throw new Error(`候选未完成编辑复核：${seed.name}`);

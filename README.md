@@ -1,6 +1,6 @@
 # 诗间 · 诗词工具合集
 
-**[在线使用](https://murphy456.github.io/chinese-poetry/)** · [诗词起名](https://murphy456.github.io/chinese-poetry/naming/) · [飞花令](https://murphy456.github.io/chinese-poetry/feihua/)
+**[在线使用](https://murphy456.github.io/chinese-poetry-tools/)** · [诗词起名](https://murphy456.github.io/chinese-poetry-tools/naming/) · [飞花令](https://murphy456.github.io/chinese-poetry-tools/feihua/)
 
 在原始 chinese-poetry 数据库上建设的纯静态网站：诗词起名、飞花令查句、收藏与原作对照。默认分支保持 `master`，上游数据目录不移动、不改写。
 
@@ -11,7 +11,7 @@
 - 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
 - 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
-- 下一版规划：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。需求已确认，尚未实施。
+- 下一版实现：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。已提交[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)，待合并验收。
 
 ```sh
 npm ci

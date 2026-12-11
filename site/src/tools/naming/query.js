@@ -31,12 +31,14 @@ function expandSingles(candidates) {
   return candidates.flatMap(n => (n.singles || []).map(single => ({ ...n, ...single, parentName: n.name, single: true, length: 1, candidateId: `${n.candidateId}:single:${single.name}`, id: `${n.id}:single:${single.name}` })));
 }
 
-function preferenceMatches(name, query) {
-  const matches = [];
-  if (query.gender && name.genders?.includes(query.gender)) matches.push(GENDERS[query.gender]);
-  if (query.style && name.styles?.includes(query.style)) matches.push(STYLES[query.style]);
-  if (query.meaning && name.meanings?.includes(query.meaning)) matches.push(MEANINGS[query.meaning]);
-  return matches;
+function preferenceAnalysis(name, query) {
+  return [['gender', 'genders', GENDERS], ['style', 'styles', STYLES], ['meaning', 'meanings', MEANINGS]]
+    .filter(([key]) => query[key]).map(([key, field, labels]) => {
+      const evidence = name.labelEvidence?.[field];
+      const known = evidence ? evidence.status === 'reviewed' : Boolean(name[field]?.length);
+      const status = !known ? 'unknown' : name[field]?.includes(query[key]) ? 'matched' : key === 'gender' && query.gender !== 'neutral' && name.genders?.includes('neutral') ? 'compatible' : 'unmatched';
+      return { key, label: labels[query[key]], status, reason: evidence?.reason || '历史编辑标签；未提供独立标签证据。' };
+    });
 }
 
 function matchesElements(name, query, dictionary) {
@@ -45,24 +47,70 @@ function matchesElements(name, query, dictionary) {
   return query.elementMode === 'all' ? query.elements.every(e => actual.has(e)) : query.elements.some(e => actual.has(e));
 }
 
-export function queryNames(candidates, input = {}, dictionary = {}) {
-  const query = { surname: '', length: '2', collection: '', include: '', exclude: '', ...input };
+function surnameReminder(name, query, pronunciation) {
+  const repeated = [...new Set(letters(query.surname).filter(c => name.name.includes(c)))];
+  const homophone = !query.surname ? 'inactive' : pronunciation.syllables.some(s => !s) || pronunciation.tones.includes('?') ? 'pending' : pronunciation.homophones.length ? 'identified' : 'no-rule-hit';
+  const attention = Boolean(query.surname && (query.avoidRepeated && repeated.length || query.avoidHomophones && ['pending', 'identified'].includes(homophone)));
+  return { repeated, homophone, attention };
+}
+
+function seededOrder(seed, identity) {
+  let hash = 2166136261;
+  for (const char of `${seed}:${identity}`) hash = Math.imul(hash ^ char.codePointAt(0), 16777619);
+  return hash >>> 0;
+}
+
+function pickBatch(group, seed, seen) {
+  const excluded = new Set(seen || []), selected = [];
+  const remaining = group.filter(n => !excluded.has(n.logicalId));
+  const imagery = n => [...(n.single ? [] : [n.theme]), ...(n.meanings || [])].filter(Boolean);
+  const novelty = n => [
+    selected.reduce((count, s) => count + letters(n.name).filter(c => s.name.includes(c)).length, 0),
+    selected.filter(s => s.uid === n.uid).length,
+    selected.reduce((count, s) => count + imagery(n).filter(t => imagery(s).includes(t)).length, 0),
+  ];
+  while (selected.length < 8 && remaining.length) {
+    remaining.sort((a, b) => compareRank(a.rank, b.rank) || compareRank(novelty(b), novelty(a)) || seededOrder(seed, a.logicalId) - seededOrder(seed, b.logicalId) || a.logicalId.localeCompare(b.logicalId));
+    selected.push(remaining.shift());
+  }
+  return selected;
+}
+
+export function queryNames(candidates, input = {}, dictionary = {}, options = {}) {
+  const query = { surname: '', length: '2', collection: '', include: '', exclude: '', gender: '', style: '', meaning: '', elements: [], elementMode: 'any', surnamePinyin: '', avoidRepeated: true, avoidHomophones: true, ...input };
+  for (const key of ['surname', 'include', 'exclude', 'surnamePinyin']) query[key] = String(query[key] || '').trim();
+  query.length = String(query.length);
+  query.elements = [...new Set(query.elements)].sort();
+  query.includePosition = query.include ? String(query.includePosition || '') : '';
   const errors = validateNamingQuery(query);
-  const pronunciationError = surnameOverride(query, dictionary).error;
+  const override = surnameOverride(query, dictionary), pronunciationError = override.error;
   if (pronunciationError) errors.push(pronunciationError);
-  if (errors.length) return { results: [], errors, query };
+  if (errors.length) return { results: [], groups: { recommended: [], inspiration: [] }, batches: { recommended: [], inspiration: [] }, errors, query, queryKey: null };
+  const queryKey = JSON.stringify([query.surname, query.length, query.gender, query.style, query.meaning, query.collection, query.theme || '', query.includePosition ? query.include : letters(query.include).sort().join(''), query.includePosition, [...new Set(letters(query.exclude))].sort().join(''), query.elements, query.elements.length ? query.elementMode : '', override.syllables ? [override.syllables, override.tones] : '', query.avoidRepeated, query.avoidHomophones]);
   const expanded = String(query.length) === '1' ? expandSingles(candidates) : candidates;
   const seen = new Set();
-  const results = expanded.filter(n => {
+  const results = [...expanded].sort((a, b) => a.editorOrder - b.editorOrder || a.candidateId.localeCompare(b.candidateId)).filter(n => {
     if (seen.has(n.name)) return false;
     if (query.collection && n.collection !== query.collection || query.theme && n.theme !== query.theme) return false;
     if (!containsRequired(n.name, query.include, query.includePosition)) return false;
     if (letters(query.exclude).some(c => n.name.includes(c))) return false;
     if (!matchesElements(n, query, dictionary)) return false;
     seen.add(n.name); return true;
-  }).map(n => ({ ...n, fullName: query.surname + n.name, matches: preferenceMatches(n, query), pronunciation: analysePronunciation(n, query, dictionary), characterInfo: letters(n.name).map(char => ({ char, ...(dictionary.characters?.[char] || { element: { value: null, status: 'unknown', reason: '尚未完成分类。' } }) })) }))
-    .sort((a, b) => b.matches.length - a.matches.length || a.editorOrder - b.editorOrder || a.candidateId.localeCompare(b.candidateId));
-  return { results, errors, query };
+  }).map(n => {
+    const preferences = preferenceAnalysis(n, query);
+    const complete = preferences.every(p => p.status === 'matched');
+    const gender = preferences.find(p => p.key === 'gender');
+    const pronunciation = analysePronunciation(n, query, dictionary), reminder = surnameReminder(n, query, pronunciation);
+    const rank = [Number(complete), gender?.status === 'matched' ? 2 : gender?.status === 'compatible' ? 1 : 0, preferences.filter(p => p.key !== 'gender' && p.status === 'matched').length, -Number(reminder.attention)];
+    return { ...n, logicalId: n.single ? `single:${n.name}` : n.candidateId, fullName: query.surname + n.name, complete, preferences, rank, surnameReminder: reminder, matches: preferences.filter(p => p.status === 'matched').map(p => p.label), pronunciation, characterInfo: letters(n.name).map(char => ({ char, ...(dictionary.characters?.[char] || { element: { value: null, status: 'unknown', reason: '尚未完成分类。' } }) })) };
+  }).sort((a, b) => compareRank(a.rank, b.rank) || a.editorOrder - b.editorOrder || a.candidateId.localeCompare(b.candidateId));
+  const groups = { recommended: results.filter(n => n.complete), inspiration: results.filter(n => !n.complete) };
+  return { results, groups, batches: Object.fromEntries(Object.entries(groups).map(([key, group]) => [key, pickBatch(group, options.seed ?? 'catalog', options.seen?.[key])])), errors, query, queryKey, ruleVersion: 'preference-ranking-v2.1' };
+}
+
+function compareRank(a, b) {
+  for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return b[i] - a[i];
+  return 0;
 }
 
 // The old public filter boundary remains usable by existing callers.

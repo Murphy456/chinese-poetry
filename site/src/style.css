@@ -23,3 +23,8 @@ form .element-options input[type=checkbox]{width:15px;height:15px;margin:0;paddi
 @media(max-width:600px){.filter-panel{max-height:none;overflow:visible}.filter-panel #surname-help{margin:0;grid-column:1/-1;order:0}.advanced-fields{grid-template-columns:1fr 1fr}.advanced-fields>.field-help,.advanced-fields>.elements-field,.advanced-fields>label:has([name=elementMode]),.advanced-fields>label:has([name=surnamePinyin]){grid-column:1/-1}.element-options{gap:10px}.element-options label{padding:7px 10px}.naming-workspace .filter-panel form>fieldset{grid-column:1/-1}}
 
 @media(max-width:600px){.naming-workspace .filter-panel form>label{grid-column:1/-1}}
+
+/* Naming recommendation groups keep progress separate from saved favorites. */
+.pool-heading{font-size:1.3rem;margin:0 0 .5rem}.pool-summary{color:var(--muted);font-size:.85rem;margin:0 0 1rem}.inspiration-section{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1.5rem}.inspiration-section>summary{cursor:pointer;font-size:1.2rem;font-weight:600;margin-bottom:1rem}.surname-options{display:grid;gap:.65rem}.surname-options label{display:flex;align-items:flex-start;gap:.5rem;font-size:.85rem}.surname-options input{width:auto;flex:none;margin-top:.2rem}.surname-note{font-size:.8rem;color:var(--muted);margin:.5rem 0}.label-detail{font-size:.8rem;line-height:1.7;margin-top:1rem}.label-detail summary{cursor:pointer}.batch-exhausted{flex-basis:100%;font-size:.85rem;color:var(--muted);text-align:center}.pagination{flex-wrap:wrap}.pagination button{white-space:normal}.name-card .match-note{line-height:1.7}[hidden]{display:none!important}
+@media(max-width:600px){.advanced-fields>.surname-options{grid-column:1/-1}}
+.saved-explanation{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85rem}

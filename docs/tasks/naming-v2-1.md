@@ -1,6 +1,6 @@
 # 起名推荐v2.1 · 任务与验收索引
 
-日期：2026-12-11。Q1–Q7及7项拆分已确认，规格与真实GitHub issues已建立。本轮未实施功能、未合并代码、未部署；ready-for-agent仅表示需求准备好，须先满足阻断关系。
+日期：2026-12-11。Q1–Q7及7项拆分已确认，规格与真实GitHub issues已建立。核心实现已提交[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)，本地构建与26项Node检查通过；完整构建与浏览器检查见PR最新Checks。尚未合并部署。
 
 [规格总任务 #26](https://github.com/Murphy456/chinese-poetry-tools/issues/26) · [v2.1 spec](../specs/poetry-naming-v2-1.md) · [研究与基线](../research/2026-12-11-naming-recommendation-options.md)
 
@@ -8,13 +8,13 @@
 
 | Issue | 可验收交付 | 优先级 | Blocked by | 状态 |
 | --- | --- | --- | --- | --- |
-| [R01 · #27](https://github.com/Murphy456/chinese-poetry-tools/issues/27) | 修正单字标签，让单字偏好查询真正生效 | P0 | 无 | ready-for-agent，未实施 |
-| [R02 · #28](https://github.com/Murphy456/chinese-poetry-tools/issues/28) | 复核双字标签，公布实际偏好组合覆盖 | P0 | 无 | ready-for-agent，未实施 |
-| [R03 · #29](https://github.com/Murphy456/chinese-poetry-tools/issues/29) | 实现推荐与其他灵感分区，按真实偏好解释结果 | P0 | [R01 · #27](https://github.com/Murphy456/chinese-poetry-tools/issues/27)、[R02 · #28](https://github.com/Murphy456/chinese-poetry-tools/issues/28) | ready-for-agent，未实施 |
-| [R04 · #30](https://github.com/Murphy456/chinese-poetry-tools/issues/30) | 加入可开关的姓氏重字与有限谐音排序 | P0 | [R03 · #29](https://github.com/Murphy456/chinese-poetry-tools/issues/29) | ready-for-agent，未实施 |
-| [R05 · #31](https://github.com/Murphy456/chinese-poetry-tools/issues/31) | 同档分散展示相似名字，建立可复现的首批推荐 | P1 | [R04 · #30](https://github.com/Murphy456/chinese-poetry-tools/issues/30) | ready-for-agent，未实施 |
-| [R06 · #32](https://github.com/Murphy456/chinese-poetry-tools/issues/32) | 实现主动换批、独立已看进度与返回旧批 | P0 | [R05 · #31](https://github.com/Murphy456/chinese-poetry-tools/issues/31) | ready-for-agent，未实施 |
-| [R07 · #33](https://github.com/Murphy456/chinese-poetry-tools/issues/33) | 完成推荐改进的综合验收与发布准备 | P0 | [R06 · #32](https://github.com/Murphy456/chinese-poetry-tools/issues/32) | ready-for-agent，未实施 |
+| [R01 · #27](https://github.com/Murphy456/chinese-poetry-tools/issues/27) | 修正单字标签，让单字偏好查询真正生效 | P0 | 无 | 已实现，待合并验收 |
+| [R02 · #28](https://github.com/Murphy456/chinese-poetry-tools/issues/28) | 复核双字标签，公布实际偏好组合覆盖 | P0 | 无 | 已实现，待合并验收 |
+| [R03 · #29](https://github.com/Murphy456/chinese-poetry-tools/issues/29) | 实现推荐与其他灵感分区，按真实偏好解释结果 | P0 | [R01 · #27](https://github.com/Murphy456/chinese-poetry-tools/issues/27)、[R02 · #28](https://github.com/Murphy456/chinese-poetry-tools/issues/28) | 已实现，待合并验收 |
+| [R04 · #30](https://github.com/Murphy456/chinese-poetry-tools/issues/30) | 加入可开关的姓氏重字与有限谐音排序 | P0 | [R03 · #29](https://github.com/Murphy456/chinese-poetry-tools/issues/29) | 已实现，待合并验收 |
+| [R05 · #31](https://github.com/Murphy456/chinese-poetry-tools/issues/31) | 同档分散展示相似名字，建立可复现的首批推荐 | P1 | [R04 · #30](https://github.com/Murphy456/chinese-poetry-tools/issues/30) | 已实现，待合并验收 |
+| [R06 · #32](https://github.com/Murphy456/chinese-poetry-tools/issues/32) | 实现主动换批、独立已看进度与返回旧批 | P0 | [R05 · #31](https://github.com/Murphy456/chinese-poetry-tools/issues/31) | 已实现，待合并验收 |
+| [R07 · #33](https://github.com/Murphy456/chinese-poetry-tools/issues/33) | 完成推荐改进的综合验收与发布准备 | P0 | [R06 · #32](https://github.com/Murphy456/chinese-poetry-tools/issues/32) | 已实现，待合并验收 |
 
 两项数据任务可先分别推进；R03需要两类候选的可靠标签与覆盖。R04依赖R03的偏好等级与分区；R05在R04确定的偏好及提醒档内挑选，不能跨档；R06复用R05的种子与选批结果管理历史、已看与耗尽；R07验证贯通后的完整行为。工程文件冲突由集成处理，不增加虚假业务阻断。
 
@@ -33,6 +33,8 @@
 精确规则以spec为准，本表提供任务导航。每项正文列有验收清单、父任务和真实阻断编号。
 
 ## 验收与发布状态
+
+[实现与两路评审记录](../verification/2026-12-11-naming-v2-1-implementation.md) · [标签覆盖与缺口](../research/2026-12-11-naming-preference-coverage.md)。Standards与Spec复核发现的两项问题均已修复，原始语料、许可与稳定身份未改；实际人工审定继续保留。
 
 沿用真实语料构建/查询和浏览器完整操作两类高层检查。覆盖数据来源与审核、单/双字偏好、分区不变量、姓氏开关/纠音、同档多样化、稳定批次/耗尽/返回、360/768/1280、键盘、旧收藏及飞花令。
 
