@@ -129,7 +129,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
     const request = ++ticket;
     const values = new FormData(form), input = Object.fromEntries(values);
     input.elements = values.getAll('elements');
-    for (const key of ['avoidRepeated', 'avoidHomophones']) input[key] = form.elements.namedItem(key).checked;
+    for (const key of ['avoidRepeated', 'avoidHomophones']) input[key] = form.querySelector(`[name="${key}"]`).checked;
     try {
       const { Converter } = await import('opencc-js/t2cn');
       const simplify = Converter({ from: 't', to: 'cn' });
@@ -160,7 +160,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
     if (!button || !round) return;
     if (button.dataset.relax) {
       if (button.dataset.relax === 'elements') form.querySelectorAll('[name=elements]').forEach(el => { el.checked = false; });
-      else form.elements.namedItem(button.dataset.relax).value = '';
+      else form.querySelector(`[name="${button.dataset.relax}"]`).value = '';
       search(); return;
     }
     const key = button.dataset.pool, action = button.dataset.batch;

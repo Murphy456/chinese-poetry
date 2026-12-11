@@ -8,15 +8,15 @@ const output=path.resolve(import.meta.dirname,'../test-results');fs.mkdirSync(ou
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.bin':'application/octet-stream','.txt':'text/plain'};
 const server=createServer((req,res)=>{
   const url=new URL(req.url,'http://localhost');
-  if(!url.pathname.startsWith('/chinese-poetry/')){res.writeHead(404).end();return;}
-  let file=path.resolve(root,'.'+decodeURIComponent(url.pathname.slice('/chinese-poetry'.length)));
+  if(!url.pathname.startsWith('/chinese-poetry-tools/')){res.writeHead(404).end();return;}
+  let file=path.resolve(root,'.'+decodeURIComponent(url.pathname.slice('/chinese-poetry-tools'.length)));
   if(!file.startsWith(root+path.sep)&&file!==root){res.writeHead(403).end();return;}
   if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
   if(!fs.existsSync(file)){res.writeHead(404).end();return;}
   res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-const base=`http://127.0.0.1:${server.address().port}/chinese-poetry/`;
+const base=`http://127.0.0.1:${server.address().port}/chinese-poetry-tools/`;
 let browser, activePage;
 try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});
@@ -40,7 +40,7 @@ try{
   assert.deepEqual(await recommended.locator('h3').allTextContents(),firstNames,'returning to an old batch preserves its order');
   await page.getByPlaceholder('例如：陈').fill('陈');await openAdvanced();await page.locator('input[name=include]').fill('清');await page.getByRole('button',{name:'寻找名字'}).click();
   await page.waitForFunction(()=>document.querySelector('.name-card h3')?.textContent.startsWith('陈')&&document.querySelector('.name-card h3')?.textContent.includes('清'));
-  const fullName=await page.locator('.name-card h3').first().innerText();await page.getByRole('button',{name:'复制',exact:true}).first().click();assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes(fullName));
+  const fullName=await page.locator('.name-card h3').first().textContent();await page.getByRole('button',{name:'复制',exact:true}).first().click();assert.ok((await page.evaluate(()=>navigator.clipboard.readText())).includes(fullName));
   await page.getByRole('button',{name:'收藏',exact:true}).first().click();assert.equal(await page.locator('.favorite-count').innerText(),'1');
   await page.reload();await page.locator('.name-card').first().waitFor();assert.equal(await page.locator('.favorite-count').innerText(),'1');
   await page.locator('#open-favorites').click();await page.getByText('保存时的解释',{exact:true}).click();assert.ok((await page.locator('.saved-explanation').innerText()).includes('明确条件：全部满足'));await page.keyboard.press('Escape');
@@ -85,7 +85,7 @@ try{
   await page.locator('[name=includePosition]').selectOption('2');await page.getByRole('button',{name:'寻找名字'}).click();await page.getByText('指定字和位置超过了名字范围，请调整字数或位置。').waitFor();
   await page.getByRole('button',{name:'重置条件'}).click();await page.locator('.name-card').first().waitFor();
   const builtNames=JSON.parse(fs.readFileSync(path.join(root,'data/names.json'))),oldName=builtNames.find(n=>n.name==='清泉');
-  await page.evaluate(old=>localStorage.setItem('shijian:favorites:v1',JSON.stringify([old])),{key:`name:${oldName.uid}:陈清泉`,label:'陈清泉',context:'保存时的原句快照',poemId:oldName.poemId,source:`https://github.com/Murphy456/chinese-poetry/blob/master/${oldName.path}`});
+  await page.evaluate(old=>localStorage.setItem('shijian:favorites:v1',JSON.stringify([old])),{key:`name:${oldName.uid}:陈清泉`,label:'陈清泉',context:'保存时的原句快照',poemId:oldName.poemId,source:`https://github.com/Murphy456/chinese-poetry-tools/blob/master/${oldName.path}`});
   await page.reload();await page.locator('.name-card').first().waitFor();await page.locator('#open-favorites').click();await page.getByText('历史收藏：保留保存时的内容，未推断姓氏或读音。').waitFor();await page.keyboard.press('Escape');
   await openAdvanced();await page.locator('[name=surname]').fill('陈');await page.locator('[name=include]').fill('清泉');await page.getByRole('button',{name:'寻找名字'}).click();await page.getByRole('button',{name:'取消收藏',exact:true}).waitFor();
   await page.goto(base+'feihua/');await page.locator('.line-card').first().waitFor();assert.equal(await page.locator('.line-card').count(),20);
