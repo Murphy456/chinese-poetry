@@ -1,0 +1,11 @@
+# Issue tracker: GitHub
+
+本仓库已确认以 Murphy456/chinese-poetry 的 GitHub Issues 管理规格与任务。
+
+- 起名v2规格总任务：#2；本版实施：#3–#12；后续评估：#13–#24。
+- 规格与文档索引：docs/specs/poetry-naming-v2.md、docs/tasks/naming-v2.md、docs/tasks/naming-backlog.md。
+- 优先使用已连接的GitHub工具读取issue正文和评论、创建PR及同步状态；本地gh没有授权时不重复要求登录。
+- ready-for-agent表示需求已准备好，仍需满足正文中的Blocked by；backlog表示后续待评估，不能自动扩大v2。
+- PR以master为基线；代码提交关联对应issue。只有实际验收满足后才关闭任务，不因创建分支或通过一个测试就记完成。
+- PRs as a request surface: no。
+- 已有身份、原文、数据合同与部署约束由AGENTS、CONTRIBUTING及v2规格共同约定。没有额外代码风格文件时沿用现有ES模块与Node/Playwright验收方式。

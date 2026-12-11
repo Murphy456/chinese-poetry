@@ -1,0 +1,1596 @@
+{
+  "ruleVersion": "radical-semantic-v1",
+  "license": "MIT",
+  "source": "项目自行编写的字义摘要与文化偏好分类；不冒充古籍原注或商业字库。",
+  "characters": {
+    "水": {
+      "radical": "水",
+      "meaning": "水体",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "水：水体；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "泉": {
+      "radical": "水",
+      "meaning": "泉水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "泉：泉水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "江": {
+      "radical": "水",
+      "meaning": "江流",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "江：江流；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "河": {
+      "radical": "水",
+      "meaning": "河流",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "河：河流；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "溪": {
+      "radical": "水",
+      "meaning": "溪流",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "溪：溪流；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "清": {
+      "radical": "水",
+      "meaning": "清澈",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "清：清澈；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "洋": {
+      "radical": "水",
+      "meaning": "水域",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "洋：水域；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "泽": {
+      "radical": "水",
+      "meaning": "水泽",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "泽：水泽；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "沐": {
+      "radical": "水",
+      "meaning": "沐浴",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "沐：沐浴；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "涵": {
+      "radical": "水",
+      "meaning": "涵容水流",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "涵：涵容水流；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "浩": {
+      "radical": "水",
+      "meaning": "水势",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "浩：水势；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "沅": {
+      "radical": "水",
+      "meaning": "沅水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "沅：沅水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "湘": {
+      "radical": "水",
+      "meaning": "湘水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "湘：湘水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "淇": {
+      "radical": "水",
+      "meaning": "淇水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "淇：淇水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "洲": {
+      "radical": "水",
+      "meaning": "水中陆地",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "洲：水中陆地；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "洛": {
+      "radical": "水",
+      "meaning": "洛水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "洛：洛水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "澄": {
+      "radical": "水",
+      "meaning": "澄清",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "澄：澄清；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "澈": {
+      "radical": "水",
+      "meaning": "清澈",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "澈：清澈；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "沛": {
+      "radical": "水",
+      "meaning": "水势",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "沛：水势；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "汐": {
+      "radical": "水",
+      "meaning": "潮汐",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "汐：潮汐；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "泓": {
+      "radical": "水",
+      "meaning": "深水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "泓：深水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "渊": {
+      "radical": "水",
+      "meaning": "深潭",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "渊：深潭；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "涧": {
+      "radical": "水",
+      "meaning": "山涧",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "涧：山涧；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "淮": {
+      "radical": "水",
+      "meaning": "淮水",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "淮：淮水；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "汀": {
+      "radical": "水",
+      "meaning": "水边平地",
+      "element": {
+        "value": "water",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "汀：水边平地；部首水。按本项目部首与字义规则归水，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "木": {
+      "radical": "木",
+      "meaning": "树木",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "木：树木；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "林": {
+      "radical": "木",
+      "meaning": "树林",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "林：树林；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "森": {
+      "radical": "木",
+      "meaning": "丛林",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "森：丛林；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "松": {
+      "radical": "木",
+      "meaning": "松树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "松：松树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "柏": {
+      "radical": "木",
+      "meaning": "柏树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "柏：柏树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "桐": {
+      "radical": "木",
+      "meaning": "桐树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "桐：桐树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "梧": {
+      "radical": "木",
+      "meaning": "梧桐",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "梧：梧桐；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "桂": {
+      "radical": "木",
+      "meaning": "桂树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "桂：桂树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "柳": {
+      "radical": "木",
+      "meaning": "柳树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "柳：柳树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "梅": {
+      "radical": "木",
+      "meaning": "梅树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "梅：梅树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "柯": {
+      "radical": "木",
+      "meaning": "树枝",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "柯：树枝；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "杉": {
+      "radical": "木",
+      "meaning": "杉树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "杉：杉树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "枫": {
+      "radical": "木",
+      "meaning": "枫树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "枫：枫树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "榆": {
+      "radical": "木",
+      "meaning": "榆树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "榆：榆树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "杏": {
+      "radical": "木",
+      "meaning": "杏树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "杏：杏树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "桃": {
+      "radical": "木",
+      "meaning": "桃树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "桃：桃树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "桢": {
+      "radical": "木",
+      "meaning": "栋木",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "桢：栋木；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "树": {
+      "radical": "木",
+      "meaning": "树木",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "树：树木；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "棠": {
+      "radical": "木",
+      "meaning": "棠树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "棠：棠树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "棣": {
+      "radical": "木",
+      "meaning": "棣树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "棣：棣树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "楠": {
+      "radical": "木",
+      "meaning": "楠木",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "楠：楠木；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "栩": {
+      "radical": "木",
+      "meaning": "柞树",
+      "element": {
+        "value": "wood",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "栩：柞树；部首木。按本项目部首与字义规则归木，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "火": {
+      "radical": "火",
+      "meaning": "火焰",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "火：火焰；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "炜": {
+      "radical": "火",
+      "meaning": "光亮",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "炜：光亮；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "煜": {
+      "radical": "火",
+      "meaning": "照耀",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "煜：照耀；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "烁": {
+      "radical": "火",
+      "meaning": "闪烁",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "烁：闪烁；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "烨": {
+      "radical": "火",
+      "meaning": "火光",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "烨：火光；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "煊": {
+      "radical": "火",
+      "meaning": "明亮",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "煊：明亮；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "焕": {
+      "radical": "火",
+      "meaning": "光彩",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "焕：光彩；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "炯": {
+      "radical": "火",
+      "meaning": "光亮",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "炯：光亮；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "燃": {
+      "radical": "火",
+      "meaning": "燃烧",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "燃：燃烧；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "灿": {
+      "radical": "火",
+      "meaning": "灿烂",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "灿：灿烂；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "炎": {
+      "radical": "火",
+      "meaning": "火焰",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "炎：火焰；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "熠": {
+      "radical": "火",
+      "meaning": "光耀",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "熠：光耀；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "煦": {
+      "radical": "火",
+      "meaning": "温暖",
+      "element": {
+        "value": "fire",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "煦：温暖；部首火。按本项目部首与字义规则归火，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "金": {
+      "radical": "金",
+      "meaning": "金属",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "金：金属；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "钧": {
+      "radical": "金",
+      "meaning": "金属计量器具",
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "部首线索与字义归类并不完全一致，保留口径争议，不参与五行命中。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铭": {
+      "radical": "金",
+      "meaning": "金属刻文",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铭：金属刻文；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铮": {
+      "radical": "金",
+      "meaning": "金石声",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铮：金石声；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "锋": {
+      "radical": "金",
+      "meaning": "刀锋",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "锋：刀锋；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "锦": {
+      "radical": "金",
+      "meaning": "金部织物字",
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "部首线索与字义归类并不完全一致，保留口径争议，不参与五行命中。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铃": {
+      "radical": "金",
+      "meaning": "金属铃",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铃：金属铃；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铎": {
+      "radical": "金",
+      "meaning": "金属铃",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铎：金属铃；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铠": {
+      "radical": "金",
+      "meaning": "金属铠甲",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铠：金属铠甲；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "锐": {
+      "radical": "金",
+      "meaning": "金属锋利",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "锐：金属锋利；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "钰": {
+      "radical": "金",
+      "meaning": "珍宝",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "钰：珍宝；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "铄": {
+      "radical": "金",
+      "meaning": "熔金",
+      "element": {
+        "value": "metal",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "铄：熔金；部首金。按本项目部首与字义规则归金，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "土": {
+      "radical": "土",
+      "meaning": "泥土",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "土：泥土；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "坤": {
+      "radical": "土",
+      "meaning": "大地",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "坤：大地；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "垣": {
+      "radical": "土",
+      "meaning": "墙垣",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "垣：墙垣；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "城": {
+      "radical": "土",
+      "meaning": "城墙",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "城：城墙；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "培": {
+      "radical": "土",
+      "meaning": "培土",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "培：培土；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "圭": {
+      "radical": "土",
+      "meaning": "土部玉制礼器",
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "部首线索与字义归类并不完全一致，保留口径争议，不参与五行命中。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "均": {
+      "radical": "土",
+      "meaning": "土部均平",
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "部首线索与字义归类并不完全一致，保留口径争议，不参与五行命中。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "坦": {
+      "radical": "土",
+      "meaning": "地面平坦",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "坦：地面平坦；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "坚": {
+      "radical": "土",
+      "meaning": "坚实",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "坚：坚实；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "垚": {
+      "radical": "土",
+      "meaning": "土高",
+      "element": {
+        "value": "earth",
+        "status": "reviewed",
+        "method": "radical-semantic-v1",
+        "reason": "垚：土高；部首土。按本项目部首与字义规则归土，不是统一字典五行结论。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "编辑核对字形与上述字义；未宣称人工审定。"
+        }
+      }
+    },
+    "明": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "晴": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "星": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "景": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "光": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "辉": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "晨": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "晓": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "日": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "瑾": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "瑜": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "琛": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    },
+    "琼": {
+      "element": {
+        "value": null,
+        "status": "disputed",
+        "method": "radical-semantic-v1",
+        "reason": "相关字义和不同传统分类可能有分歧，本版不将其确定为某一元素。",
+        "source": "project-editorial-v1",
+        "review": {
+          "kind": "ai-editorial",
+          "reviewer": "Codex",
+          "date": "2026-12-11",
+          "evidence": "保留争议，不按日光或美玉联想强行归类。"
+        }
+      }
+    }
+  }
+}

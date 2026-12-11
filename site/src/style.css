@@ -8,3 +8,16 @@
 .extraction{font-size:10px;color:#6f7d63;margin-top:8px}.extraction span{display:inline-block;margin-left:7px;border:1px solid #e5e9dd;padding:0 4px;border-radius:3px;font-size:9px;color:#8a957d}
 .vertical-poem{display:flex;flex-direction:row-reverse;gap:18px;writing-mode:horizontal-tb;height:210px;left:88px;top:65px;font-size:26px;line-height:1.5;letter-spacing:6px}.vertical-poem>span{display:block;writing-mode:vertical-rl;height:200px;width:39px;white-space:nowrap}
 .vertical-poem>span{display:flex;flex-direction:column;writing-mode:horizontal-tb;gap:7px;height:auto}.vertical-poem i{font-style:normal;display:block;line-height:29px;height:29px;letter-spacing:0;text-align:center}
+.field-help{font-size:11px;color:#788370;line-height:1.8;margin:7px 0 14px;overflow-wrap:anywhere}
+.element-summary{display:flex;flex-wrap:wrap;gap:5px;font-size:10px;margin:8px 0}.element-summary span{background:#f2f4eb;padding:2px 6px;border-radius:4px;color:#6d7c5b}.element-detail{font-size:10px;color:#7d896e;margin:10px 0;overflow-wrap:anywhere}.element-detail summary{cursor:pointer}.element-detail p{margin-top:8px}
+#naming-advanced{border-block:1px solid var(--line);margin:5px 0 20px;padding:14px 0;grid-column:1/-1}
+#naming-advanced>summary{cursor:pointer;font-size:13px;color:var(--green)}
+#naming-advanced>summary>span{font-size:10px;color:var(--muted);display:block;margin-left:15px}
+.advanced-fields{display:grid;gap:14px;margin-top:18px}.advanced-fields .field-help{margin:0}
+.elements-field{min-width:0}.element-options{display:flex;gap:7px;flex-wrap:wrap}.element-options label{display:flex;align-items:center;gap:4px;cursor:pointer;border:1px solid var(--line);border-radius:5px;padding:5px 7px}
+form .element-options input[type=checkbox]{width:15px;height:15px;margin:0;padding:0;accent-color:var(--green)}
+.conditions{font-size:11px;line-height:1.9;color:#68765e;margin-bottom:18px;overflow-wrap:anywhere}
+.name-pinyin{font-size:14px;letter-spacing:.4px;color:#637354;margin-top:-2px;overflow-wrap:anywhere}.match-note{font-size:10px;color:#6b7f57;margin:12px 0}.name-quote mark{background:#edf1df;color:#3f5e32;border-radius:3px;padding:0 2px}.pronunciation-detail{font-size:10px;color:#78856d;margin-bottom:14px;overflow-wrap:anywhere}.pronunciation-detail summary{cursor:pointer}.pronunciation-detail p{margin-top:8px}.name-warning{font-size:11px;background:#fff4df;color:#83632b;border-radius:5px;padding:8px;margin:10px 0}
+.name-detail{font-size:11px;color:#748166;border-top:1px solid #edf0e8;padding-top:12px;margin-top:12px;overflow-wrap:anywhere}.name-detail summary{cursor:pointer;color:var(--green)}.name-detail p{margin-top:10px}.name-detail a{text-decoration:underline;text-underline-offset:3px}
+.relax-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}.filter-panel{max-height:calc(100vh - 40px);overflow:auto}
+@media(max-width:600px){.filter-panel{max-height:none;overflow:visible}.filter-panel #surname-help{margin:0;grid-column:1/-1;order:0}.advanced-fields{grid-template-columns:1fr 1fr}.advanced-fields>.field-help,.advanced-fields>.elements-field,.advanced-fields>label:has([name=elementMode]),.advanced-fields>label:has([name=surnamePinyin]){grid-column:1/-1}.element-options{gap:10px}.element-options label{padding:7px 10px}.naming-workspace .filter-panel form>fieldset{grid-column:1/-1}}

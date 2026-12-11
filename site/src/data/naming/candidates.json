@@ -1,0 +1,2487 @@
+{
+  "schemaVersion": 2,
+  "candidates": [
+    {
+      "id": "given-9759-59dd",
+      "name": "静姝",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "娴静、美好，带一点含蓄的书卷气。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 41,
+        "paragraph": 0,
+        "original": "静女其姝，俟我于城隅。爱而不见，搔首踟蹰。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "静",
+          "note": "由「静姝」的原句取用「静」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「静姝」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "姝",
+          "note": "由「静姝」的原句取用「姝」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「静姝」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 0,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-6e05-626c",
+      "name": "清扬",
+      "collection": "shijing",
+      "theme": "bright",
+      "note": "清澈而舒展，轻快又明朗。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 93,
+        "paragraph": 0,
+        "original": "野有蔓草，零露漙兮。有美一人，清扬婉兮。邂逅相遇，适我愿兮。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "清",
+          "note": "由「清扬」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清扬」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "扬",
+          "note": "由「清扬」的原句取用「扬」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清扬」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 1,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-5a49-5982",
+      "name": "婉如",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "温婉从容，读起来柔和自然。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 93,
+        "paragraph": 1,
+        "original": "野有蔓草，零露瀼瀼。有美一人，婉如清扬。邂逅相遇，与子偕臧。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "婉",
+          "note": "由「婉如」的原句取用「婉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「婉如」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 2,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-91c7-8587",
+      "name": "采薇",
+      "collection": "shijing",
+      "theme": "nature",
+      "note": "从草木与行旅中取一份朴素的生机。",
+      "contextNote": "原诗写戍卒征役与归途，取草木意象；不把全篇解释成轻快祝福。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 166,
+        "paragraph": 0,
+        "original": "采薇采薇，薇亦作止。曰归曰归，岁亦莫止。靡室靡家，玁狁之故。不遑启居，玁狁之故。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [],
+      "editorOrder": 3,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-6538-5b81",
+      "name": "攸宁",
+      "collection": "shijing",
+      "theme": "calm",
+      "note": "取安居、安宁的联想。",
+      "contextNote": "原篇含古代生育与性别观念，仅取安居之意，不沿用其性别价值判断。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 188,
+        "paragraph": 4,
+        "original": "殖殖其庭，有觉其楹。哙哙其正，哕哕其冥。君子攸宁。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "宁",
+          "note": "由「攸宁」的原句取用「宁」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「攸宁」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 4,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-666f-884c",
+      "name": "景行",
+      "collection": "shijing",
+      "theme": "character",
+      "note": "从对高远品行的向往中取意。",
+      "contextNote": "原句有大路与高尚品行的不同解读，行有多音，需结合姓氏确认。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 217,
+        "paragraph": 4,
+        "original": "高山仰止，景行行止。四牡騑騑，六辔如琴。觏尔新婚，以慰我心。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "景",
+          "note": "由「景行」的原句取用「景」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「景行」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "行",
+          "note": "由「景行」的原句取用「行」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「景行」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 5,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-7ef4-6862",
+      "name": "维桢",
+      "collection": "shijing",
+      "theme": "character",
+      "note": "取支撑、坚实的联想；「桢」指栋木。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 234,
+        "paragraph": 2,
+        "original": "世之不显，厥犹翼翼。思皇多士，生此王国。王国克生，维周之桢；济济多士，文王以宁。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "维",
+          "note": "由「维桢」的原句取用「维」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「维桢」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "桢",
+          "note": "由「维桢」的原句取用「桢」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「维桢」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 6,
+      "genders": [
+        "masculine"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-5982-7422",
+      "name": "如琢",
+      "collection": "shijing",
+      "theme": "character",
+      "note": "像琢玉一样慢慢打磨自己。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 54,
+        "paragraph": 0,
+        "original": "瞻彼淇奥，绿竹猗猗。有匪君子，如切如磋，如琢如磨，瑟兮僴兮，赫兮咺兮。有匪君子，终不可谖兮。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "琢",
+          "note": "由「如琢」的原句取用「琢」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「如琢」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 7,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-4ee4-4eea",
+      "name": "令仪",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "取美好仪态的联想，端正而温和。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 173,
+        "paragraph": 3,
+        "original": "其桐其椅，其实离离。岂弟君子，莫不令仪。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "仪",
+          "note": "由「令仪」的原句取用「仪」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「令仪」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 8,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-5fbd-97f3",
+      "name": "徽音",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "从美好的声誉中取意，文雅而有分量。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 239,
+        "paragraph": 0,
+        "original": "思齐大任，文王之母，思媚周姜，京室之妇。大姒嗣徽音，则百斯男。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "徽",
+          "note": "由「徽音」的原句取用「徽」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「徽音」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "音",
+          "note": "由「徽音」的原句取用「音」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「徽音」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 9,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-5176-741b",
+      "name": "其琛",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "琛是珍宝，寄托珍重之意。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 298,
+        "paragraph": 7,
+        "original": "翩彼飞鸮，集于泮林。食我桑黮，怀我好音。憬彼淮夷，来献其琛。元龟象齿，大赂南金。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "琛",
+          "note": "由「其琛」的原句取用「琛」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「其琛」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 10,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-67d4-5609",
+      "name": "柔嘉",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "柔和而美好，也让人联想到谦和的气质。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 255,
+        "paragraph": 6,
+        "original": "慎尔出话，敬尔威仪，无不柔嘉。白圭之玷，尚可磨也；斯言之玷，不可为也！"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "柔",
+          "note": "由「柔嘉」的原句取用「柔」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「柔嘉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "嘉",
+          "note": "由「柔嘉」的原句取用「嘉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「柔嘉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 11,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-5609-5349",
+      "name": "嘉卉",
+      "collection": "shijing",
+      "theme": "nature",
+      "note": "美好的花木，朴素又有生命力。",
+      "contextNote": "原篇有乱离与仕途哀叹，仅取美好花木的字面意象。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 203,
+        "paragraph": 3,
+        "original": "山有嘉卉，侯栗侯梅。废为残贼，莫知其尤！"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "嘉",
+          "note": "由「嘉卉」的原句取用「嘉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「嘉卉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "卉",
+          "note": "由「嘉卉」的原句取用「卉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「嘉卉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 12,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-7ff0-98de",
+      "name": "翰飞",
+      "collection": "shijing",
+      "theme": "bright",
+      "note": "从振翅高飞的画面中取开阔之意。",
+      "contextNote": "原篇含忧伤与劝诫，取振翅意象，不改写成全篇祝愿。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 195,
+        "paragraph": 0,
+        "original": "宛彼鸣鸠，翰飞戾天。我心忧伤，念昔先人。明发不寐，有怀二人。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "翰",
+          "note": "由「翰飞」的原句取用「翰」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「翰飞」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 13,
+      "genders": [
+        "masculine"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-5b50-887f",
+      "name": "子衿",
+      "collection": "shijing",
+      "theme": "gentle",
+      "note": "借青青衣领的形象，留下温柔的思念。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 90,
+        "paragraph": 0,
+        "original": "青青子衿，悠悠我心。纵我不往，子宁不嗣音？"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "子",
+          "note": "由「子衿」的原句取用「子」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「子衿」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "衿",
+          "note": "由「子衿」的原句取用「衿」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「子衿」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 14,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-601d-9f50",
+      "name": "思齐",
+      "collection": "shijing",
+      "theme": "character",
+      "note": "取向美好品德看齐的联想；读音需结合个人偏好确认。",
+      "contextNote": "原诗赞美大任，齐有古音与今读差异，名字读音需确认。",
+      "source": {
+        "path": "诗经/shijing.json",
+        "record": 239,
+        "paragraph": 0,
+        "original": "思齐大任，文王之母，思媚周姜，京室之妇。大姒嗣徽音，则百斯男。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [],
+      "editorOrder": 15,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-7075-5747",
+      "name": "灵均",
+      "collection": "chuci",
+      "theme": "character",
+      "note": "取平正、调和的联想，古意鲜明。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 0,
+        "paragraph": 3,
+        "original": "名余曰正则兮，字余曰灵均。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "灵",
+          "note": "由「灵均」的原句取用「灵」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「灵均」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "均",
+          "note": "由「灵均」的原句取用「均」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「灵均」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 16,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-671b-8212",
+      "name": "望舒",
+      "collection": "chuci",
+      "theme": "bright",
+      "note": "借神话中为月驾车的望舒，留一份清朗的想象。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 0,
+        "paragraph": 100,
+        "original": "前望舒使先驱兮，后飞廉使奔属。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [],
+      "editorOrder": 17,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-5609-6811",
+      "name": "嘉树",
+      "collection": "chuci",
+      "theme": "nature",
+      "note": "借橘树的形象，取扎根生长、坚守本心的联想。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 20,
+        "paragraph": 0,
+        "original": "后皇嘉树，橘徕服兮。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "嘉",
+          "note": "由「嘉树」的原句取用「嘉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「嘉树」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "树",
+          "note": "由「嘉树」的原句取用「树」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「嘉树」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 18,
+      "genders": [
+        "masculine"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-6000-747e",
+      "name": "怀瑾",
+      "collection": "chuci",
+      "theme": "character",
+      "note": "以美玉比喻珍贵的品格。",
+      "contextNote": "《怀沙》语境沉郁，取美玉与品格的联想，不略去其处境。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 17,
+        "paragraph": 17,
+        "original": "怀瑾握瑜兮，穷不知所示。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "怀",
+          "note": "由「怀瑾」的原句取用「怀」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「怀瑾」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "瑾",
+          "note": "由「怀瑾」的原句取用「瑾」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「怀瑾」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 19,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-4fee-8fdc",
+      "name": "修远",
+      "collection": "chuci",
+      "theme": "character",
+      "note": "从漫长的求索之路中，取笃定前行之意。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 0,
+        "paragraph": 97,
+        "original": "路漫漫其修远兮，吾将上下而求索。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "修",
+          "note": "由「修远」的原句取用「修」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「修远」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "远",
+          "note": "由「修远」的原句取用「远」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「修远」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 20,
+      "genders": [
+        "masculine"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-79cb-5170",
+      "name": "秋兰",
+      "collection": "chuci",
+      "theme": "nature",
+      "note": "清芬的兰草，带着端雅的草木气息。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "楚辞/chuci.json",
+        "record": 0,
+        "paragraph": 5,
+        "original": "扈江离与辟芷兮，纫秋兰以为佩。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "秋",
+          "note": "由「秋兰」的原句取用「秋」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「秋兰」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "兰",
+          "note": "由「秋兰」的原句取用「兰」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「秋兰」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 21,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-4e91-5e06",
+      "name": "云帆",
+      "collection": "tang",
+      "theme": "bright",
+      "note": "一张扬起的帆，寄托向远方出发的愿望。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.1000.json",
+        "record": 780,
+        "paragraph": 5,
+        "original": "長風破浪會有時，直挂雲帆濟滄海。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "云",
+          "note": "由「云帆」的原句取用「云」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「云帆」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 22,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-957f-98ce",
+      "name": "长风",
+      "collection": "tang",
+      "theme": "bright",
+      "note": "长风与远海，开阔而有行动感。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.1000.json",
+        "record": 780,
+        "paragraph": 5,
+        "original": "長風破浪會有時，直挂雲帆濟滄海。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "长",
+          "note": "由「长风」的原句取用「长」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「长风」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "风",
+          "note": "由「长风」的原句取用「风」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「长风」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 23,
+      "genders": [
+        "masculine"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-671d-96e8",
+      "name": "朝雨",
+      "collection": "tang",
+      "theme": "nature",
+      "note": "清晨的细雨，让名字带一点清新。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.6000.json",
+        "record": 184,
+        "paragraph": 0,
+        "original": "渭城朝雨浥輕塵，客舍青青楊柳春。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "朝",
+          "note": "由「朝雨」的原句取用「朝」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「朝雨」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "雨",
+          "note": "由「朝雨」的原句取用「雨」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「朝雨」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 24,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-6674-5ddd",
+      "name": "晴川",
+      "collection": "tang",
+      "theme": "bright",
+      "note": "晴空下清晰的水岸，明亮而舒展。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.6000.json",
+        "record": 290,
+        "paragraph": 2,
+        "original": "晴川歷歷漢陽樹，春草萋萋鸚鵡洲。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "晴",
+          "note": "由「晴川」的原句取用「晴」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「晴川」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "川",
+          "note": "由「晴川」的原句取用「川」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「晴川」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 25,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-660e-6708",
+      "name": "明月",
+      "collection": "tang",
+      "theme": "bright",
+      "note": "明净的月色，亲切而耐看。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.3000.json",
+        "record": 89,
+        "paragraph": 0,
+        "original": "海上生明月，天涯共此時。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "明",
+          "note": "由「明月」的原句取用「明」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「明月」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "月",
+          "note": "由「明月」的原句取用「月」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「明月」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 26,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-6e05-548c",
+      "name": "清和",
+      "collection": "song",
+      "theme": "calm",
+      "note": "从春夏之交的清爽和暖中取意。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.song.30000.json",
+        "record": 326,
+        "paragraph": 0,
+        "original": "四月清和雨乍晴，南山當戶轉分明。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "清",
+          "note": "由「清和」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清和」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 27,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-677e-95f4",
+      "name": "松间",
+      "collection": "tang",
+      "theme": "nature",
+      "note": "月光落进松林，安静又有空间感。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.6000.json",
+        "record": 11,
+        "paragraph": 1,
+        "original": "明月松間照，清泉石上流。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "松",
+          "note": "由「松间」的原句取用「松」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「松间」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 28,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-6e05-6cc9",
+      "name": "清泉",
+      "collection": "tang",
+      "theme": "nature",
+      "note": "流过山石的清泉，清澈而灵动。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.6000.json",
+        "record": 11,
+        "paragraph": 1,
+        "original": "明月松間照，清泉石上流。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "清",
+          "note": "由「清泉」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清泉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "泉",
+          "note": "由「清泉」的原句取用「泉」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清泉」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 29,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-77e5-65f6",
+      "name": "知时",
+      "collection": "tang",
+      "theme": "character",
+      "note": "取知晓时节、把握分寸的联想。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.tang.11000.json",
+        "record": 219,
+        "paragraph": 0,
+        "original": "好雨知時節，當春乃發生。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "知",
+          "note": "由「知时」的原句取用「知」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「知时」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "时",
+          "note": "由「知时」的原句取用「时」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「知时」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 30,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "classic"
+      ],
+      "meanings": [
+        "integrity",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-661f-5782",
+      "name": "星垂",
+      "collection": "tang",
+      "theme": "bright",
+      "note": "开阔平野上的星空，安静而辽远。",
+      "contextNote": "原诗有孤舟漂泊与身世感慨，取开阔星野画面。",
+      "source": {
+        "path": "全唐诗/poet.tang.11000.json",
+        "record": 508,
+        "paragraph": 1,
+        "original": "星垂平野闊，月湧大江流。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "星",
+          "note": "由「星垂」的原句取用「星」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「星垂」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 31,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-6c5f-6e05",
+      "name": "江清",
+      "collection": "tang",
+      "theme": "calm",
+      "note": "清江与近月，让人想到澄澈、安静的夜晚。",
+      "contextNote": "原诗有旅愁，取清江与近月的意象。",
+      "source": {
+        "path": "全唐诗/poet.tang.7000.json",
+        "record": 924,
+        "paragraph": 1,
+        "original": "野曠天低樹，江清月近人。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "江",
+          "note": "由「江清」的原句取用「江」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「江清」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "清",
+          "note": "由「江清」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「江清」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 32,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-60a0-7136",
+      "name": "悠然",
+      "collection": "song",
+      "theme": "calm",
+      "note": "从不急不迫的日常心境中取意。",
+      "contextNote": "本库定位为宋人题画诗中的引句，不能当作陶渊明《饮酒》原作定位。",
+      "source": {
+        "path": "全唐诗/poet.song.46000.json",
+        "record": 633,
+        "paragraph": 5,
+        "original": "悠然見南山，意與秋氣高。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "悠",
+          "note": "由「悠然」的原句取用「悠」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「悠然」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "然",
+          "note": "由「悠然」的原句取用「然」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「悠然」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 33,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-758f-5f71",
+      "name": "疏影",
+      "collection": "song",
+      "theme": "gentle",
+      "note": "梅枝倒映在清水中，轻盈而有留白。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.song.5000.json",
+        "record": 573,
+        "paragraph": 1,
+        "original": "疏影橫斜水清淺，暗香浮動月黄昏。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "疏",
+          "note": "由「疏影」的原句取用「疏」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「疏影」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "影",
+          "note": "由「疏影」的原句取用「影」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「疏影」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 34,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-6e05-6d45",
+      "name": "清浅",
+      "collection": "song",
+      "theme": "calm",
+      "note": "水色清浅，朴素而不张扬。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "全唐诗/poet.song.5000.json",
+        "record": 573,
+        "paragraph": 1,
+        "original": "疏影橫斜水清淺，暗香浮動月黄昏。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "清",
+          "note": "由「清浅」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清浅」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 35,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-6697-9999",
+      "name": "暗香",
+      "collection": "song",
+      "theme": "gentle",
+      "note": "从黄昏里若有若无的梅香中取意。",
+      "contextNote": "借梅香意象，作为姓名的使用习惯需自行考虑。",
+      "source": {
+        "path": "全唐诗/poet.song.5000.json",
+        "record": 573,
+        "paragraph": 1,
+        "original": "疏影橫斜水清淺，暗香浮動月黄昏。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [],
+      "editorOrder": 36,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    },
+    {
+      "id": "given-6e05-6b22",
+      "name": "清欢",
+      "collection": "ci",
+      "theme": "calm",
+      "note": "在平常生活里感受清淡的欢喜。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "宋词/ci.song.1000.json",
+        "record": 699,
+        "paragraph": 4,
+        "original": "人间有味是清欢。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "清",
+          "note": "由「清欢」的原句取用「清」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清欢」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "欢",
+          "note": "由「清欢」的原句取用「欢」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「清欢」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 37,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-758f-6850",
+      "name": "疏桐",
+      "collection": "ci",
+      "theme": "nature",
+      "note": "月下疏朗的梧桐，清雅而安静。",
+      "contextNote": "原词有孤独心境，清雅意象与原词情绪需一并理解。",
+      "source": {
+        "path": "宋词/ci.song.1000.json",
+        "record": 555,
+        "paragraph": 0,
+        "original": "缺月挂疏桐，漏断人初静。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "疏",
+          "note": "由「疏桐」的原句取用「疏」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「疏桐」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 38,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-661f-6cb3",
+      "name": "星河",
+      "collection": "ci",
+      "theme": "bright",
+      "note": "流转的星空和舞动的帆影，辽阔而生动。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "宋词/ci.song.6000.json",
+        "record": 683,
+        "paragraph": 1,
+        "original": "星河欲转千帆舞。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "星",
+          "note": "由「星河」的原句取用「星」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「星河」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 39,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "aspiration"
+      ]
+    },
+    {
+      "id": "given-5f52-9e3f",
+      "name": "归鸿",
+      "collection": "ci",
+      "theme": "nature",
+      "note": "借远行归来的鸿雁，留下天空与旅途的想象。",
+      "contextNote": "原词含羁旅与清寒，取归雁意象，需结合场景理解。",
+      "source": {
+        "path": "宋词/ci.song.6000.json",
+        "record": 688,
+        "paragraph": 0,
+        "original": "归鸿声断残云碧。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "归",
+          "note": "由「归鸿」的原句取用「归」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「归鸿」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "鸿",
+          "note": "由「归鸿」的原句取用「鸿」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「归鸿」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 40,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh"
+      ],
+      "meanings": [
+        "nature"
+      ]
+    },
+    {
+      "id": "given-6eaa-4ead",
+      "name": "溪亭",
+      "collection": "ci",
+      "theme": "calm",
+      "note": "溪边小亭的日暮，让人想到轻松自在的时光。",
+      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "source": {
+        "path": "宋词/ci.song.6000.json",
+        "record": 684,
+        "paragraph": 0,
+        "original": "常记溪亭日暮。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "溪",
+          "note": "由「溪亭」的原句取用「溪」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「溪亭」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "亭",
+          "note": "由「溪亭」的原句取用「亭」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「溪亭」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 41,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [
+        "peace"
+      ]
+    },
+    {
+      "id": "given-5170-821f",
+      "name": "兰舟",
+      "collection": "ci",
+      "theme": "gentle",
+      "note": "从水上的小舟取意，轻巧而有古典气息。",
+      "contextNote": "原词为离别场景，取舟的意象，不解释为原词在祝福出行。",
+      "source": {
+        "path": "宋词/ci.song.0.json",
+        "record": 89,
+        "paragraph": 2,
+        "original": "都门帐饮无绪，留恋处、兰舟催发。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-11",
+        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+      },
+      "singles": [
+        {
+          "name": "兰",
+          "note": "由「兰舟」的原句取用「兰」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「兰舟」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        },
+        {
+          "name": "舟",
+          "note": "由「兰舟」的原句取用「舟」，单字意涵请结合原作理解。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-11",
+            "evidence": "对照「兰舟」原句的单字取用；非自动发布所有派生字。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [],
+          "meanings": []
+        }
+      ],
+      "editorOrder": 42,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "integrity"
+      ]
+    }
+  ]
+}
