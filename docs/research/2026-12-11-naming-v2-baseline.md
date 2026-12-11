@@ -14,3 +14,5 @@
 | 旧任务约定Issues关闭；本轮明确要求并确认创建 | 已按授权开启Issues，新任务不再仅存Markdown | [旧任务](https://github.com/Murphy456/chinese-poetry/blob/4725ce8335f6941a185e51531532082eafe36235/docs/tasks/v1.md) |
 
 未发现既有专用汉字五行、拼音/姓氏读音及性别倾向资料。具体数据源、许可与适用性需在N01/N04/N05中核验；本说明不宣称已选定权威字库。200–300组是v2目标，线上现有43组不能改写成已完成扩充。
+
+2026-12-11复核：[GitHub仓库元数据](https://api.github.com/repos/Murphy456/chinese-poetry)当前has_issues为true；设置页已显示Issues勾选，真实任务已创建。旧任务文档仅作为先前关闭状态的证据。
