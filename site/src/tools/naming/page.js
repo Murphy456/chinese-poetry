@@ -141,7 +141,7 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
       $('#naming-error').textContent = found.errors.join(' ');
       $('#naming-search-retry').hidden = true;
       if (found.errors.length) {
-        if (round) { render(); $('#name-summary').textContent += ' · 本次条件未生效，仍显示上次结果'; }
+        if (round) $('#name-summary').textContent = resultSummary() + ' · 本次条件未生效，仍显示上次结果';
         return;
       }
       if (!force && round?.key === found.queryKey) { $('#name-summary').textContent = resultSummary(); return; }

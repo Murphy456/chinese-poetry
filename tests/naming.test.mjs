@@ -171,3 +171,9 @@ test('published coverage describes the actual single and double preference combi
   assert.ok(report.labels.single.dimensions.meanings.states.unknown > 0);
   for (const row of report.combinations) assert.equal(row.recommended + row.inspiration, row.length === '1' ? 55 : 228);
 });
+
+test('single-name diversity never inherits an unrelated parent-name theme', () => {
+  const original = queryNames(names, { length: '1' }, {}, { seed: 'single-own-meaning' }).batches.recommended;
+  const changedParents = names.map((n, i) => ({ ...n, theme: `parent-only-${i}` }));
+  assert.deepEqual(queryNames(changedParents, { length: '1' }, {}, { seed: 'single-own-meaning' }).batches.recommended.map(n => n.name), original.map(n => n.name));
+});

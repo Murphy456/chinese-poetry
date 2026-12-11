@@ -63,7 +63,7 @@ function seededOrder(seed, identity) {
 function pickBatch(group, seed, seen) {
   const excluded = new Set(seen || []), selected = [];
   const remaining = group.filter(n => !excluded.has(n.logicalId));
-  const imagery = n => [n.theme, ...(n.meanings || [])].filter(Boolean);
+  const imagery = n => [...(n.single ? [] : [n.theme]), ...(n.meanings || [])].filter(Boolean);
   const novelty = n => [
     selected.reduce((count, s) => count + letters(n.name).filter(c => s.name.includes(c)).length, 0),
     selected.filter(s => s.uid === n.uid).length,
