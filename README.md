@@ -12,6 +12,7 @@
 - 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
 - 当前推荐版本：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)已合并上线，见[v2.1发布验收](docs/verification/2026-12-12-naming-v2-1-release.md)。
+- 下一版需求：[起名 V2.2 · 候选扩充、内容复核与无结果提示](docs/specs/poetry-naming-v2-2.md)（已确认，待实施）。
 
 ```sh
 npm ci
