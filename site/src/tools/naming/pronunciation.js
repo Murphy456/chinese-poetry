@@ -49,5 +49,5 @@ export function analysePronunciation(candidate, query, dictionary) {
   if (candidate.pronunciation?.note) warnings.push(candidate.pronunciation.note);
   const characters = Array.from(query.surname + candidate.name).map((char, i) => ({ char, selected: syllables[i], alternatives: dictionary.characters?.[char]?.readings || [] }));
   const homophones = syllables.every(Boolean) ? (dictionary.homophones || []).filter(rule => rule.syllables.join(' ') === syllables.map(plainPinyin).join(' ')) : [];
-  return { syllables, text: syllables.map(s => s || '〔待确认〕').join(' '), tones: [...surnameTones, ...given.map(dictionaryTone)].join('–'), manual: Boolean(correction.syllables), characters, homophones, warnings, status: correction.syllables ? 'user-corrected' : 'dictionary-suggestion' };
+  return { source: candidate.pronunciation?.source || 'pinyin-pro@3.29.5', poemSyllables: candidate.pronunciation?.poemSyllables || null, syllables, text: syllables.map(s => s || '〔待确认〕').join(' '), tones: [...surnameTones, ...given.map(dictionaryTone)].join('–'), manual: Boolean(correction.syllables), characters, homophones, warnings, status: correction.syllables ? 'user-corrected' : 'dictionary-suggestion' };
 }

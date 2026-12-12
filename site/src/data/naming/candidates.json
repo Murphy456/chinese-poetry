@@ -528,8 +528,8 @@
       "name": "景行",
       "collection": "shijing",
       "theme": "character",
-      "note": "从对高远品行的向往中取意。",
-      "contextNote": "原句有大路与高尚品行的不同解读，行有多音，需结合姓氏确认。",
+      "note": "原句有大路与高尚德行的不同解读，行随义项有 háng、xìng 等读法。当前姓名示例暂沿用 xíng，核心语境选读留待人工决定，请按家族选读确认。",
+      "contextNote": "原句有大路与高尚德行的不同解读，行随义项有 háng、xìng 等读法。当前姓名示例暂沿用 xíng，核心语境选读留待人工决定，请按家族选读确认。",
       "source": {
         "path": "诗经/shijing.json",
         "record": 217,
@@ -540,8 +540,9 @@
         "status": "reviewed",
         "kind": "ai-editorial",
         "reviewer": "Codex",
-        "date": "2026-12-11",
-        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+        "date": "2026-12-12",
+        "batch": "existing-review",
+        "evidence": "原句有大路与高尚德行的不同解读，行随义项有 háng、xìng 等读法。当前姓名示例暂沿用 xíng，核心语境选读留待人工决定，请按家族选读确认。"
       },
       "singles": [
         {
@@ -654,7 +655,16 @@
           "status": "reviewed",
           "reason": "「景行」：从对高远品行的向往中取意。 本项目此项列为品格修养；属于编辑偏好，不是原作注释或人群统计。"
         }
-      }
+      },
+      "reading": {
+        "syllables": [
+          "jǐng",
+          "xíng"
+        ],
+        "poemSyllables": null,
+        "note": "原句有大路与高尚德行的不同解读，行随义项有 háng、xìng 等读法。当前姓名示例暂沿用 xíng，核心语境选读留待人工决定，请按家族选读确认。"
+      },
+      "sourceId": "8703eba01715936f067fc591"
     },
     {
       "id": "given-7ef4-6862",
@@ -1729,8 +1739,8 @@
       "name": "思齐",
       "collection": "shijing",
       "theme": "character",
-      "note": "取向美好品德看齐的联想；读音需结合个人偏好确认。",
-      "contextNote": "原诗赞美大任，齐有古音与今读差异，名字读音需确认。",
+      "note": "原句赞美太任端庄，“思”为语助，“齐”通斋，诗中建议 sī zhāi。姓名取向美好品德看齐是现代联想，也可选 sī qí，需自行确认。",
+      "contextNote": "原句赞美太任端庄，“思”为语助，“齐”通斋，诗中建议 sī zhāi。姓名取向美好品德看齐是现代联想，也可选 sī qí，需自行确认。",
       "source": {
         "path": "诗经/shijing.json",
         "record": 239,
@@ -1741,8 +1751,9 @@
         "status": "reviewed",
         "kind": "ai-editorial",
         "reviewer": "Codex",
-        "date": "2026-12-11",
-        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+        "date": "2026-12-12",
+        "batch": "existing-review",
+        "evidence": "原句赞美太任端庄，“思”为语助，“齐”通斋，诗中建议 sī zhāi。姓名取向美好品德看齐是现代联想，也可选 sī qí，需自行确认。"
       },
       "singles": [],
       "editorOrder": 15,
@@ -1776,7 +1787,19 @@
           "status": "reviewed",
           "reason": "「思齐」：取向美好品德看齐的联想；读音需结合个人偏好确认。 本项目此项列为品格修养、志向成长；属于编辑偏好，不是原作注释或人群统计。"
         }
-      }
+      },
+      "reading": {
+        "syllables": [
+          "sī",
+          "zhāi"
+        ],
+        "poemSyllables": [
+          "sī",
+          "zhāi"
+        ],
+        "note": "原句赞美太任端庄，“思”为语助，“齐”通斋，诗中建议 sī zhāi。姓名取向美好品德看齐是现代联想，也可选 sī qí，需自行确认。"
+      },
+      "sourceId": "73325edf4e84ab22a544c4b9"
     },
     {
       "id": "given-7075-5747",
@@ -2761,8 +2784,8 @@
       "name": "朝雨",
       "collection": "tang",
       "theme": "nature",
-      "note": "清晨的细雨，让名字带一点清新。",
-      "contextNote": "保留原诗语境，以下释意为取字后的编辑联想，不等于原作主旨。",
+      "note": "原句写清晨的微雨，朝在此建议读 zhāo。姓名借清晨雨景的清新，保存王维送别友人的语境。",
+      "contextNote": "原句写清晨的微雨，朝在此建议读 zhāo。姓名借清晨雨景的清新，保存王维送别友人的语境。",
       "source": {
         "path": "全唐诗/poet.tang.6000.json",
         "record": 184,
@@ -2773,8 +2796,9 @@
         "status": "reviewed",
         "kind": "ai-editorial",
         "reviewer": "Codex",
-        "date": "2026-12-11",
-        "evidence": "对照本库原始段落、取字和上下文；AI辅助编辑，未冒称人工审核。"
+        "date": "2026-12-12",
+        "batch": "existing-review",
+        "evidence": "原句写清晨的微雨，朝在此建议读 zhāo。姓名借清晨雨景的清新，保存王维送别友人的语境。"
       },
       "singles": [
         {
@@ -2889,7 +2913,19 @@
           "status": "reviewed",
           "reason": "「朝雨」：清晨的细雨，让名字带一点清新。 本项目此项列为山水草木；属于编辑偏好，不是原作注释或人群统计。"
         }
-      }
+      },
+      "reading": {
+        "syllables": [
+          "zhāo",
+          "yǔ"
+        ],
+        "poemSyllables": [
+          "zhāo",
+          "yǔ"
+        ],
+        "note": "原句写清晨的微雨，朝在此建议读 zhāo。姓名借清晨雨景的清新，保存王维送别友人的语境。"
+      },
+      "sourceId": "0de05cec3341befcdf13a6f2"
     },
     {
       "id": "given-6674-5ddd",
@@ -3233,6 +3269,60 @@
               "status": "reviewed",
               "reason": "「清」：清取清澈、清明的联想，具体品格解释需另看语境。 本项目此项列为明朗开阔；属于编辑偏好，不是原作注释或人群统计。"
             }
+          }
+        },
+        {
+          "name": "和",
+          "note": "“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。",
+          "contextNote": "“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "elegant",
+            "simple"
+          ],
+          "meanings": [
+            "peace"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "和。“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "和。“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "和。“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。"
+          },
+          "sourceId": "b7301e7f5547de145d5f5bec",
+          "reading": {
+            "syllables": [
+              "hé"
+            ],
+            "poemSyllables": [
+              "hé"
+            ],
+            "note": "“清和”写初夏天气清明和暖，“和”在此取和暖，读 hé。姓名可借温和、和睦之意，不采用应和的 hè 或和面的 huó。"
           }
         }
       ],
@@ -5931,7 +6021,62 @@
       },
       "id": "given-6538-5b9c",
       "editorOrder": 59,
-      "singles": [],
+      "singles": [
+        {
+          "name": "宜",
+          "note": "此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。",
+          "contextNote": "此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "classic",
+            "simple"
+          ],
+          "meanings": [
+            "peace"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "宜。此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "宜。此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "宜。此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。"
+          },
+          "sourceId": "cf02d78fa5e3ec6cf311123b",
+          "reading": {
+            "syllables": [
+              "yí"
+            ],
+            "poemSyllables": [
+              "yí"
+            ],
+            "note": "此句在奉璋礼仪中写髦士各得其宜。“宜”独立为合适、适宜，取名联想到处事合宜，不把整句译为自由自在。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -6074,8 +6219,8 @@
       "name": "文茵",
       "collection": "shijing",
       "theme": "gentle",
-      "note": "名字可联想到文雅与柔软的草木质感，声音温和。",
-      "contextNote": "《小戎》的“文茵”实际是有文饰的车中坐垫，篇中又有征行思念；书卷气不是原句释义。",
+      "note": "本句“文茵”指有纹饰的车中坐褥，篇章含征行思念。姓名可借文雅柔和的现代联想，草木质感不是此处的原义。",
+      "contextNote": "本句“文茵”指有纹饰的车中坐褥，篇章含征行思念。姓名可借文雅柔和的现代联想，草木质感不是此处的原义。",
       "genders": [
         "feminine"
       ],
@@ -6097,8 +6242,9 @@
         "status": "reviewed",
         "kind": "ai-editorial",
         "reviewer": "Codex",
-        "date": "2026-12-11",
-        "evidence": "《小戎》的“文茵”实际是有文饰的车中坐垫，篇中又有征行思念；书卷气不是原句释义。 原文与位置由构建另行验证；本记录为AI辅助编辑，不冒称实际人工审核。"
+        "date": "2026-12-12",
+        "batch": "existing-review",
+        "evidence": "本句“文茵”指有纹饰的车中坐褥，篇章含征行思念。姓名可借文雅柔和的现代联想，草木质感不是此处的原义。"
       },
       "labelReview": {
         "kind": "ai-editorial",
@@ -6120,7 +6266,19 @@
           "status": "unknown",
           "reason": "「文茵」：名字可联想到文雅与柔软的草木质感，声音温和。 本项目此项列为未知，现有解释不足以归入所设分类。"
         }
-      }
+      },
+      "reading": {
+        "syllables": [
+          "wén",
+          "yīn"
+        ],
+        "poemSyllables": [
+          "wén",
+          "yīn"
+        ],
+        "note": "本句“文茵”指有纹饰的车中坐褥，篇章含征行思念。姓名可借文雅柔和的现代联想，草木质感不是此处的原义。"
+      },
+      "sourceId": "e86138136b15b786d45f4a4d"
     },
     {
       "name": "子佩",
@@ -6468,7 +6626,60 @@
       },
       "id": "given-548c-94c3",
       "editorOrder": 69,
-      "singles": [],
+      "singles": [
+        {
+          "name": "铃",
+          "note": "原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。",
+          "contextNote": "原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。",
+          "genders": [
+            "feminine"
+          ],
+          "styles": [
+            "fresh",
+            "simple"
+          ],
+          "meanings": [],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "铃。原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "铃。原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。"
+            },
+            "meanings": {
+              "status": "unknown",
+              "reason": "铃。原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。"
+          },
+          "sourceId": "96dac32720baaa655f39fa78",
+          "reading": {
+            "syllables": [
+              "líng"
+            ],
+            "poemSyllables": [
+              "líng"
+            ],
+            "note": "原句写礼仪车马中的铃声。“铃”独立为发声的金属器物。姓名借清亮声音，不将声音直接归为安宁或光明的寓意。金类沿用金部与金属字义的项目分类。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -7495,7 +7706,63 @@
       },
       "id": "given-82b3-82b7",
       "editorOrder": 88,
-      "singles": [],
+      "singles": [
+        {
+          "name": "芷",
+          "note": "原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。",
+          "contextNote": "原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。",
+          "genders": [
+            "feminine"
+          ],
+          "styles": [
+            "fresh",
+            "elegant"
+          ],
+          "meanings": [
+            "nature",
+            "integrity"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "芷。原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "芷。原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "芷。原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。"
+          },
+          "sourceId": "e31229f92322d62e21686785",
+          "reading": {
+            "syllables": [
+              "zhǐ"
+            ],
+            "poemSyllables": [
+              "zhǐ"
+            ],
+            "note": "原句在种植香草的语境中提到芷这一香草。“芷”可独立取用。品格为结合《离骚》香草传统的姓名愿望，草木为本句所指。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -7712,7 +7979,63 @@
       },
       "id": "given-662d-8d28",
       "editorOrder": 92,
-      "singles": [],
+      "singles": [
+        {
+          "name": "昭",
+          "note": "“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。",
+          "contextNote": "“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "classic",
+            "simple"
+          ],
+          "meanings": [
+            "brightness",
+            "integrity"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "昭。“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "昭。“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "昭。“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。"
+          },
+          "sourceId": "61bf9e619a1f03578aba17e7",
+          "reading": {
+            "syllables": [
+              "zhāo"
+            ],
+            "poemSyllables": [
+              "zhāo"
+            ],
+            "note": "“昭”在昭质中有明洁的意味，联到内在品质未亏。姓名取明亮端正的愿望，不将其解释为已经鉴定的天赋。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -9016,7 +9339,63 @@
       },
       "id": "given-6d77-5e73",
       "editorOrder": 116,
-      "singles": [],
+      "singles": [
+        {
+          "name": "平",
+          "note": "原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。",
+          "contextNote": "原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "bold",
+            "simple"
+          ],
+          "meanings": [
+            "peace",
+            "nature"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "平。原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "平。原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "平。原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。"
+          },
+          "sourceId": "7b03ea960344cb3c80f73990",
+          "reading": {
+            "syllables": [
+              "píng"
+            ],
+            "poemSyllables": [
+              "píng"
+            ],
+            "note": "原句写江潮与海面相平，“平”是景象中的齐平。姓名借平和、平稳的愿望，与原诗水面的描述分别说明。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -9290,7 +9669,64 @@
       },
       "id": "given-9752-5c71",
       "editorOrder": 121,
-      "singles": [],
+      "singles": [
+        {
+          "name": "青",
+          "note": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。",
+          "contextNote": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "target-01",
+            "evidence": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "fresh",
+            "simple"
+          ],
+          "meanings": [
+            "nature"
+          ],
+          "labelReview": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "target-01",
+            "evidence": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。",
+            "version": "preference-labels-v2.2"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。 性别倾向属编辑审美，本条采用中性。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。"
+            }
+          },
+          "reading": {
+            "syllables": [
+              "qīng"
+            ],
+            "poemSyllables": [
+              "qīng"
+            ],
+            "note": "原句写城外青山，“青”取青翠的颜色。姓名借草木山色的清新，保留李白送别友人的全诗语境，不将颜色等同于性格。"
+          },
+          "sourceId": "e8a85d6a138413269eceb3e8"
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -9937,7 +10373,60 @@
       },
       "id": "given-9526-57ce",
       "editorOrder": 133,
-      "singles": [],
+      "singles": [
+        {
+          "name": "城",
+          "note": "原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。",
+          "contextNote": "原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "bold",
+            "simple"
+          ],
+          "meanings": [],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "城。原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "城。原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。"
+            },
+            "meanings": {
+              "status": "unknown",
+              "reason": "城。原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。"
+          },
+          "sourceId": "afc96ab651f1f3fa2a1569d8",
+          "reading": {
+            "syllables": [
+              "chéng"
+            ],
+            "poemSyllables": [
+              "chéng"
+            ],
+            "note": "原句“锦城”是成都的别称。“城”独立取城邑、城墙意象，姓名可借稳固的联想，寓意暂不分类。土类沿用土部和城墙字义的项目规则。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -10207,7 +10696,63 @@
       },
       "id": "given-661f-8fb0",
       "editorOrder": 138,
-      "singles": [],
+      "singles": [
+        {
+          "name": "辰",
+          "note": "此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。",
+          "contextNote": "此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "bold",
+            "simple"
+          ],
+          "meanings": [
+            "brightness",
+            "nature"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "辰。此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "辰。此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "辰。此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。"
+          },
+          "sourceId": "27bfd4bbd30c3ac69cfe5c50",
+          "reading": {
+            "syllables": [
+              "chén"
+            ],
+            "poemSyllables": [
+              "chén"
+            ],
+            "note": "此处“辰”与星组成星辰，单字保留星象义。姓名借星光的明朗与夜空意象，原诗回忆相遇，不作命理解释。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -10890,8 +11435,8 @@
       "name": "秋水",
       "collection": "tang",
       "theme": "calm",
-      "note": "可借清朗水色取安静开阔，读音也平稳。",
-      "contextNote": "所选《赠宣城宇文太守》说“静谈秋水篇”，指《庄子》篇章；水色是取字后的联想，非此句实景。",
+      "note": "本句写静谈《庄子·秋水》篇，非眼前水色。姓名可借秋日清水联想到安静开阔，属于取字后的编辑愿望。",
+      "contextNote": "本句写静谈《庄子·秋水》篇，非眼前水色。姓名可借秋日清水联想到安静开阔，属于取字后的编辑愿望。",
       "genders": [
         "neutral"
       ],
@@ -10915,8 +11460,9 @@
         "status": "reviewed",
         "kind": "ai-editorial",
         "reviewer": "Codex",
-        "date": "2026-12-11",
-        "evidence": "所选《赠宣城宇文太守》说“静谈秋水篇”，指《庄子》篇章；水色是取字后的联想，非此句实景。 原文与位置由构建另行验证；本记录为AI辅助编辑，不冒称实际人工审核。"
+        "date": "2026-12-12",
+        "batch": "existing-review",
+        "evidence": "本句写静谈《庄子·秋水》篇，非眼前水色。姓名可借秋日清水联想到安静开阔，属于取字后的编辑愿望。"
       },
       "labelReview": {
         "kind": "ai-editorial",
@@ -10938,7 +11484,19 @@
           "status": "reviewed",
           "reason": "「秋水」：可借清朗水色取安静开阔，读音也平稳。 本项目此项列为安宁从容；属于编辑偏好，不是原作注释或人群统计。"
         }
-      }
+      },
+      "reading": {
+        "syllables": [
+          "qiū",
+          "shuǐ"
+        ],
+        "poemSyllables": [
+          "qiū",
+          "shuǐ"
+        ],
+        "note": "本句写静谈《庄子·秋水》篇，非眼前水色。姓名可借秋日清水联想到安静开阔，属于取字后的编辑愿望。"
+      },
+      "sourceId": "a2746969eff97947b8f1bae6"
     },
     {
       "name": "晴岚",
@@ -10965,7 +11523,62 @@
       },
       "id": "given-6674-5c9a",
       "editorOrder": 152,
-      "singles": [],
+      "singles": [
+        {
+          "name": "岚",
+          "note": "原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。",
+          "contextNote": "原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "fresh",
+            "elegant"
+          ],
+          "meanings": [
+            "nature"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "岚。原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "岚。原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "岚。原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。"
+          },
+          "sourceId": "bd9d37d8f8801de5b50ba5fc",
+          "reading": {
+            "syllables": [
+              "lán"
+            ],
+            "poemSyllables": [
+              "lán"
+            ],
+            "note": "原句写晴日山间雾气，“岚”独立指山间雾气。全诗含异乡与帝乡比较，取名借山景。五行沿用争议状态。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -11180,7 +11793,62 @@
       },
       "id": "given-7af9-9732",
       "editorOrder": 156,
-      "singles": [],
+      "singles": [
+        {
+          "name": "竹",
+          "note": "原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。",
+          "contextNote": "原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "fresh",
+            "classic"
+          ],
+          "meanings": [
+            "nature"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "竹。原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "竹。原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "竹。原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。"
+          },
+          "sourceId": "15787aa3c2d37477d9e37bec",
+          "reading": {
+            "syllables": [
+              "zhú"
+            ],
+            "poemSyllables": [
+              "zhú"
+            ],
+            "note": "原句写竹叶上的露水滴落成声，“竹”是植物。姓名取竹的清新草木意象，不由本句推断高洁性格。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -11400,7 +12068,63 @@
       },
       "id": "given-6e05-6656",
       "editorOrder": 160,
-      "singles": [],
+      "singles": [
+        {
+          "name": "晖",
+          "note": "“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。",
+          "contextNote": "“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "elegant",
+            "fresh"
+          ],
+          "meanings": [
+            "brightness",
+            "nature"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "晖。“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "晖。“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "晖。“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。"
+          },
+          "sourceId": "17fc7714875fa1dbade75754",
+          "reading": {
+            "syllables": [
+              "huī"
+            ],
+            "poemSyllables": [
+              "huī"
+            ],
+            "note": "“晖”指光辉，此句把受赠衣裘与山水清光、诗兴相连。姓名借明净光景，不改写成月夜诗。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -12603,7 +13327,65 @@
       },
       "id": "given-521d-9633",
       "editorOrder": 182,
-      "singles": [],
+      "singles": [
+        {
+          "name": "阳",
+          "note": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。",
+          "contextNote": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。",
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "target-01",
+            "evidence": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。"
+          },
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "fresh",
+            "simple"
+          ],
+          "meanings": [
+            "brightness",
+            "nature"
+          ],
+          "labelReview": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "target-01",
+            "evidence": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。",
+            "version": "preference-labels-v2.2"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。 性别倾向属编辑审美，本条采用中性。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。"
+            }
+          },
+          "reading": {
+            "syllables": [
+              "yáng"
+            ],
+            "poemSyllables": [
+              "yáng"
+            ],
+            "note": "此句初阳写早晨阳光晒干荷叶上的宿雨。“阳”独立取日光、明亮之意，姓名借温暖开朗的愿望，不以日光推算命理。"
+          },
+          "sourceId": "1ea40c1657b7251616876753"
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -14399,7 +15181,62 @@
       },
       "id": "given-5b89-7136",
       "editorOrder": 215,
-      "singles": [],
+      "singles": [
+        {
+          "name": "安",
+          "note": "诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。",
+          "contextNote": "诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。",
+          "genders": [
+            "neutral"
+          ],
+          "styles": [
+            "elegant",
+            "simple"
+          ],
+          "meanings": [
+            "peace"
+          ],
+          "labelReview": {
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "version": "preference-labels-v2.2",
+            "evidence": "诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。"
+          },
+          "labelEvidence": {
+            "genders": {
+              "status": "reviewed",
+              "reason": "安。诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。 性别倾向为编辑审美，不代表人群统计。"
+            },
+            "styles": {
+              "status": "reviewed",
+              "reason": "安。诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。"
+            },
+            "meanings": {
+              "status": "reviewed",
+              "reason": "安。诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。"
+            }
+          },
+          "review": {
+            "status": "reviewed",
+            "kind": "ai-editorial",
+            "reviewer": "Codex",
+            "date": "2026-12-12",
+            "batch": "pilot-single",
+            "evidence": "诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。"
+          },
+          "sourceId": "3416ae19f717ad088d293a32",
+          "reading": {
+            "syllables": [
+              "ān"
+            ],
+            "poemSyllables": [
+              "ān"
+            ],
+            "note": "诗句写游山问禅后在庵中安坐。“安”独立取安适、平安之意，取名寄托安定从容的愿望，不声称保佑平安。"
+          }
+        }
+      ],
       "review": {
         "status": "reviewed",
         "kind": "ai-editorial",
@@ -15083,6 +15920,543 @@
           "reason": "「云起」：坐看云起，取从容观察、允许变化发生的心境。 本项目此项列为安宁从容、山水草木；属于编辑偏好，不是原作注释或人群统计。"
         }
       }
+    },
+    {
+      "id": "given-6e05-5b89",
+      "name": "清安",
+      "collection": "song",
+      "theme": "calm",
+      "note": "心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。",
+      "contextNote": "心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。",
+      "source": {
+        "path": "全唐诗/poet.song.115000.json",
+        "record": 262,
+        "paragraph": 3,
+        "original": "不須論許事，心目自清安。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。"
+      },
+      "singles": [],
+      "editorOrder": 228,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "simple"
+      ],
+      "meanings": [
+        "peace"
+      ],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清安。心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清安。心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "清安。心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "ān"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "ān"
+        ],
+        "note": "心目清明安适，取清静从容的心境。原作写园林、楼阁、养鹤炼丹后的闲适，取名不附会修炼功效。"
+      },
+      "sourceId": "974135a37e446816f1655a28"
+    },
+    {
+      "id": "given-6e05-5b81",
+      "name": "清宁",
+      "collection": "ci",
+      "theme": "calm",
+      "note": "原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。",
+      "contextNote": "原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。",
+      "source": {
+        "path": "宋词/ci.song.11000.json",
+        "record": 464,
+        "paragraph": 6,
+        "original": "天地清宁高下，日月东西寒暑，何用著工夫。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。"
+      },
+      "singles": [],
+      "editorOrder": 229,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "classic"
+      ],
+      "meanings": [
+        "peace"
+      ],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清宁。原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清宁。原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "清宁。原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "níng"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "níng"
+        ],
+        "note": "原句写天地清宁与日月寒暑的运行。姓名借清静安宁的愿望，保留全词问学及题庐语境。"
+      },
+      "sourceId": "1dd74a05517d9fa8ebf5931d"
+    },
+    {
+      "id": "given-6e05-5a49",
+      "name": "清婉",
+      "collection": "ci",
+      "theme": "calm",
+      "note": "“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。",
+      "contextNote": "“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。",
+      "source": {
+        "path": "宋词/ci.song.1000.json",
+        "record": 102,
+        "paragraph": 2,
+        "original": "小筵开处，歌喉清婉，舞态蹁跹争媚。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。"
+      },
+      "singles": [],
+      "editorOrder": 230,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "elegant"
+      ],
+      "meanings": [],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清婉。“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清婉。“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。"
+        },
+        "meanings": {
+          "status": "unknown",
+          "reason": "清婉。“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "wǎn"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "wǎn"
+        ],
+        "note": "“清婉”在本句形容歌喉清亮婉转。姓名借声音的柔和，不能由此推定性格安静或人生顺遂。"
+      },
+      "sourceId": "8844b81a9cc00ba02d0481ad"
+    },
+    {
+      "id": "given-6e05-598d",
+      "name": "清妍",
+      "collection": "song",
+      "theme": "calm",
+      "note": "本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。",
+      "contextNote": "本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。",
+      "source": {
+        "path": "全唐诗/poet.song.139000.json",
+        "record": 951,
+        "paragraph": 4,
+        "original": "橫枝雨後轉清妍，玉容洗粧晨更鮮。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。"
+      },
+      "singles": [],
+      "editorOrder": 231,
+      "genders": [
+        "feminine"
+      ],
+      "styles": [
+        "fresh",
+        "elegant"
+      ],
+      "meanings": [
+        "nature"
+      ],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清妍。本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清妍。本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "清妍。本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "yán"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "yán"
+        ],
+        "note": "本句写梅花雨后更显清丽，姓名借花木清美之意。全诗含忧梅及人生不如意的感叹，不推定安宁寓意。"
+      },
+      "sourceId": "8f2677c68695ec5066d138b8"
+    },
+    {
+      "id": "given-6e05-6717",
+      "name": "清朗",
+      "collection": "tang",
+      "theme": "calm",
+      "note": "本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。",
+      "contextNote": "本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。",
+      "source": {
+        "path": "全唐诗/poet.tang.8000.json",
+        "record": 790,
+        "paragraph": 5,
+        "original": "雲天屬清朗，林壑憶遊眺。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。"
+      },
+      "singles": [],
+      "editorOrder": 232,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh",
+        "bold"
+      ],
+      "meanings": [
+        "brightness",
+        "nature"
+      ],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清朗。本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清朗。本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "清朗。本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "lǎng"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "lǎng"
+        ],
+        "note": "本句写云天清明晴朗，又转向回忆山林游眺。姓名借明朗开阔的景象，保留诗中身处翰林的感怀。"
+      },
+      "sourceId": "ddb219ae694b1174cfdafd46"
+    },
+    {
+      "id": "given-6e05-8d8a",
+      "name": "清越",
+      "collection": "song",
+      "theme": "calm",
+      "note": "“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。",
+      "contextNote": "“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。",
+      "source": {
+        "path": "全唐诗/poet.song.176000.json",
+        "record": 547,
+        "paragraph": 2,
+        "original": "依依柳色草青青，一曲風前韵清越。"
+      },
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "pilot-double",
+        "evidence": "“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。"
+      },
+      "singles": [],
+      "editorOrder": 233,
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "elegant",
+        "simple"
+      ],
+      "meanings": [],
+      "labelReview": {
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "version": "preference-labels-v2.2",
+        "evidence": "“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "清越。“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。 性别倾向为编辑审美，不代表人群统计。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "清越。“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。"
+        },
+        "meanings": {
+          "status": "unknown",
+          "reason": "清越。“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "qīng",
+          "yuè"
+        ],
+        "poemSyllables": [
+          "qīng",
+          "yuè"
+        ],
+        "note": "“清越”形容一曲的音韵清亮悠扬。姓名借声音清亮的联想，不能把“越”拆为超越并自动贴志向标签。"
+      },
+      "sourceId": "529d4de4b41a985f25625631"
+    },
+    {
+      "name": "日新",
+      "note": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。",
+      "contextNote": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。",
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "target-01",
+        "evidence": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。"
+      },
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "simple",
+        "classic"
+      ],
+      "meanings": [
+        "aspiration"
+      ],
+      "labelReview": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "target-01",
+        "evidence": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。",
+        "version": "preference-labels-v2.2"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。 性别倾向属编辑审美，本条采用中性。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "rì",
+          "xīn"
+        ],
+        "poemSyllables": [
+          "rì",
+          "xīn"
+        ],
+        "note": "原句劝友人从所交之友求日新，即每日有所更新长进。姓名借持续学习进步的愿望，保留诗中访友劝学的语境。"
+      },
+      "sourceId": "649309c6a28ec6cdd1700009",
+      "id": "given-65e5-65b0",
+      "collection": "song",
+      "theme": "growth",
+      "source": {
+        "path": "全唐诗/poet.song.56000.json",
+        "record": 668,
+        "paragraph": 3,
+        "original": "子既得此友，從之求日新。"
+      },
+      "singles": [],
+      "editorOrder": 234
+    },
+    {
+      "name": "向荣",
+      "note": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。",
+      "contextNote": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。",
+      "review": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "target-01",
+        "evidence": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。"
+      },
+      "genders": [
+        "neutral"
+      ],
+      "styles": [
+        "fresh",
+        "simple"
+      ],
+      "meanings": [
+        "aspiration",
+        "nature"
+      ],
+      "labelReview": {
+        "status": "reviewed",
+        "kind": "ai-editorial",
+        "reviewer": "Codex",
+        "date": "2026-12-12",
+        "batch": "target-01",
+        "evidence": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。",
+        "version": "preference-labels-v2.2"
+      },
+      "labelEvidence": {
+        "genders": {
+          "status": "reviewed",
+          "reason": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。 性别倾向属编辑审美，本条采用中性。"
+        },
+        "styles": {
+          "status": "reviewed",
+          "reason": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。"
+        },
+        "meanings": {
+          "status": "reviewed",
+          "reason": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。"
+        }
+      },
+      "reading": {
+        "syllables": [
+          "xiàng",
+          "róng"
+        ],
+        "poemSyllables": [
+          "xiàng",
+          "róng"
+        ],
+        "note": "原句写春日池亭与草木向着繁盛生长。姓名借草木生长与向上发展的愿望，原诗写年老逢春的感慨。"
+      },
+      "sourceId": "b1c62832145130ff4e7e7f03",
+      "id": "given-5411-8363",
+      "collection": "song",
+      "theme": "growth",
+      "source": {
+        "path": "全唐诗/poet.song.21000.json",
+        "record": 469,
+        "paragraph": 1,
+        "original": "池亭正好愛不徹，草木向榮情柰何。"
+      },
+      "singles": [],
+      "editorOrder": 235
     }
   ],
   "labelVersion": "preference-labels-v2.1"
