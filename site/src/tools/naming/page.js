@@ -1,3 +1,4 @@
+import { simplifyChinese } from '../../lib/loading.js';
 import { COLLECTIONS, sourceURL } from '../../lib/core.js';
 import { escapeHTML as esc } from '../../lib/html.js';
 import { queryNames, previewNamingChanges } from './query.js';
@@ -140,9 +141,10 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
     for (const key of ['avoidRepeated', 'avoidHomophones']) input[key] = form.querySelector(`[name="${key}"]`).checked;
     if (proposal) Object.assign(input, proposal.query);
     try {
-      const { Converter } = await import('opencc-js/t2cn');
-      const simplify = Converter({ from: 't', to: 'cn' });
-      for (const key of ['surname', 'include', 'exclude']) input[key] = simplify(input[key].trim());
+      for (const key of ['surname', 'include', 'exclude']) {
+        if (input[key].trim()) input[key] = await simplifyChinese(input[key].trim());
+        else input[key] = '';
+      }
       if (request !== ticket || !data) return;
       const seed = newSeed(), found = queryNames(data, input, dictionary, { seed });
       $('#naming-error').textContent = found.errors.join(' ');

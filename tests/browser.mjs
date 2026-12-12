@@ -130,6 +130,40 @@ try{
   await page.evaluate(old=>localStorage.setItem('shijian:favorites:v1',JSON.stringify([old])),{key:`name:${oldName.uid}:陈清泉`,label:'陈清泉',context:'保存时的原句快照',poemId:oldName.poemId,source:`https://github.com/Murphy456/chinese-poetry-tools/blob/master/${oldName.path}`});
   await page.reload();await page.locator('.name-card').first().waitFor();await page.locator('#open-favorites').click();await page.getByText('历史收藏：保留保存时的内容，未推断姓氏或读音。').waitFor();await page.keyboard.press('Escape');
   await openAdvanced();await page.locator('[name=surname]').fill('陈');await page.locator('[name=include]').fill('清泉');await submitNaming();await page.getByRole('button',{name:'取消收藏',exact:true}).waitFor();
+  await openAdvanced();
+  for(const width of [320,360,600,601,768,1024,1280,1506]){
+    await page.setViewportSize({width,height:900});
+    const metrics=await page.evaluate(()=>{
+      const panel=document.querySelector('.filter-panel');
+      const controls=[...panel.querySelectorAll('.surname-options input')];
+      return {overflow:panel.scrollWidth-panel.clientWidth, sizes:controls.map(c=>[c.offsetWidth,c.offsetHeight,c.parentElement.offsetHeight])};
+    });
+    assert.ok(metrics.overflow<=1 && metrics.sizes.length===2 && metrics.sizes.every(([w,h,label])=>w>=14&&w<=22&&h<=22&&label<=56),width+JSON.stringify(metrics));
+  }
+  await page.setViewportSize({width:1280,height:900});
+  await page.locator('[name=avoidRepeated]').uncheck();
+  assert.equal(await page.locator('[name=avoidHomophones]').isChecked(),true);
+  // No index, converter, worker or poem downloads should delay the popular first pages.
+  const blocked=[];
+  const block=route=>{blocked.push(route.request().url());return route.abort();};
+  const extra=/\/(data\/|assets\/(t2cn|search-worker))/;
+  await context.route(extra,block);
+  await page.goto(base+'feihua/');
+  for(const char of '花月春风山水云雨酒月'){
+    await page.locator('[data-char="'+char+'"]').click();
+    await page.locator('.line-card').first().waitFor({timeout:2000});
+    const lines=await page.locator('.line-content h3').allTextContents();
+    assert.equal(lines.length,20);
+    assert.ok(lines.every(s=>s.includes(char)));
+    const index=fs.readFileSync(path.join(root,'data/chars/'+char.codePointAt(0).toString(16)+'.bin'));
+    assert.equal(Number((await page.innerText('#feihua-summary')).split('条')[0].replace(/\D/g,'')),index.readUInt32LE());
+  }
+  assert.deepEqual(blocked,[]);
+  await context.unroute(extra,block);
+  await page.getByRole('button',{name:'下一页 →'}).click();
+  await page.getByText('第 2 /',{exact:false}).waitFor();
+  await page.getByRole('button',{name:/查看原作/}).first().click();
+  await page.locator('.poem-text').waitFor();await page.keyboard.press('Escape');
   await page.goto(base+'feihua/');await page.locator('.line-card').first().waitFor();assert.equal(await page.locator('.line-card').count(),20);
   assert.ok((await page.locator('.line-content h3').allTextContents()).every(s=>s.includes('月')));
   await page.locator('select[name=collection]').selectOption('tang');await page.locator('select[name=length]').selectOption('5');await page.locator('select[name=position]').selectOption('1');
@@ -140,6 +174,28 @@ try{
   // A cold uncached character request fails once, then the visible retry recovers.
   let failed=false;await context.route('**/chars/9152.bin',route=>{if(!failed){failed=true;return route.fulfill({status:503,body:'unavailable'});}return route.continue();});
   await page.getByRole('button',{name:'酒',exact:true}).click();await page.getByRole('button',{name:'重试查询'}).waitFor();await page.getByRole('button',{name:'重试查询'}).click();await page.locator('.line-card').first().waitFor();await context.unroute('**/chars/9152.bin');
+  // A stalled index must release the spinner and allow a fresh worker on retry.
+  await page.goto(base+'feihua/');
+  const stall='**/chars/6708.bin';
+  let held;
+  await context.route(stall,route=>{held=route;});
+  await page.locator('select[name=length]').selectOption('7');
+  await page.locator('#retry-search').waitFor({timeout:18000});
+  assert.ok(held);
+  assert.match(await page.innerText('#line-results'),/超时/);
+  await context.unroute(stall);
+  await held.abort().catch(()=>{});
+  await page.locator('#retry-search').click();
+  await page.locator('.line-card').first().waitFor();
+  assert.ok((await page.locator('.line-content h3').allTextContents()).every(s=>s.includes('月')&&Array.from(s).length===7));
+  // A failed page keeps its filters, and retry fetches the same page.
+  await context.route('**/data/lines/**',route=>route.fulfill({status:503,body:'unavailable'}));
+  await page.goto(base+'feihua/?char=月&length=5');
+  await page.locator('#retry-lines').waitFor();
+  await context.unroute('**/data/lines/**');
+  await page.locator('#retry-lines').click();
+  await page.locator('.line-card').first().waitFor();
+  assert.ok((await page.locator('.line-content h3').allTextContents()).every(s=>s.includes('月')&&Array.from(s).length===5));
   for(const width of [360,768,1280]){
     await page.setViewportSize({width,height:900});
     for(const route of ['','naming/','feihua/','about/']){

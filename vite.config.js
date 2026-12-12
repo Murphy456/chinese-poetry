@@ -1,6 +1,16 @@
+import { firstPages } from './scripts/feihua-pages.mjs';
 import { defineConfig } from 'vite';
 import path from 'node:path';
 export default defineConfig({
+  plugins: [{
+    name: 'feihua-first-pages',
+    transformIndexHtml(html, ctx) {
+      if (!ctx.filename.endsWith(path.join('feihua','index.html'))) return html;
+      const data = firstPages(path.resolve('site/public/data'));
+      return [{ tag:'script', attrs:{ type:'application/json', id:'first-pages' },
+        children:JSON.stringify(data).replaceAll('<','\\u003c'), injectTo:'body-prepend' }];
+    },
+  }],
   build: { rolldownOptions: { input: {
     home: path.resolve('site/index.html'),
     naming: path.resolve('site/naming/index.html'),

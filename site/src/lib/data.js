@@ -1,11 +1,22 @@
+import { withTimeout } from './loading.js';
 export const base = new URL(document.querySelector('meta[name="app-base"]').content, location.href);
 const cache = new Map();
-async function get(path, binary = false) {
-  if (!cache.has(path)) cache.set(path, fetch(new URL(`data/${path}`, base)).then(async response => {
-    if (response.status === 404 && binary) return new ArrayBuffer(4);
+async function download(path) {
+  const controller = new AbortController();
+  const task = fetch(new URL(`data/${path}`, base), {signal:controller.signal}).then(response => {
     if (!response.ok) throw new Error('诗词数据暂时没有加载成功，请检查网络后重试。');
-    return binary ? response.arrayBuffer() : response.json();
-  }).catch(error => { cache.delete(path); throw error; }));
+    return response.json();
+  });
+  return withTimeout(task, () => controller.abort());
+}
+async function get(path) {
+  if (!cache.has(path)) {
+    const task = download(path).catch(error => {
+      if (cache.get(path) === task) cache.delete(path);
+      throw error;
+    });
+    cache.set(path, task);
+  }
   const result = cache.get(path);
   if (cache.size > 60) { const oldest = cache.keys().next().value; if (oldest !== path && oldest !== 'manifest.json' && oldest !== 'names.json') cache.delete(oldest); else { const next = [...cache.keys()].find(k => k !== path && k !== 'manifest.json' && k !== 'names.json'); if (next) cache.delete(next); } }
   return result;
@@ -27,13 +38,30 @@ export async function linesByIds(ids) {
   return ids.map(id => { const [text, poemId] = byChunk.get(Math.floor(id/m.lineSize))[id % m.lineSize]; return { id, text, poemId }; });
 }
 let worker;
-const pending = new Map(); let sequence = 0;
+let sequence = 0;
+const pending = new Map();
+function resetWorker(target) {
+  if (target !== worker) return;
+  worker.terminate();
+  worker = null;
+  for (const request of pending.values()) request.reject(new Error('检索未能完成，请重试。'));
+  pending.clear();
+}
 export async function searchCharacter(char, filters) {
   if (!worker) {
-    worker = new Worker(new URL('./search-worker.js', import.meta.url), { type: 'module' });
-    worker.onmessage = ({ data }) => { const promise = pending.get(data.id); if (promise) { pending.delete(data.id); data.error ? promise.reject(new Error(data.error)) : promise.resolve(data.ids); } };
-    worker.onerror = () => { for (const promise of pending.values()) promise.reject(new Error('检索暂时未能运行，请刷新后重试。')); pending.clear(); worker.terminate(); worker = null; };
+    const target = new Worker(new URL('./search-worker.js', import.meta.url), { type: 'module' });
+    worker = target;
+    target.onmessage = ({ data }) => {
+      const request = pending.get(data.id);
+      if (request) data.error ? request.reject(new Error(data.error)) : request.resolve(data.ids);
+    };
+    target.onerror = target.onmessageerror = () => resetWorker(target);
   }
-  const id = ++sequence;
-  return new Promise((resolve,reject) => { pending.set(id, { resolve,reject }); worker.postMessage({ id, char, filters, base: String(base) }); });
+  const id = ++sequence, target = worker;
+  const task = new Promise((resolve,reject) => {
+    pending.set(id, { resolve,reject });
+    target.postMessage({ id, char, filters, base: String(base) });
+  });
+  try { return await withTimeout(task, () => { if (id === sequence) resetWorker(target); }); }
+  finally { pending.delete(id); }
 }

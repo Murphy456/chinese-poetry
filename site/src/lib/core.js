@@ -36,7 +36,7 @@ export function parsePosting(buffer) {
   return { ids, metas };
 }
 export function sourceURL(poem) {
-  return `https://github.com/Murphy456/chinese-poetry/blob/${poem.revision || 'master'}/${poem.path.split('/').map(encodeURIComponent).join('/')}`;
+  return `https://github.com/Murphy456/chinese-poetry-tools/blob/${poem.revision || 'master'}/${poem.path.split('/').map(encodeURIComponent).join('/')}`;
 }
 
 export function favoriteKey(kind, poem, text) {
