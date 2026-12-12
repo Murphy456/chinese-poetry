@@ -28,9 +28,12 @@ export function buildNamingDictionary(root, candidates, corpusCharacters) {
     return [char, { readings, pronunciationSource: 'pinyin-pro@3.29.5', ...(editorial.characters[char] || { element: { value: null, status: 'unknown', reason: '尚无本项目已复核的部首与字义分类。', method: 'radical-semantic-v1' } }) }];
   }));
   for (const n of candidates) {
-    const selected = overrides[n.name];
-    n.pronunciation = { syllables: selected?.syllables || reading(n.name), status: selected ? 'editor-selected' : 'dictionary-suggestion', source: 'pinyin-pro@3.29.5', note: selected?.note || '普通话词典建议；姓名和古诗语境可能有特读，请实际朗读确认。' };
-    for (const single of n.singles) single.pronunciation = { syllables: [n.pronunciation.syllables[Array.from(n.name).indexOf(single.name)]], status: n.pronunciation.status, source: n.pronunciation.source, note: n.pronunciation.note };
+    const selected = n.reading || overrides[n.name];
+    n.pronunciation = { syllables: selected?.syllables || reading(n.name), status: selected ? 'editor-selected' : 'dictionary-suggestion', source: n.reading ? 'project-editorial-v2.2' : 'pinyin-pro@3.29.5', note: selected?.note || '普通话词典建议；姓名和古诗语境可能有特读，请实际朗读确认。' };
+    for (const single of n.singles) {
+      const own = single.reading;
+      single.pronunciation = own ? { ...own, status: 'editor-selected', source: 'project-editorial-v2.2', note: own.note } : { syllables: [n.pronunciation.syllables[Array.from(n.name).indexOf(single.name)]], status: n.pronunciation.status, source: n.pronunciation.source, note: n.pronunciation.note };
+    }
   }
   // Validate spelling against readings of the full corpus, not only the small
   // surname table. This does not claim that the family pronunciation is known.

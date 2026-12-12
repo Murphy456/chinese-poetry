@@ -2,7 +2,7 @@
 
 2026-12-12 · 适用于 [Murphy456/chinese-poetry-tools](https://github.com/Murphy456/chinese-poetry-tools) 的诗词起名工具。
 
-**状态**　需求已确认，待实施。当前线上版本仍为 [V2.1](https://github.com/Murphy456/chinese-poetry-tools/blob/master/docs/verification/2026-12-12-naming-v2-1-release.md)。本文不代表样本已获准入库、实际试用已完成或新版本已发布。
+**状态**　需求已确认，实施分支验证中。当前线上版本仍为 [V2.1](https://github.com/Murphy456/chinese-poetry-tools/blob/master/docs/verification/2026-12-12-naming-v2-1-release.md)。本文不代表样本已获准入库、实际试用已完成或新版本已发布。
 
 **验收重点**　在原来只有 0～3 个完全匹配名字的 100 组偏好中，至少 10 组的完全匹配数要高于基线，单字与双字均须改善。新推荐要有可追溯的审核记录，用户可以先看调整一项条件的效果，再决定是否更改。
 

@@ -125,3 +125,19 @@ export function filterNames(candidates, input = {}, dictionary = {}) {
   });
   return queryNames(adapted, input, dictionary).results;
 }
+
+// Each preview starts at the same successful query and consumes no round state.
+export function previewNamingChanges(candidates, input, dictionary = {}) {
+  const current = queryNames(candidates, input, dictionary);
+  if (current.errors.length || current.groups.recommended.length) return [];
+  const { query } = current;
+  const trial = (key, label) => {
+    if (!query[key]?.length) return null;
+    const changed = { ...query, [key]: key === 'elements' ? [] : '' };
+    const result = queryNames(candidates, changed, dictionary);
+    const total = result.groups.recommended.length;
+    return !result.errors.length && total > 0 ? { key, label, query: changed, total, increase: total } : null;
+  };
+  const preferences = [['gender', '性别倾向改为不限'], ['style', '风格改为不限'], ['meaning', '寓意改为不限']].map(([k, l]) => trial(k, l)).filter(Boolean);
+  return preferences.length ? preferences : [['collection', '不限诗集'], ['elements', '暂不限制五行（取消全部已选元素）']].map(([k, l]) => trial(k, l)).filter(Boolean);
+}

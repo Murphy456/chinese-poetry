@@ -1,0 +1,4324 @@
+{
+  "versions": {
+    "revision": "99ef5ad2d47a8874a26d810372fd06fd0e4672c3",
+    "catalogDigest": "031ab8c98dd5fe04359ee7631cf66230793f538d2464629b4137f984b6a60229",
+    "dictionaryDigest": "dbab421a3366b82dde69be645af7c47e4b99ee42ca83afbd49243818f5c5b292",
+    "queryDigest": "dcce5b3a16403c972bb27d8c28f9cd05d47f6798392f69f61bac8c904cce29d4",
+    "ruleVersion": "preference-ranking-v2.1"
+  },
+  "baseline": {
+    "revision": "99ef5ad2d47a8874a26d810372fd06fd0e4672c3",
+    "catalogDigest": "b91701c049225e3ef9675227f278458dc13a3cf1b09052c81fe2eaffc588e63a",
+    "dictionaryDigest": "dbab421a3366b82dde69be645af7c47e4b99ee42ca83afbd49243818f5c5b292",
+    "queryDigest": "b11b9e11ed705c0dccd2641f3e76982c44e8c2f39eaa3fb62b3bf252fea65089",
+    "ruleVersion": "preference-ranking-v2.1"
+  },
+  "rows": [
+    {
+      "id": "1/masculine/fresh/peace",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/fresh/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/fresh/integrity",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/fresh/brightness",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/fresh/nature",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/elegant/peace",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/elegant/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/elegant/integrity",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/elegant/brightness",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/elegant/nature",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/bold/peace",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/bold/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "扬",
+        "翰",
+        "鸿"
+      ],
+      "after": [
+        "扬",
+        "翰",
+        "鸿"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/bold/integrity",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/bold/brightness",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/bold/nature",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [
+        "鸿"
+      ],
+      "after": [
+        "鸿"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/classic/peace",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/classic/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "修",
+        "翰",
+        "鸿"
+      ],
+      "after": [
+        "修",
+        "翰",
+        "鸿"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/classic/integrity",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "修",
+        "桢"
+      ],
+      "after": [
+        "修",
+        "桢"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/classic/brightness",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/classic/nature",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [
+        "鸿"
+      ],
+      "after": [
+        "鸿"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/simple/peace",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/simple/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "修",
+        "扬"
+      ],
+      "after": [
+        "修",
+        "扬"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/simple/integrity",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [
+        "修"
+      ],
+      "after": [
+        "修"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/simple/brightness",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/masculine/simple/nature",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/fresh/peace",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/fresh/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/fresh/integrity",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [
+        "芷"
+      ],
+      "added": [
+        "芷"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/fresh/brightness",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/fresh/nature",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [
+        "兰",
+        "卉"
+      ],
+      "after": [
+        "兰",
+        "卉",
+        "芷"
+      ],
+      "added": [
+        "芷"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/elegant/peace",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [
+        "婉",
+        "柔"
+      ],
+      "after": [
+        "婉",
+        "柔"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/elegant/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/elegant/integrity",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [
+        "仪"
+      ],
+      "after": [
+        "仪",
+        "芷"
+      ],
+      "added": [
+        "芷"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/elegant/brightness",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/elegant/nature",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [
+        "兰"
+      ],
+      "after": [
+        "兰",
+        "芷"
+      ],
+      "added": [
+        "芷"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/bold/peace",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/bold/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/bold/integrity",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/bold/brightness",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/bold/nature",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/classic/peace",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/classic/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/classic/integrity",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "仪"
+      ],
+      "after": [
+        "仪"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/classic/brightness",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/classic/nature",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/simple/peace",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [
+        "婉",
+        "柔"
+      ],
+      "after": [
+        "婉",
+        "柔"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/simple/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/simple/integrity",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/simple/brightness",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/feminine/simple/nature",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [
+        "卉"
+      ],
+      "after": [
+        "卉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/fresh/peace",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/fresh/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "树",
+        "舟"
+      ],
+      "after": [
+        "树",
+        "舟"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/fresh/integrity",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [
+        "松"
+      ],
+      "after": [
+        "松"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/fresh/brightness",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [
+        "星",
+        "晴",
+        "欢"
+      ],
+      "after": [
+        "星",
+        "晖",
+        "晴",
+        "欢"
+      ],
+      "added": [
+        "晖"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/fresh/nature",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [
+        "云",
+        "川",
+        "星",
+        "晴",
+        "松",
+        "树",
+        "江",
+        "泉",
+        "溪",
+        "秋",
+        "舟",
+        "雨",
+        "风"
+      ],
+      "after": [
+        "云",
+        "岚",
+        "川",
+        "星",
+        "晖",
+        "晴",
+        "松",
+        "树",
+        "江",
+        "泉",
+        "溪",
+        "秋",
+        "竹",
+        "舟",
+        "雨",
+        "风"
+      ],
+      "added": [
+        "岚",
+        "晖",
+        "竹"
+      ],
+      "removed": [],
+      "net": 3,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/elegant/peace",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [
+        "亭",
+        "宁",
+        "归",
+        "悠",
+        "静"
+      ],
+      "after": [
+        "亭",
+        "和",
+        "宁",
+        "安",
+        "归",
+        "悠",
+        "静"
+      ],
+      "added": [
+        "和",
+        "安"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/elegant/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/elegant/integrity",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [
+        "瑾"
+      ],
+      "after": [
+        "瑾"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/elegant/brightness",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [
+        "嘉",
+        "月",
+        "清"
+      ],
+      "after": [
+        "嘉",
+        "晖",
+        "月",
+        "清"
+      ],
+      "added": [
+        "晖"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/elegant/nature",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [
+        "影",
+        "月",
+        "秋"
+      ],
+      "after": [
+        "岚",
+        "影",
+        "晖",
+        "月",
+        "秋"
+      ],
+      "added": [
+        "岚",
+        "晖"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/bold/peace",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [
+        "平"
+      ],
+      "added": [
+        "平"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/bold/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "远"
+      ],
+      "after": [
+        "远"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/bold/integrity",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/bold/brightness",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [
+        "明",
+        "星"
+      ],
+      "after": [
+        "明",
+        "星",
+        "辰"
+      ],
+      "added": [
+        "辰"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/bold/nature",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [
+        "川",
+        "星",
+        "江",
+        "风"
+      ],
+      "after": [
+        "川",
+        "平",
+        "星",
+        "江",
+        "辰",
+        "风"
+      ],
+      "added": [
+        "平",
+        "辰"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/classic/peace",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [
+        "均"
+      ],
+      "after": [
+        "均",
+        "宜"
+      ],
+      "added": [
+        "宜"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/classic/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "琢"
+      ],
+      "after": [
+        "琢"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/classic/integrity",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "琢",
+        "瑾"
+      ],
+      "after": [
+        "昭",
+        "琢",
+        "瑾"
+      ],
+      "added": [
+        "昭"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/classic/brightness",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [
+        "昭"
+      ],
+      "added": [
+        "昭"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/classic/nature",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [
+        "竹"
+      ],
+      "added": [
+        "竹"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/simple/peace",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [
+        "亭",
+        "均",
+        "宁",
+        "归",
+        "悠",
+        "静"
+      ],
+      "after": [
+        "亭",
+        "和",
+        "均",
+        "宁",
+        "安",
+        "宜",
+        "平",
+        "归",
+        "悠",
+        "静"
+      ],
+      "added": [
+        "和",
+        "安",
+        "宜",
+        "平"
+      ],
+      "removed": [],
+      "net": 4,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/simple/aspiration",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "时",
+        "树",
+        "知",
+        "舟",
+        "远"
+      ],
+      "after": [
+        "时",
+        "树",
+        "知",
+        "舟",
+        "远"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/simple/integrity",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [
+        "松"
+      ],
+      "after": [
+        "昭",
+        "松"
+      ],
+      "added": [
+        "昭"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/simple/brightness",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [
+        "嘉",
+        "明",
+        "晴",
+        "月",
+        "欢",
+        "清"
+      ],
+      "after": [
+        "嘉",
+        "明",
+        "昭",
+        "晴",
+        "月",
+        "欢",
+        "清",
+        "辰"
+      ],
+      "added": [
+        "昭",
+        "辰"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "1/neutral/simple/nature",
+      "query": {
+        "length": "1",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [
+        "云",
+        "影",
+        "晴",
+        "月",
+        "松",
+        "树",
+        "泉",
+        "溪",
+        "舟",
+        "雨"
+      ],
+      "after": [
+        "云",
+        "平",
+        "影",
+        "晴",
+        "月",
+        "松",
+        "树",
+        "泉",
+        "溪",
+        "舟",
+        "辰",
+        "雨"
+      ],
+      "added": [
+        "平",
+        "辰"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/fresh/peace",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/fresh/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "凌云",
+        "天光",
+        "扬波",
+        "既明",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "远游",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "after": [
+        "凌云",
+        "天光",
+        "扬波",
+        "既明",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "远游",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/fresh/integrity",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/fresh/brightness",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [
+        "天光",
+        "既明",
+        "晴空",
+        "海平",
+        "潮生",
+        "碧霄",
+        "锦城",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "after": [
+        "天光",
+        "既明",
+        "晴空",
+        "海平",
+        "潮生",
+        "碧霄",
+        "锦城",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/fresh/nature",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [
+        "嘉树",
+        "扬波",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "锦江",
+        "青云",
+        "飞泉"
+      ],
+      "after": [
+        "嘉树",
+        "扬波",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "锦江",
+        "青云",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/elegant/peace",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [
+        "平生",
+        "长安"
+      ],
+      "after": [
+        "平生",
+        "长安"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/elegant/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "修能",
+        "思成",
+        "成蹊",
+        "正则",
+        "齐光"
+      ],
+      "after": [
+        "修能",
+        "思成",
+        "成蹊",
+        "正则",
+        "齐光"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/elegant/integrity",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [
+        "令德",
+        "令望",
+        "令闻",
+        "修能",
+        "成蹊",
+        "敬止",
+        "昭质",
+        "正则",
+        "秉德"
+      ],
+      "after": [
+        "令德",
+        "令望",
+        "令闻",
+        "修能",
+        "成蹊",
+        "敬止",
+        "昭质",
+        "正则",
+        "秉德"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/elegant/brightness",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [
+        "昭质",
+        "纯熙",
+        "齐光"
+      ],
+      "after": [
+        "昭质",
+        "纯熙",
+        "齐光"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/elegant/nature",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/bold/peace",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/bold/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "凌云",
+        "天光",
+        "扬波",
+        "振鹭",
+        "既明",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "翰飞",
+        "远游",
+        "长风",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "after": [
+        "凌云",
+        "天光",
+        "扬波",
+        "振鹭",
+        "既明",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "翰飞",
+        "远游",
+        "长风",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/bold/integrity",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/bold/brightness",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [
+        "天光",
+        "既明",
+        "晴空",
+        "海平",
+        "潮生",
+        "碧霄",
+        "翰飞",
+        "锦城",
+        "长风",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "after": [
+        "天光",
+        "既明",
+        "晴空",
+        "海平",
+        "潮生",
+        "碧霄",
+        "翰飞",
+        "锦城",
+        "长风",
+        "青云",
+        "飞扬",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/bold/nature",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [
+        "云旗",
+        "扬波",
+        "振鹭",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "青云",
+        "飞泉"
+      ],
+      "after": [
+        "云旗",
+        "扬波",
+        "振鹭",
+        "晴空",
+        "潮生",
+        "碧霄",
+        "青云",
+        "飞泉"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/classic/peace",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/classic/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "修能",
+        "修远",
+        "峻茂",
+        "思成",
+        "成蹊",
+        "振鹭",
+        "正则",
+        "齐光"
+      ],
+      "after": [
+        "修能",
+        "修远",
+        "峻茂",
+        "思成",
+        "成蹊",
+        "振鹭",
+        "正则",
+        "齐光"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/classic/integrity",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "令德",
+        "令望",
+        "令闻",
+        "修竹",
+        "修能",
+        "修远",
+        "岁寒",
+        "成蹊",
+        "敬止",
+        "昭质",
+        "正则",
+        "秉德",
+        "秉文",
+        "维桢"
+      ],
+      "after": [
+        "令德",
+        "令望",
+        "令闻",
+        "修竹",
+        "修能",
+        "修远",
+        "岁寒",
+        "成蹊",
+        "敬止",
+        "昭质",
+        "正则",
+        "秉德",
+        "秉文",
+        "维桢"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/classic/brightness",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [
+        "昭质",
+        "纯熙",
+        "齐光"
+      ],
+      "after": [
+        "昭质",
+        "纯熙",
+        "齐光"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/classic/nature",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [
+        "云旗",
+        "修竹",
+        "岁寒",
+        "振鹭"
+      ],
+      "after": [
+        "云旗",
+        "修竹",
+        "岁寒",
+        "振鹭"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/simple/peace",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [
+        "平生",
+        "长安"
+      ],
+      "after": [
+        "平生",
+        "长安"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/simple/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "峻茂"
+      ],
+      "after": [
+        "峻茂"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/simple/integrity",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [
+        "修竹",
+        "岁寒",
+        "秉文"
+      ],
+      "after": [
+        "修竹",
+        "岁寒",
+        "秉文"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/simple/brightness",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/masculine/simple/nature",
+      "query": {
+        "length": "2",
+        "gender": "masculine",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [
+        "修竹",
+        "岁寒",
+        "锦江"
+      ],
+      "after": [
+        "修竹",
+        "岁寒",
+        "锦江"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/fresh/peace",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [
+        "荷风"
+      ],
+      "after": [
+        "荷风"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/fresh/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/fresh/integrity",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/fresh/brightness",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [
+        "和铃",
+        "巧笑",
+        "晴岚",
+        "白露"
+      ],
+      "after": [
+        "和铃",
+        "巧笑",
+        "晴岚",
+        "白露"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/fresh/nature",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [
+        "嘉卉",
+        "小荷",
+        "晴岚",
+        "晴翠",
+        "杜若",
+        "桂子",
+        "梨花",
+        "白露",
+        "秋兰",
+        "竹露",
+        "荷风",
+        "荷香",
+        "菁菁",
+        "蓁蓁",
+        "远芳",
+        "采薇",
+        "霏霏",
+        "风荷"
+      ],
+      "after": [
+        "嘉卉",
+        "小荷",
+        "晴岚",
+        "晴翠",
+        "杜若",
+        "桂子",
+        "梨花",
+        "清妍",
+        "白露",
+        "秋兰",
+        "竹露",
+        "荷风",
+        "荷香",
+        "菁菁",
+        "蓁蓁",
+        "远芳",
+        "采薇",
+        "霏霏",
+        "风荷"
+      ],
+      "added": [
+        "清妍"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/elegant/peace",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [
+        "如兰",
+        "婉如",
+        "婵娟",
+        "微吟",
+        "思柔",
+        "晴柔",
+        "柔惠",
+        "清圆",
+        "潭影",
+        "玉露",
+        "玲珑",
+        "秋月",
+        "静姝"
+      ],
+      "after": [
+        "如兰",
+        "婉如",
+        "婵娟",
+        "微吟",
+        "思柔",
+        "晴柔",
+        "柔惠",
+        "清圆",
+        "潭影",
+        "玉露",
+        "玲珑",
+        "秋月",
+        "静姝"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/elegant/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/elegant/integrity",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [
+        "令仪",
+        "如兰",
+        "徽音",
+        "柔嘉",
+        "柔惠",
+        "淑离",
+        "清芬",
+        "芳芷",
+        "蕙质"
+      ],
+      "after": [
+        "令仪",
+        "如兰",
+        "徽音",
+        "柔嘉",
+        "柔惠",
+        "淑离",
+        "清芬",
+        "芳芷",
+        "蕙质"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/elegant/brightness",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [
+        "婵娟",
+        "晴柔",
+        "玉露",
+        "琼枝",
+        "秋月",
+        "露华"
+      ],
+      "after": [
+        "婵娟",
+        "晴柔",
+        "玉露",
+        "琼枝",
+        "秋月",
+        "露华"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/elegant/nature",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [
+        "婵娟",
+        "晴柔",
+        "汀兰",
+        "清圆",
+        "玉露",
+        "琼枝",
+        "秋月",
+        "纤云",
+        "芳芷",
+        "芳菲",
+        "蕙质",
+        "采苓",
+        "采蘩",
+        "青霭"
+      ],
+      "after": [
+        "婵娟",
+        "晴柔",
+        "汀兰",
+        "清圆",
+        "清妍",
+        "玉露",
+        "琼枝",
+        "秋月",
+        "纤云",
+        "芳芷",
+        "芳菲",
+        "蕙质",
+        "采苓",
+        "采蘩",
+        "青霭"
+      ],
+      "added": [
+        "清妍"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/bold/peace",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/bold/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/bold/integrity",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/bold/brightness",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/bold/nature",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/classic/peace",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [
+        "婉如",
+        "婵娟",
+        "思柔",
+        "静姝"
+      ],
+      "after": [
+        "婉如",
+        "婵娟",
+        "思柔",
+        "静姝"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/classic/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/classic/integrity",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "令仪",
+        "徽音",
+        "柔嘉",
+        "淑慎",
+        "淑离",
+        "芳芷",
+        "蕙质"
+      ],
+      "after": [
+        "令仪",
+        "徽音",
+        "柔嘉",
+        "淑慎",
+        "淑离",
+        "芳芷",
+        "蕙质"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/classic/brightness",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [
+        "婵娟"
+      ],
+      "after": [
+        "婵娟"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/classic/nature",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [
+        "婵娟",
+        "汀兰",
+        "纤云",
+        "芳芷",
+        "蕙质",
+        "采苓",
+        "采蘩",
+        "青霭"
+      ],
+      "after": [
+        "婵娟",
+        "汀兰",
+        "纤云",
+        "芳芷",
+        "蕙质",
+        "采苓",
+        "采蘩",
+        "青霭"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/simple/peace",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [
+        "如兰",
+        "微吟",
+        "晴柔",
+        "柔惠",
+        "清圆",
+        "潭影",
+        "玉露",
+        "玲珑",
+        "秋月",
+        "荷风"
+      ],
+      "after": [
+        "如兰",
+        "微吟",
+        "晴柔",
+        "柔惠",
+        "清圆",
+        "潭影",
+        "玉露",
+        "玲珑",
+        "秋月",
+        "荷风"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/simple/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/simple/integrity",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [
+        "如兰",
+        "柔惠",
+        "淑慎",
+        "清芬"
+      ],
+      "after": [
+        "如兰",
+        "柔惠",
+        "淑慎",
+        "清芬"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/simple/brightness",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [
+        "和铃",
+        "巧笑",
+        "晴岚",
+        "晴柔",
+        "玉露",
+        "琼枝",
+        "白露",
+        "秋月",
+        "露华"
+      ],
+      "after": [
+        "和铃",
+        "巧笑",
+        "晴岚",
+        "晴柔",
+        "玉露",
+        "琼枝",
+        "白露",
+        "秋月",
+        "露华"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/feminine/simple/nature",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [
+        "小荷",
+        "晴岚",
+        "晴柔",
+        "晴翠",
+        "杜若",
+        "桂子",
+        "梨花",
+        "清圆",
+        "玉露",
+        "琼枝",
+        "白露",
+        "秋月",
+        "竹露",
+        "芳菲",
+        "荷风",
+        "荷香",
+        "菁菁",
+        "蓁蓁",
+        "远芳",
+        "霏霏",
+        "风荷"
+      ],
+      "after": [
+        "小荷",
+        "晴岚",
+        "晴柔",
+        "晴翠",
+        "杜若",
+        "桂子",
+        "梨花",
+        "清圆",
+        "玉露",
+        "琼枝",
+        "白露",
+        "秋月",
+        "竹露",
+        "芳菲",
+        "荷风",
+        "荷香",
+        "菁菁",
+        "蓁蓁",
+        "远芳",
+        "霏霏",
+        "风荷"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/fresh/peace",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "peace"
+      },
+      "before": [
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "山光",
+        "清风"
+      ],
+      "after": [
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "山光",
+        "清风"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/fresh/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "初阳",
+        "时鸣",
+        "轻舟"
+      ],
+      "after": [
+        "初阳",
+        "时鸣",
+        "轻舟"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/fresh/integrity",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/fresh/brightness",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "brightness"
+      },
+      "before": [
+        "丽日",
+        "云锦",
+        "初晴",
+        "初阳",
+        "初霁",
+        "星辰",
+        "映日",
+        "春意",
+        "春风",
+        "景星",
+        "笑语",
+        "金风",
+        "雪晴"
+      ],
+      "after": [
+        "丽日",
+        "云锦",
+        "初晴",
+        "初阳",
+        "初霁",
+        "星辰",
+        "映日",
+        "春意",
+        "春风",
+        "景星",
+        "清朗",
+        "笑语",
+        "金风",
+        "雪晴"
+      ],
+      "added": [
+        "清朗"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/fresh/nature",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "fresh",
+        "meaning": "nature"
+      },
+      "before": [
+        "丽日",
+        "云中",
+        "凯风",
+        "初晴",
+        "初阳",
+        "初霁",
+        "南枝",
+        "嘉鱼",
+        "归鸿",
+        "新雨",
+        "映日",
+        "春意",
+        "春涧",
+        "春风",
+        "景星",
+        "朝雨",
+        "松间",
+        "流云",
+        "清川",
+        "清泉",
+        "清溪",
+        "清风",
+        "疏桐",
+        "白水",
+        "稻花",
+        "红杏",
+        "绿杨",
+        "若木",
+        "落英",
+        "轻舟",
+        "金风",
+        "雪晴",
+        "青山",
+        "鹿鸣"
+      ],
+      "after": [
+        "丽日",
+        "云中",
+        "凯风",
+        "初晴",
+        "初阳",
+        "初霁",
+        "南枝",
+        "嘉鱼",
+        "归鸿",
+        "新雨",
+        "映日",
+        "春意",
+        "春涧",
+        "春风",
+        "景星",
+        "朝雨",
+        "松间",
+        "流云",
+        "清川",
+        "清朗",
+        "清泉",
+        "清溪",
+        "清风",
+        "疏桐",
+        "白水",
+        "稻花",
+        "红杏",
+        "绿杨",
+        "若木",
+        "落英",
+        "轻舟",
+        "金风",
+        "雪晴",
+        "青山",
+        "鹿鸣"
+      ],
+      "added": [
+        "清朗"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/elegant/peace",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "before": [
+        "乐康",
+        "乐胥",
+        "云深",
+        "云起",
+        "佳期",
+        "修篁",
+        "兰舟",
+        "听雨",
+        "安歌",
+        "安然",
+        "容与",
+        "悠悠",
+        "悠然",
+        "惠然",
+        "攸宁",
+        "攸宜",
+        "斯年",
+        "晚籁",
+        "月满",
+        "月白",
+        "松月",
+        "江清",
+        "清和",
+        "清影",
+        "清梦",
+        "清欢",
+        "清浅",
+        "溪亭",
+        "燕绥",
+        "疏影",
+        "疏雨",
+        "秋水",
+        "维清",
+        "长久",
+        "霁月",
+        "静嘉",
+        "静好",
+        "静宜",
+        "风清"
+      ],
+      "after": [
+        "乐康",
+        "乐胥",
+        "云深",
+        "云起",
+        "佳期",
+        "修篁",
+        "兰舟",
+        "听雨",
+        "安歌",
+        "安然",
+        "容与",
+        "悠悠",
+        "悠然",
+        "惠然",
+        "攸宁",
+        "攸宜",
+        "斯年",
+        "晚籁",
+        "月满",
+        "月白",
+        "松月",
+        "江清",
+        "清和",
+        "清宁",
+        "清安",
+        "清影",
+        "清梦",
+        "清欢",
+        "清浅",
+        "溪亭",
+        "燕绥",
+        "疏影",
+        "疏雨",
+        "秋水",
+        "维清",
+        "长久",
+        "霁月",
+        "静嘉",
+        "静好",
+        "静宜",
+        "风清"
+      ],
+      "added": [
+        "清宁",
+        "清安"
+      ],
+      "removed": [],
+      "net": 2,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/elegant/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "诗情"
+      ],
+      "after": [
+        "诗情"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/elegant/integrity",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "integrity"
+      },
+      "before": [
+        "其琛",
+        "如玉",
+        "子衿",
+        "宜修",
+        "怀信",
+        "缉熙"
+      ],
+      "after": [
+        "其琛",
+        "如玉",
+        "子衿",
+        "宜修",
+        "怀信",
+        "缉熙"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/elegant/brightness",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "brightness"
+      },
+      "before": [
+        "嘉月",
+        "明月",
+        "月白",
+        "望舒",
+        "江月",
+        "清嘉",
+        "清影",
+        "清扬",
+        "清晖",
+        "玉宇",
+        "瑞霭",
+        "维清",
+        "缉熙",
+        "羲和",
+        "霁月",
+        "霁色",
+        "风清"
+      ],
+      "after": [
+        "嘉月",
+        "明月",
+        "月白",
+        "望舒",
+        "江月",
+        "清嘉",
+        "清影",
+        "清扬",
+        "清晖",
+        "玉宇",
+        "瑞霭",
+        "维清",
+        "缉熙",
+        "羲和",
+        "霁月",
+        "霁色",
+        "风清"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/elegant/nature",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "elegant",
+        "meaning": "nature"
+      },
+      "before": [
+        "云影",
+        "云深",
+        "云起",
+        "依依",
+        "修篁",
+        "兰舟",
+        "如英",
+        "扶桑",
+        "明月",
+        "晓寒",
+        "暗香",
+        "月满",
+        "月白",
+        "杜衡",
+        "松月",
+        "江月",
+        "江离",
+        "清影",
+        "清晖",
+        "瑞霭",
+        "疏影",
+        "疏雨",
+        "羲和",
+        "远岫",
+        "霁月",
+        "霁色",
+        "风清"
+      ],
+      "after": [
+        "云影",
+        "云深",
+        "云起",
+        "依依",
+        "修篁",
+        "兰舟",
+        "如英",
+        "扶桑",
+        "明月",
+        "晓寒",
+        "暗香",
+        "月满",
+        "月白",
+        "杜衡",
+        "松月",
+        "江月",
+        "江离",
+        "清影",
+        "清晖",
+        "瑞霭",
+        "疏影",
+        "疏雨",
+        "羲和",
+        "远岫",
+        "霁月",
+        "霁色",
+        "风清"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/bold/peace",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "peace"
+      },
+      "before": [
+        "山光"
+      ],
+      "after": [
+        "山光"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/bold/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "云帆",
+        "初阳",
+        "扬灵",
+        "时鸣",
+        "轻舟"
+      ],
+      "after": [
+        "云帆",
+        "初阳",
+        "扬灵",
+        "时鸣",
+        "轻舟"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/bold/integrity",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "integrity"
+      },
+      "before": [],
+      "after": [],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": true,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/bold/brightness",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "brightness"
+      },
+      "before": [
+        "丽日",
+        "云帆",
+        "云锦",
+        "初阳",
+        "星垂",
+        "星河",
+        "星辰",
+        "映日",
+        "景星",
+        "晴川",
+        "金风",
+        "雪晴"
+      ],
+      "after": [
+        "丽日",
+        "云帆",
+        "云锦",
+        "初阳",
+        "星垂",
+        "星河",
+        "星辰",
+        "映日",
+        "景星",
+        "晴川",
+        "清朗",
+        "金风",
+        "雪晴"
+      ],
+      "added": [
+        "清朗"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/bold/nature",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "bold",
+        "meaning": "nature"
+      },
+      "before": [
+        "丽日",
+        "初阳",
+        "星垂",
+        "星河",
+        "映日",
+        "景星",
+        "晴川",
+        "轻舟",
+        "金风",
+        "雪晴"
+      ],
+      "after": [
+        "丽日",
+        "初阳",
+        "星垂",
+        "星河",
+        "映日",
+        "景星",
+        "晴川",
+        "清朗",
+        "轻舟",
+        "金风",
+        "雪晴"
+      ],
+      "added": [
+        "清朗"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/classic/peace",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "peace"
+      },
+      "before": [
+        "乐胥",
+        "修篁",
+        "兰舟",
+        "容与",
+        "攸宜",
+        "晚籁",
+        "燕绥",
+        "疏影",
+        "维清",
+        "霁月",
+        "静嘉"
+      ],
+      "after": [
+        "乐胥",
+        "修篁",
+        "兰舟",
+        "容与",
+        "攸宜",
+        "晚籁",
+        "清宁",
+        "燕绥",
+        "疏影",
+        "维清",
+        "霁月",
+        "静嘉"
+      ],
+      "added": [
+        "清宁"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/classic/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "如琢",
+        "怀瑾",
+        "思齐",
+        "扬灵",
+        "文心",
+        "灵均",
+        "知时"
+      ],
+      "after": [
+        "如琢",
+        "怀瑾",
+        "思齐",
+        "扬灵",
+        "文心",
+        "灵均",
+        "知时"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/classic/integrity",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "integrity"
+      },
+      "before": [
+        "信芳",
+        "其琛",
+        "冰心",
+        "如琢",
+        "子衿",
+        "宜修",
+        "寒梅",
+        "德音",
+        "怀信",
+        "怀玉",
+        "怀瑾",
+        "思齐",
+        "文心",
+        "景行",
+        "灵均",
+        "知时",
+        "缉熙"
+      ],
+      "after": [
+        "信芳",
+        "其琛",
+        "冰心",
+        "如琢",
+        "子衿",
+        "宜修",
+        "寒梅",
+        "德音",
+        "怀信",
+        "怀玉",
+        "怀瑾",
+        "思齐",
+        "文心",
+        "景行",
+        "灵均",
+        "知时",
+        "缉熙"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/classic/brightness",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "brightness"
+      },
+      "before": [
+        "元夕",
+        "嘉月",
+        "望舒",
+        "清晖",
+        "玉宇",
+        "瑞霭",
+        "维清",
+        "缉熙",
+        "羲和",
+        "良辰",
+        "霁月",
+        "霁色"
+      ],
+      "after": [
+        "元夕",
+        "嘉月",
+        "望舒",
+        "清晖",
+        "玉宇",
+        "瑞霭",
+        "维清",
+        "缉熙",
+        "羲和",
+        "良辰",
+        "霁月",
+        "霁色"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/classic/nature",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "classic",
+        "meaning": "nature"
+      },
+      "before": [
+        "修篁",
+        "兰舟",
+        "寒梅",
+        "扶桑",
+        "暗香",
+        "杜衡",
+        "桑榆",
+        "江离",
+        "清晖",
+        "瑞霭",
+        "疏影",
+        "羲和",
+        "远岫",
+        "霁月",
+        "霁色"
+      ],
+      "after": [
+        "修篁",
+        "兰舟",
+        "寒梅",
+        "扶桑",
+        "暗香",
+        "杜衡",
+        "桑榆",
+        "江离",
+        "清晖",
+        "瑞霭",
+        "疏影",
+        "羲和",
+        "远岫",
+        "霁月",
+        "霁色"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/simple/peace",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "peace"
+      },
+      "before": [
+        "乐康",
+        "云深",
+        "云起",
+        "佳期",
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "听雨",
+        "安歌",
+        "安然",
+        "悠悠",
+        "惠然",
+        "斯年",
+        "月满",
+        "月白",
+        "松月",
+        "清影",
+        "清梦",
+        "清风",
+        "疏雨",
+        "秋水",
+        "长久",
+        "静好",
+        "静宜",
+        "风清"
+      ],
+      "after": [
+        "乐康",
+        "云深",
+        "云起",
+        "佳期",
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "听雨",
+        "安歌",
+        "安然",
+        "悠悠",
+        "惠然",
+        "斯年",
+        "月满",
+        "月白",
+        "松月",
+        "清安",
+        "清影",
+        "清梦",
+        "清风",
+        "疏雨",
+        "秋水",
+        "长久",
+        "静好",
+        "静宜",
+        "风清"
+      ],
+      "added": [
+        "清安"
+      ],
+      "removed": [],
+      "net": 1,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/simple/aspiration",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "aspiration"
+      },
+      "before": [
+        "文心",
+        "诗情"
+      ],
+      "after": [
+        "文心",
+        "诗情"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": true,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/simple/integrity",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "integrity"
+      },
+      "before": [
+        "信芳",
+        "冰心",
+        "如玉",
+        "寒梅",
+        "德音",
+        "怀玉",
+        "文心"
+      ],
+      "after": [
+        "信芳",
+        "冰心",
+        "如玉",
+        "寒梅",
+        "德音",
+        "怀玉",
+        "文心"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/simple/brightness",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "brightness"
+      },
+      "before": [
+        "元夕",
+        "初晴",
+        "初霁",
+        "明月",
+        "春意",
+        "春风",
+        "月白",
+        "江月",
+        "清嘉",
+        "清影",
+        "清扬",
+        "笑语",
+        "良辰",
+        "风清"
+      ],
+      "after": [
+        "元夕",
+        "初晴",
+        "初霁",
+        "明月",
+        "春意",
+        "春风",
+        "月白",
+        "江月",
+        "清嘉",
+        "清影",
+        "清扬",
+        "笑语",
+        "良辰",
+        "风清"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    },
+    {
+      "id": "2/neutral/simple/nature",
+      "query": {
+        "length": "2",
+        "gender": "neutral",
+        "style": "simple",
+        "meaning": "nature"
+      },
+      "before": [
+        "云中",
+        "云影",
+        "云深",
+        "云起",
+        "依依",
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "嘉鱼",
+        "如英",
+        "寒梅",
+        "新雨",
+        "明月",
+        "春意",
+        "春涧",
+        "春风",
+        "晓寒",
+        "月满",
+        "月白",
+        "松月",
+        "桑榆",
+        "江月",
+        "流云",
+        "清川",
+        "清影",
+        "清溪",
+        "清风",
+        "疏雨",
+        "白水",
+        "稻花",
+        "红杏",
+        "绿杨",
+        "若木",
+        "落英",
+        "青山",
+        "风清",
+        "鹿鸣"
+      ],
+      "after": [
+        "云中",
+        "云影",
+        "云深",
+        "云起",
+        "依依",
+        "凯风",
+        "初晴",
+        "初霁",
+        "南枝",
+        "嘉鱼",
+        "如英",
+        "寒梅",
+        "新雨",
+        "明月",
+        "春意",
+        "春涧",
+        "春风",
+        "晓寒",
+        "月满",
+        "月白",
+        "松月",
+        "桑榆",
+        "江月",
+        "流云",
+        "清川",
+        "清影",
+        "清溪",
+        "清风",
+        "疏雨",
+        "白水",
+        "稻花",
+        "红杏",
+        "绿杨",
+        "若木",
+        "落英",
+        "青山",
+        "风清",
+        "鹿鸣"
+      ],
+      "added": [],
+      "removed": [],
+      "net": 0,
+      "target": false,
+      "stillEmpty": false,
+      "newlyEmpty": false
+    }
+  ],
+  "summary": {
+    "1": {
+      "improved": 20,
+      "unchanged": 55,
+      "decreased": 0,
+      "stillEmpty": 38,
+      "newlyEmpty": 0,
+      "targetImproved": 14
+    },
+    "2": {
+      "improved": 9,
+      "unchanged": 66,
+      "decreased": 0,
+      "stillEmpty": 19,
+      "newlyEmpty": 0,
+      "targetImproved": 0
+    }
+  },
+  "targetCount": 100,
+  "passed": false,
+  "scenarios": [
+    {
+      "id": "1",
+      "query": {
+        "length": "1",
+        "gender": "masculine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "hard": 67,
+      "names": [],
+      "inspiration": 67
+    },
+    {
+      "id": "2",
+      "query": {
+        "length": "1",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "hard": 67,
+      "names": [
+        "婉",
+        "柔"
+      ],
+      "inspiration": 65
+    },
+    {
+      "id": "3a",
+      "query": {
+        "length": "1",
+        "elements": [
+          "metal"
+        ]
+      },
+      "hard": 1,
+      "names": [
+        "铃"
+      ],
+      "inspiration": 0
+    },
+    {
+      "id": "3b",
+      "query": {
+        "length": "1",
+        "elements": [
+          "earth"
+        ]
+      },
+      "hard": 1,
+      "names": [
+        "城"
+      ],
+      "inspiration": 0
+    },
+    {
+      "id": "4",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace"
+      },
+      "hard": 234,
+      "names": [
+        "如兰",
+        "婉如",
+        "婵娟",
+        "微吟",
+        "思柔",
+        "晴柔",
+        "柔惠",
+        "清圆",
+        "潭影",
+        "玉露",
+        "玲珑",
+        "秋月",
+        "静姝"
+      ],
+      "inspiration": 221
+    },
+    {
+      "id": "5",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace",
+        "include": "清"
+      },
+      "hard": 25,
+      "names": [
+        "清圆"
+      ],
+      "inspiration": 24
+    },
+    {
+      "id": "6",
+      "query": {
+        "length": "2",
+        "gender": "feminine",
+        "style": "elegant",
+        "meaning": "peace",
+        "collection": "tang"
+      },
+      "hard": 69,
+      "names": [
+        "潭影",
+        "玲珑",
+        "秋月"
+      ],
+      "inspiration": 66
+    }
+  ]
+}

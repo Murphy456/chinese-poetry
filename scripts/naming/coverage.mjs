@@ -16,5 +16,5 @@ export function namingCoverage(candidates, dictionary) {
     const found = queryNames(candidates, { length, gender, style, meaning }, dictionary);
     combinations.push({ length, gender, style, meaning, recommended: found.groups.recommended.length, inspiration: found.groups.inspiration.length });
   }
-  return { version: 'preference-labels-v2.1', reviewKind: 'ai-editorial', labels, combinations };
+  return { version: 'preference-labels-v2.2', reviewKind: 'ai-editorial', labels, combinations };
 }

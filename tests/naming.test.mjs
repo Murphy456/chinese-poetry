@@ -92,8 +92,9 @@ test('manual pinyin rejects multiple or misplaced tone marks and never invents a
   assert.equal(unspecified.pronunciation.tones, '?–1–2');
 });
 
-test('the release catalog has 200–300 distinct double-character names across all five collections', () => {
-  assert.ok(names.length >= 200 && names.length <= 300, `actual catalog: ${names.length}`);
+test('the release catalog equals the reviewed distinct names across all five collections', () => {
+  const approved = JSON.parse(fs.readFileSync(path.join(root, 'site/src/data/naming/candidates.json'))).candidates;
+  assert.deepEqual(new Set(names.map(n => n.name)), new Set(approved.map(n => n.name)));
   assert.equal(new Set(names.map(n => n.name)).size, names.length);
   assert.deepEqual(new Set(names.map(n => n.collection)), new Set(['shijing', 'chuci', 'tang', 'song', 'ci']));
 });
@@ -104,7 +105,7 @@ test('single-name preferences use their own editorial labels and disclose the ev
   const feminine = queryNames(names, { length: '1', gender: 'feminine' }).results;
   assert.ok(feminine[0].matches.includes('女孩风格'));
   assert.ok(feminine.find(n => n.name === '姝').labelEvidence.genders.reason.includes('姝'));
-  assert.equal(new Set(fresh.map(n => n.name)).size, 55);
+  assert.deepEqual(new Set(fresh.map(n => n.name)), new Set(names.flatMap(n => n.singles.map(s => s.name))));
 });
 
 test('recommendations keep complete preferences separate and never pad a small set with partial matches', () => {
@@ -164,12 +165,13 @@ test('unknown preferences stay explicit and equivalent valid inputs share the ro
 
 test('published coverage describes the actual single and double preference combinations', () => {
   const report = JSON.parse(fs.readFileSync(path.join(root, 'site/public/data/naming-coverage.json')));
-  assert.equal(report.labels.single.total, 55);
-  assert.equal(report.labels.double.total, 228);
+  const expectedSingles = new Set(names.flatMap(n => n.singles.map(s => s.name))).size;
+  assert.equal(report.labels.single.total, expectedSingles);
+  assert.equal(report.labels.double.total, names.length);
   assert.equal(report.combinations.length, 150);
   assert.ok(report.labels.single.dimensions.genders.tags.feminine > 0);
   assert.ok(report.labels.single.dimensions.meanings.states.unknown > 0);
-  for (const row of report.combinations) assert.equal(row.recommended + row.inspiration, row.length === '1' ? 55 : 228);
+  for (const row of report.combinations) assert.equal(row.recommended + row.inspiration, row.length === '1' ? expectedSingles : names.length);
 });
 
 test('single-name diversity never inherits an unrelated parent-name theme', () => {

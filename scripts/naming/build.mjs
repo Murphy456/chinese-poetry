@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { validateEditorial } from './validate-review.mjs';
 import { GENDERS, STYLES, MEANINGS } from '../../site/src/tools/naming/catalog.js';
 
 const punctuation = /[，。！？；：,.!?;:\n]/u;
@@ -47,6 +48,7 @@ function locate(seed, poem, simplify) {
 export function createNamingBuild(root, revision, simplify) {
   const input = JSON.parse(fs.readFileSync(path.join(root, 'site/src/data/naming/candidates.json')));
   if (input.schemaVersion !== 2) throw new Error('不支持的起名编辑合同');
+  validateEditorial(root, input);
   const wanted = new Map(), ids = new Set(), names = new Set(), found = new Map();
   const singleProfiles = new Map();
   for (const seed of input.candidates) {
