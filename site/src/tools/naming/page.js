@@ -68,7 +68,7 @@ function cardView(n, query, { registerResult, actions }) {
   const editorial = `${n.review.kind === 'human-editorial' ? '人工编辑复核' : 'AI辅助编辑'}，出处及字位经构建核验。${n.review.kind === 'human-editorial' ? '' : '尚无实际人工审定。'}`;
   const text = `${n.fullName}\n${n.pronunciation.text}（字典声调 ${n.pronunciation.tones}${n.pronunciation.manual ? '；姓氏手动纠音' : ''}）\n${n.pronunciation.warnings.join(' ')}\n${n.pronunciation.homophones.map(h => '近音联想：' + h.association).join(' ')}\n${repeat} ${pending}\n「${n.quote}」\n${context}\n取字：${n.name}（${n.single ? '单字取用' : n.extraction}）\n审核说明：${editorial}\n编辑释意：${note}\n语境提醒：${n.contextNote}\n明确条件：全部满足\n偏好：${preferenceText(n)}\n五行编辑分类：${n.characterInfo.map(c => c.char + '：' + (c.element.status === 'reviewed' ? ELEMENTS[c.element.value] : c.element.status === 'disputed' ? '有争议' : '未知')).join('、')}`;
   const key = registerResult(n, text);
-  return `<article class="name-card" data-candidate="${esc(n.logicalId)}"><div class="name-card-top"><span class="theme-tag">诗词取名</span><span class="collection-label">${COLLECTIONS.find(c => c.id === n.collection).label}</span></div><h3>${query.surname ? `<span class="surname">${esc(query.surname)}</span>` : ''}${esc(n.name)}</h3>${pronunciationView(n)}${elementView(n, query.elements.length)}<p class="match-note">明确条件已满足 · ${esc(preferenceText(n))}</p>${repeat ? `<p class="surname-note">${esc(repeat)}</p>` : ''}${pending ? `<p class="surname-note">${esc(pending)}</p>` : ''}<p class="name-quote">${quoteView(n)}</p><p class="extraction">取字：${Array.from(n.name).map(esc).join(' · ')} <span>${n.single ? '单字取用' : n.extraction}</span></p><p class="poem-credit">${esc(context)}</p><p class="name-note"><span>编辑释意</span>${esc(note)}</p><details class="label-detail"><summary>偏好标签的编辑依据</summary>${Object.entries(n.labelEvidence || {}).map(([field, entry]) => `<p>${{ genders: '性别倾向', styles: '风格', meanings: '寓意' }[field]}：${esc(entry.reason)}</p>`).join('')}<p class="field-help">${esc(editorial)}偏好属于编辑判断。</p></details><details class="name-detail"><summary>看看取字与上下文</summary><p>${esc(n.contextNote)}</p><p class="field-help">原文：${esc(n.original)}</p><a href="${esc(sourceURL(n))}" target="_blank" rel="noopener">核对源文件</a></details>${actions(key, n.poemId)}</article>`;
+  return `<article class="name-card" data-candidate="${esc(n.logicalId)}"><div class="name-card-top"><span class="theme-tag">诗词取名</span><span class="collection-label">${COLLECTIONS.find(c => c.id === n.collection).label}</span></div><h3>${query.surname ? `<span class="surname">${esc(query.surname)}</span>` : ''}${esc(n.name)}</h3>${pronunciationView(n)}${elementView(n, query.elements.length)}<p class="match-note">明确条件已满足 · ${esc(preferenceText(n))}</p>${repeat ? `<p class="surname-note">${esc(repeat)}</p>` : ''}${pending ? `<p class="surname-note">${esc(pending)}</p>` : ''}<p class="name-quote">${quoteView(n)}</p><p class="extraction">取字：${Array.from(n.name).map(esc).join(' · ')} <span>${n.single ? '单字取用' : n.extraction}</span></p><p class="poem-credit">${esc(context)}</p><p class="name-note"><span>编辑释意</span>${esc(note)}</p><details class="label-detail"><summary>偏好标签的编辑依据</summary>${Object.entries(n.labelEvidence || {}).map(([field, entry]) => `<p>${{ genders: '性别倾向', styles: '风格', meanings: '寓意' }[field]}：${esc(entry.reason)}</p>`).join('')}<p class="field-help">${esc(editorial)}偏好属于编辑判断。</p></details><details class="name-detail"><summary>看看取字与上下文</summary><p>${esc(n.contextNote)}</p><p class="field-help">原文：${esc(n.original)}</p><a href="${esc(sourceURL(n))}" target="_blank" rel="noopener">核对源文件</a></details><a class="text-link more-source" href="../search/?only=1&amp;q=${encodeURIComponent(n.name)}">查「${esc(n.name)}」的其他出处 →</a>${actions(key, n.poemId)}</article>`;
 }
 
 const poolElements = {
@@ -219,6 +219,15 @@ export async function mountNaming({ loadNames, loadDictionary = async () => ({})
     form.querySelector('[type=submit]').disabled = true;
     [data, dictionary] = await Promise.all([loadNames(), loadDictionary()]);
     form.querySelector('[type=submit]').disabled = false;
+    const incoming=new URLSearchParams(location.search);
+    const include=incoming.get('include');
+    if(include && /^\p{Script=Han}{1,2}$/u.test(include)){
+      form.querySelector('[name=include]').value=include;
+      $('#naming-advanced').open=true;
+      if(incoming.get('length')==='1' && Array.from(include).length===1)form.querySelector('[name=length][value="1"]').checked=true;
+      const from=incoming.get('from');
+      if(from)form.insertAdjacentHTML('beforebegin',`<p class="field-help">选字「${esc(include)}」仅作灵感。候选的审核出处以各卡片为准。<a class="text-link" href="../poem/?id=${encodeURIComponent(from)}">返回原作</a></p>`);
+    }
     await search();
   } catch (error) {
     $('#name-summary').textContent = '诗集暂时没有打开';

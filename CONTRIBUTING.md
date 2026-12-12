@@ -1,6 +1,6 @@
 # 开发与扩展
 
-需要 Node.js 24。仓库原始数据约 160 MB，构建后的站点数据约 437 MiB；运行站点首页只加载小型统计文件，起名加载候选表，飞花令按字和分页读取分片。不要把整个仓库直接发布到 Pages。
+需要 Node.js 24。仓库原始数据约 160 MB，构建后的站点数据约 564 MiB；运行站点首页只加载小型统计文件，起名加载候选表，飞花令按字和分页读取分片。不要把整个仓库直接发布到 Pages。
 
 ## 本地开发
 
@@ -62,3 +62,11 @@ chars 下每个 Unicode 码点一个 `.bin` 文件，文件名为十六进制码
 5. 本仓库Issues已按用户确认启用，起名v2任务见docs/tasks/naming-v2.md；新fork如需启用，在Settings → General → Features勾选Issues。首版已完成任务不要重复创建。
 
 部署工作流不需要个人 token、付费服务或额外服务器；首次开启 Pages 不能仅靠 GITHUB_TOKEN 自动完成。后续 master 代码或语料变更会自动构建。
+
+## 查诗与阅读
+
+构建先运行原有语料处理，再由 scripts/build-search.mjs 单独生成检索数据。manifest 结构版本 2，search.version 为 1。飞花令继续使用原二进制合同。查诗以作品完整正文和标题为两个独立字段，按规范化码点记录位置。每个汉字的检索分片每项 5 字节，前四字节小端无符号整数依次容纳 19 位作品序号、1 位标题标记、12 位位置，末字节的低两位分别表示与前一字有间隔、当前字为末字。构建拒绝容量溢出。浏览器核对构建版本、长度和 SHA-256，通过有序位置求交识别重复和跨句命中。
+
+作品序号只在当前构建内使用。作品页从 UID 分桶反查并再次核对 UID。署名与朝代组成作者键，佚名按诗集分组。检索入口在 site/src/tools/search/，用 HTTPS 或 localhost 以启用浏览器摘要校验。
+
+完整验收先执行 `npm run check`，再执行 `npm run test:browser` 和 `npm run test:perf`。浏览器测试可读 CHROMIUM_EXECUTABLE_PATH，默认使用 Playwright 的 Chromium。性能测试使用本地压缩限速服务，不能替代公网实测。见[验收细节](docs/verification/search-v2-3/README.md)。

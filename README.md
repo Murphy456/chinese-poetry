@@ -4,7 +4,7 @@
 
 在原始 chinese-poetry 数据库上建设的纯静态网站：诗词起名、飞花令查句、收藏与原作对照。默认分支保持 `master`，上游数据目录不移动、不改写。
 
-- 下一版 V2.3（待确认开工）· [诗词检索与出处查询规格](docs/specs/poetry-search-v2-3.md) · [任务与依赖](docs/tasks/search-v2-3.md) · [路线图](docs/roadmap.md)
+- 诗词检索 V2.3 · [验收与复测](docs/verification/search-v2-3/README.md)· [诗词检索与出处查询规格](docs/specs/poetry-search-v2-3.md) · [任务与依赖](docs/tasks/search-v2-3.md) · [路线图](docs/roadmap.md)
 - 网站源代码：[site/](site/)
 - 需求与验收：[v1基础规格](docs/specs/poetry-toolbox-v1.md) · [已上线起名v2 spec](docs/specs/poetry-naming-v2.md)
 - 工作清单：[起名v2任务与依赖](docs/tasks/naming-v2.md) · [后续任务](docs/tasks/naming-backlog.md) · [v1验收](docs/tasks/v1.md)
