@@ -1,6 +1,6 @@
 # V2.2 实施验收
 
-2026-12-12。范围对应 [#35](https://github.com/Murphy456/chinese-poetry-tools/issues/35)。本地内容与技术验证通过，实施分支待 PR 检查和合并。线上仍为 V2.1，真实 5 人试用待安排。
+2026-12-12。范围对应 [#35](https://github.com/Murphy456/chinese-poetry-tools/issues/35)。本地内容与技术验证通过，实施代码的 GitHub Actions 两条工作流均通过，PR #45 待合并。线上仍为 V2.1，真实 5 人试用待安排。
 
 ## 内容与变化
 
@@ -28,7 +28,7 @@
 
 执行环境为 Node 24，具体 CPU 与平台、100 次查询平均耗时、按诗集分布、汉字五行状态、文件大小与构建体积见 `comparison.json` 的 `measurements`。源数据仍为 333,211 首作品、2,978,156 条分句，数据约 437.7 MiB，整个 `dist/` 小于 850 MiB。
 
-已执行 `npm ci`、`npm run build`、`npm test`。36 项检查通过，包含固定 V2.1 名单与七次查询、取字和审核拒绝、批次撤回、同字去重、独立单字读音、全部原始出处、整库月字索引和既有推荐分区行为。
+已执行 `npm ci`、`npm run build`、`npm test`。39 项检查通过，包含固定 V2.1 名单与七次查询、取字和审核拒绝、批次撤回、同字去重、独立单字读音、全部原始出处、整库月字索引和既有推荐分区行为。
 
 浏览器通过 `CHROMIUM_EXECUTABLE_PATH=/tmp/naming-headless/chrome-headless-shell-linux64/chrome-headless-shell npm run test:browser` 执行。Playwright 默认下载地址返回 403，改从 Chrome for Testing 官方存储取得同版本 151.0.7922.34 的 headless shell。标准 Chrome 因本机进程单例的 socket 限制无法启动，使用 headless shell 后完整回归通过。该环境路径无需提交或在 CI 配置，Actions 使用原有 Playwright 安装步骤。
 
@@ -38,7 +38,7 @@
 
 ## 继续跟踪
 
-- PR 检查结果与评审修正另行追加，只有满足验收后才更新 GitHub 状态。
+- [两方面审阅](review.md)发现的审核、撤回、重试与人工记录问题均已修正并复核，39项自动检查和浏览器回归通过。实施提交 `8053b8416da7fffd858992587e1ee726a0b3688f` 的 [Poetry toolbox](https://github.com/Murphy456/chinese-poetry-tools/actions/runs/48936482115) 与 [Test](https://github.com/Murphy456/chinese-poetry-tools/actions/runs/48936482089) 均成功，browser-evidence 已上传。此后仅补充本文与审阅记录，未改实施代码。
 - [#44](https://github.com/Murphy456/chinese-poetry-tools/issues/44) 需要 5 位真实参与者，已准备[匿名观察表](trial.md)，未开始，不影响发布准备。
 - 合并、部署和公网核验尚未执行。
 
