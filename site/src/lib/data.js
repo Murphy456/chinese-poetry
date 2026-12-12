@@ -26,8 +26,11 @@ export const names = () => get('names.json');
 export const namingDictionary = () => get('naming-dictionary.json');
 export async function poemById(id) {
   const m = await manifest();
-  const rows = await get(`poems/${Math.floor(id/m.poemSize)}.json`);
-  return rows[id % m.poemSize];
+  const key=`poems/${Math.floor(id/m.poemSize)}.json?v=${m.revision}`;
+  const rows=await get(key);
+  const p=rows[id%m.poemSize];
+  if(p?.revision!==m.revision||p.id!==id){cache.delete(key);throw Error('作品数据已更新，请刷新后重试。')}
+  return p;
 }
 export async function linesByIds(ids) {
   const m = await manifest();

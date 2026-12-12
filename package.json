@@ -8,12 +8,13 @@
   },
   "scripts": {
     "dev": "vite site --config vite.config.js --host 0.0.0.0",
-    "data:build": "node --max-old-space-size=4096 scripts/build-data.mjs",
+    "data:build": "node --max-old-space-size=4096 scripts/build-data.mjs && node scripts/build-search.mjs",
     "build": "npm run data:build && vite build site --config vite.config.js --base=./ --outDir ../dist --emptyOutDir",
     "preview": "vite preview site --host 0.0.0.0 --outDir ../dist",
     "test": "node --test tests/*.test.mjs",
     "check": "npm run build && npm test",
-    "test:browser": "node tests/browser.mjs"
+    "test:browser": "node tests/browser.mjs && node tests/search-browser.mjs",
+    "test:perf": "node tests/search-perf.mjs"
   },
   "dependencies": {
     "opencc-js": "1.4.2",

@@ -57,7 +57,7 @@ for (const collection of COLLECTIONS) {
       if (seenPoems.has(key)) { duplicates++; continue; }
       seenPoems.add(key);
       const id = poemCount++;
-      const poem = { id, uid: `${collection.id}-${item.id || crypto.createHash('sha256').update(key).digest('hex').slice(0,24)}`, title: toSimple(title), author: toSimple(author), collection: collection.id, era: collection.era, originalTitle: title, originalAuthor: author, original: text, paragraphs: simple, prologue: item.prologue || '', path: file, record, revision, metadata: Object.fromEntries(Object.entries(item).filter(([key]) => !['id','title','author','paragraphs','content','rhythmic'].includes(key))) };
+      const poem = { id, preferred: favoriteAuthors.has(toSimple(author)), untitled: !(item.title || item.rhythmic), uid: `${collection.id}-${item.id || crypto.createHash('sha256').update(key).digest('hex').slice(0,24)}`, title: toSimple(title), author: toSimple(author), collection: collection.id, era: collection.era, originalTitle: title, originalAuthor: author, original: text, paragraphs: simple, prologue: item.prologue || '', path: file, record, revision, metadata: Object.fromEntries(Object.entries(item).filter(([key]) => !['id','title','author','paragraphs','content','rhythmic'].includes(key))) };
       poemBuffer.push(poem); stats.poems++;
       if (poemBuffer.length === poemSize) flushPoems();
       const clauses = [...new Set(simple.flatMap(splitClauses))];
