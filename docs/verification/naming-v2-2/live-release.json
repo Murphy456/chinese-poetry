@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-12T11:59:21.834Z",
+  "url": "https://murphy456.github.io/chinese-poetry-tools/",
+  "expected": "2575d7267e05f8c05730c02a99a5452b36fbaf97",
+  "checks": [
+    {
+      "check": "deployed manifest",
+      "details": {
+        "revision": "2575d7267e05f8c05730c02a99a5452b36fbaf97",
+        "doubles": 236,
+        "singles": 69,
+        "bytes": 459005036
+      }
+    },
+    {
+      "check": "naming direct route",
+      "details": "符合明确条件 236 个 · 推荐 236 个 · 其他灵感 0 个"
+    },
+    {
+      "check": "new double and source",
+      "details": "日新，黄庭坚原句与释意可见"
+    },
+    {
+      "check": "copy and favorite",
+      "details": "日新复制与保存正常"
+    },
+    {
+      "check": "original poem",
+      "details": "在线分片与原作详情可访问"
+    },
+    {
+      "check": "corrected reading",
+      "details": "朝雨显示 zhāo yǔ"
+    },
+    {
+      "check": "new metal single",
+      "details": "单字铃命中金类，出处和独立释意可见"
+    },
+    {
+      "check": "single condition preview and apply",
+      "details": "清＋土空结果，预览取消五行后1个，点击成功才取消土，保留清"
+    },
+    {
+      "check": "favorite after refresh",
+      "details": "刷新后日新收藏保留"
+    },
+    {
+      "check": "feihua",
+      "details": "在线月字索引和分句正常"
+    },
+    {
+      "check": "about direct route",
+      "details": "数据与来处正常"
+    },
+    {
+      "check": "public layouts",
+      "details": "360/768/1280无横向溢出"
+    }
+  ],
+  "passed": true
+}

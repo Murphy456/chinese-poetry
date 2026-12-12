@@ -1,6 +1,6 @@
 # V2.2 实施验收
 
-2026-12-12。范围对应 [#35](https://github.com/Murphy456/chinese-poetry-tools/issues/35)。本地内容与技术验证通过，实施代码的 GitHub Actions 两条工作流均通过，PR #45 待合并。线上仍为 V2.1，真实 5 人试用待安排。
+2026-12-12。范围对应 [#35](https://github.com/Murphy456/chinese-poetry-tools/issues/35)。内容与技术验证通过，PR #45 已合并上线。实施与发布流水线均通过，公网核验见 [V2.2 发布记录](../2026-12-12-naming-v2-2-release.md)。真实 5 人试用待安排。
 
 ## 内容与变化
 
@@ -40,6 +40,6 @@
 
 - [两方面审阅](review.md)发现的审核、撤回、重试与人工记录问题均已修正并复核，39项自动检查和浏览器回归通过。实施提交 `8053b8416da7fffd858992587e1ee726a0b3688f` 的 [Poetry toolbox](https://github.com/Murphy456/chinese-poetry-tools/actions/runs/48936482115) 与 [Test](https://github.com/Murphy456/chinese-poetry-tools/actions/runs/48936482089) 均成功，browser-evidence 已上传。此后仅补充本文与审阅记录，未改实施代码。
 - [#44](https://github.com/Murphy456/chinese-poetry-tools/issues/44) 需要 5 位真实参与者，已准备[匿名观察表](trial.md)，未开始，不影响发布准备。
-- 合并、部署和公网核验尚未执行。
+- 合并、部署和公网核验已完成，详见独立发布记录。
 
 操作方式见[审核与扩充流程](../../design/naming-v2-2-workflow.md)。

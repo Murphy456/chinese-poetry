@@ -11,8 +11,8 @@
 - 数据研究：[基础调研](docs/research/2026-12-11-foundation.md)
 - 开发与发布：[贡献指南](CONTRIBUTING.md) · [已合并PR #25](https://github.com/Murphy456/chinese-poetry/pull/25) · [v2发布验收](docs/verification/2026-12-11-naming-v2-release.md)
 - 候选研究：[185组新增候选与语境](docs/research/2026-12-11-naming-candidate-review.md)
-- 当前推荐版本：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)已合并上线，见[v2.1发布验收](docs/verification/2026-12-12-naming-v2-1-release.md)。
-- 下一版需求：[起名 V2.2 · 候选扩充、内容复核与无结果提示](docs/specs/poetry-naming-v2-2.md)（实施分支待合并）。[执行清单](docs/tasks/naming-v2-2.md) · [审核与扩充操作](docs/design/naming-v2-2-workflow.md) · [本轮验收记录](docs/verification/naming-v2-2/README.md)。
+- V2.1 历史版本：[起名推荐v2.1 spec](docs/specs/poetry-naming-v2-1.md) · [7项实施任务](docs/tasks/naming-v2-1.md) · [推荐机制调研](docs/research/2026-12-11-naming-recommendation-options.md)。[PR #34](https://github.com/Murphy456/chinese-poetry-tools/pull/34)已合并上线，见[v2.1发布验收](docs/verification/2026-12-12-naming-v2-1-release.md)。
+- 当前推荐版本：[起名 V2.2 · 候选扩充、内容复核与无结果提示](docs/specs/poetry-naming-v2-2.md)（PR #45 已合并上线）。[执行清单](docs/tasks/naming-v2-2.md) · [审核与扩充操作](docs/design/naming-v2-2-workflow.md) · [本轮验收记录](docs/verification/naming-v2-2/README.md) · [V2.2 发布验收](docs/verification/2026-12-12-naming-v2-2-release.md)。
 
 ```sh
 npm ci
@@ -22,7 +22,7 @@ npm run dev
 
 发布前执行 `npm run check`。`npm run build` 生成 `dist/`，GitHub Actions 只发布该目录。网站没有后端或付费 API，所有筛选在浏览器完成。
 
-当前已上线起名推荐v2.1，接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句；提供228组不同双字候选和55个另经编辑批准的单字取用。PR #34合并后已完成Pages部署，2026-12-12补齐公网版本与实际交互验收。候选、释意与分类保留AI辅助编辑标识，实际人工审定继续保留为任务。精确统计以构建生成的 manifest 为准。数据产物不提交 Git。
+当前已上线起名 V2.2，接入五类诗集、333,211 首有效诗作和 2,978,156 条可查分句，提供 236 组不同双字候选和 69 个独立审核的单字取用。固定 100 组薄弱偏好中有 16 组净增，单字和双字均改善。无完全匹配时可先看只调整一项条件的效果，点击成功后生效。候选、释意与分类保留 AI 辅助编辑标识，五人试用和人工未决项继续跟踪。精确统计以构建生成的 manifest 为准，数据产物不提交 Git。
 
 ---
 
