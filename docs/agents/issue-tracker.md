@@ -11,3 +11,4 @@
 - PR以master为基线；代码提交关联对应issue。只有实际验收满足后才关闭任务，不因创建分支或通过一个测试就记完成。
 - PRs as a request surface: no。
 - 已有身份、原文、数据合同与部署约束由AGENTS、CONTRIBUTING及v2规格共同约定。没有额外代码风格文件时沿用现有ES模块与Node/Playwright验收方式。
+- 诗间 V2.3 诗词检索与出处查询见 [正式规格](../specs/poetry-search-v2-3.md)、[实施索引](../tasks/search-v2-3.md)及[路线图](../roadmap.md)。总任务 #46，分项 #47–#57。待负责人确认开工，#21、#23 只纳入部分范围。

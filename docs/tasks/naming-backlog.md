@@ -2,7 +2,7 @@
 
 日期：2026-12-11。用户明确要求：未纳入本版的内容也保留为后续任务。
 
-所有条目均为真实GitHub issues，标记backlog；本轮只保留方向与评估交付，不承诺具体版本，不代表详细功能已获准实施。P2/P3是建议优先级，可在后续评估中调整。
+下表保留起名 v2 时的原始评估方向与优先级。2026-12-12 更新见[路线图](../roadmap.md)和 [V2.3 任务](search-v2-3.md)。#21 和 #23 各有部分范围进入 V2.3 规格，其余仍待评估。
 
 | Issue | 保留方向 | 建议优先级 | 状态 |
 | --- | --- | --- | --- |
@@ -14,9 +14,9 @@
 | [F06 · #18](https://github.com/Murphy456/chinese-poetry/issues/18) | 评估方言、连读变调与姓名发音音频 | P3 | 待评估、未排期 |
 | [F07 · #19](https://github.com/Murphy456/chinese-poetry/issues/19) | 规划姓名分享卡片与图片导出 | P3 | 待评估、未排期 |
 | [F08 · #20](https://github.com/Murphy456/chinese-poetry/issues/20) | 评估改名、笔名和网名的专用流程 | P3 | 待评估、未排期 |
-| [F09 · #21](https://github.com/Murphy456/chinese-poetry/issues/21) | 评估收藏备份、跨设备同步与协作 | P3 | 待评估、未排期 |
+| [F09 · #21](https://github.com/Murphy456/chinese-poetry-tools/issues/21) | 评估收藏备份、跨设备同步与协作 | P3 | 本地导入导出纳入 V2.3，云同步与协作暂缓 |
 | [F10 · #22](https://github.com/Murphy456/chinese-poetry/issues/22) | 规划五代词、元曲等新诗集接入 | P2 | 待评估、未排期 |
-| [F11 · #23](https://github.com/Murphy456/chinese-poetry/issues/23) | 保留工具合集扩展：多字检索、主题选句与飞花令玩法 | P3 | 待评估、未排期 |
+| [F11 · #23](https://github.com/Murphy456/chinese-poetry-tools/issues/23) | 保留工具合集扩展：多字检索、主题选句与飞花令玩法 | P3 | 查诗纳入 V2.3，主题选句与玩法后置 |
 | [F12 · #24](https://github.com/Murphy456/chinese-poetry/issues/24) | 深化字形、书写便利与生僻字提示 | P3 | 待评估、未排期 |
 
 ## 如何启动
